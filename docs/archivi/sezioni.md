@@ -26,7 +26,7 @@ Ogni registrazione di prima nota appartiene a una **sezione**. Per esempio, un'a
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/sezioni -->
+![Sezioni: la schermata](../assets/img/archivi/sezioni.png)
 
 L'elenco mostra **Codice**, **Descrizione**, **Esc. Liq. IVA**, **Esc. Ventilazione**, **Esc. Stampe Contabili** ed **Esc. Spesometro**. La scheda si apre in una finestra.
 

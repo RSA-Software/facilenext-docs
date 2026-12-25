@@ -27,7 +27,7 @@ BIANCHI SPA paga un canone di assistenza ogni trimestre: crei la scheda contratt
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/fatture-ricorrenti -->
+![Fatture ricorrenti: la schermata](../assets/img/vendite/fatture-ricorrenti.png)
 
 L'elenco mostra i contratti con periodicità, stato (**Attiva** o **Bloccata**), numero e totale dei canoni. La scheda contratto riunisce i dati del contratto, il cliente e i **Canoni da Fatturare**.
 

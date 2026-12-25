@@ -26,7 +26,7 @@ Registra le condizioni speciali di acquisto concordate con un fornitore per un p
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/promozioni-sellin -->
+![Promozioni Sellin: la schermata](../assets/img/magazzino/promozioni-sellin.png)
 
 L'elenco mostra le promozioni con periodo e numero di articoli. La scheda ha in alto i dati della promozione e sotto la tabella degli articoli.
 

@@ -27,7 +27,7 @@ Per esempio, arriva una nuova persona in amministrazione: crei l'utente con la s
 
 ## La schermata
 
-<!-- SCHERMATA: utenti/utenti -->
+![Gestione Utenti: la schermata](../assets/img/utenti/utenti.png)
 
 L'elenco mostra **Codice**, **Descrizione**, **Username** ed **Email**. La scheda si apre in una linguetta propria; **Mostra menu** apre le sezioni **Generale**, **Accesso e password** e **Filtri Dati**. Le ultime due compaiono sugli utenti già salvati.
 

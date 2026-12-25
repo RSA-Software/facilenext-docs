@@ -29,7 +29,7 @@ Esempio: vendi una vite in dieci misure. Crei la prima, con aliquota, conto e li
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli -->
+![Articoli: la schermata](../assets/img/archivi/articoli.png)
 
 L'elenco occupa tutta la finestra. Clicca due volte una riga per aprire la [scheda dell'articolo](articolo-scheda.md).
 

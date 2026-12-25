@@ -30,7 +30,7 @@ Alcune esportazioni segnano i documenti come trasferiti o avanzano un numero pro
 
 ## La schermata
 
-<!-- SCHERMATA: trasferimenti/esportazione-documenti -->
+![Esportazione Documenti: la schermata](../assets/img/trasferimenti/esportazione-documenti.png)
 
 A sinistra c'è l'elenco dei tracciati, con la casella *Cerca un tracciato…*. A destra compaiono i campi del tracciato scelto. In basso è scritto quale file viene prodotto e che cosa serve perché riesca. Un tracciato con la scritta *non disponibile* non si può usare con la versione del server a cui sei collegato.
 

@@ -28,7 +28,7 @@ Non serve compilarle tutte: scegli quelle utili alla tua attività. Alcune sono 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/tabelle-magazzino -->
+![Tabelle di magazzino: la schermata](../assets/img/archivi/tabelle-magazzino.png)
 
 Ogni tabella è un elenco; la scheda si apre in una finestra. **Codice** e **Descrizione** sono sempre obbligatori e, dopo il salvataggio, il codice non si cambia. Dove non è indicato altro, la tabella ha solo questi due campi.
 

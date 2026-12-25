@@ -28,7 +28,7 @@ La **commessa** è un lavoro da tenere sotto controllo, come un cantiere o un pr
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/commesse -->
+![Commesse di contabilità analitica: la schermata](../assets/img/archivi/commesse.png)
 
 L'elenco mostra **Codice**, **Descrizione**, **Committente** e **Importo**. La scheda si apre in una linguetta propria. Le sue sezioni stanno nel menu laterale, che si apre con **Mostra menu**; tutte tranne **Generale** compaiono dopo il primo salvataggio.
 

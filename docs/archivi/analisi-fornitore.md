@@ -26,7 +26,7 @@ Esempio: ROSSI SRL ti propone un ordine. Apri l'analisi e vedi quali prodotti al
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/analisi-fornitore -->
+![Analisi Fornitore: la schermata](../assets/img/archivi/analisi-fornitore.png)
 
 In alto il fornitore; sotto, i suoi articoli. I contatori dicono quanti sono, quanti hanno il prezzo migliore in promozione (**da promozione**) e quanti costano di più che altrove (**più cari del migliore**).
 

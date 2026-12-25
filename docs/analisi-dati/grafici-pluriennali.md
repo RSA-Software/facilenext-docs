@@ -18,7 +18,7 @@ Disegna l'andamento mese per mese di più anni, uno accanto all'altro.
 
 ## La schermata
 
-<!-- SCHERMATA: analisi-dati/grafici-pluriennali -->
+![Grafici Pluriennali: la schermata](../assets/img/analisi-dati/grafici-pluriennali.png)
 
 A sinistra scegli **Grafico Vendite Pluriennali** o **Grafico Ricavi Pluriennali**. A destra spunti gli anni: compaiono solo quelli degli ultimi dieci che hanno movimenti, con i tre più recenti già accesi.
 

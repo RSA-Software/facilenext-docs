@@ -20,7 +20,7 @@ Ogni cliente ha due contatori: i bollini della **campagna attuale**, che crescon
 
 ## Azzeramento Bollini
 
-<!-- SCHERMATA: archivi/azzeramento-bollini -->
+![Bollini: la schermata](../assets/img/archivi/azzeramento-bollini.png)
 
 In alto leggi la data dell'ultimo azzeramento e il numero di clienti. I due riquadri mostrano quanti clienti hanno bollini e quanti bollini sono in gioco.
 
@@ -42,7 +42,7 @@ In alto leggi la data dell'ultimo azzeramento e il numero di clienti. I due riqu
 
 ## Ricalcolo Bollini
 
-<!-- SCHERMATA: archivi/ricalcolo-bollini -->
+![Bollini: la schermata](../assets/img/archivi/ricalcolo-bollini.png)
 
 Riscrive i bollini attuali di ogni cliente contando quelli caricati e scaricati dagli scontrini di un periodo.
 

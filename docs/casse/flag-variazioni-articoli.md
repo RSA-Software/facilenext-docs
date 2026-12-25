@@ -22,7 +22,7 @@ Quando crei un articolo o ne cambi i dati che interessano la cassa, come il prez
 
 ## La schermata
 
-<!-- SCHERMATA: casse/flag-variazioni-articoli -->
+![Flag Variazioni Articoli: la schermata](../assets/img/casse/flag-variazioni-articoli.png)
 
 In alto è scritto quanti articoli hanno il flag acceso. A sinistra scegli **Stampa Articoli con Flag Attivo** o **Azzera Flag Variazioni**.
 

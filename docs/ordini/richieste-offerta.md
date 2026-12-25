@@ -26,7 +26,7 @@ La richiesta non ti impegna: non conta come merce in arrivo e non va in contabil
 
 ## La schermata
 
-<!-- SCHERMATA: ordini/richieste-offerta -->
+![Richieste d'offerta: la schermata](../assets/img/ordini/richieste-offerta.png)
 
 L'elenco **Richieste Offerta** è fatto come quello degli [ordini fornitori](ordini-fornitori.md). Il doppio clic apre la [scheda del documento](../vendite/documento.md).
 

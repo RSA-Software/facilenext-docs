@@ -32,7 +32,7 @@ La schermata ha due procedure, da scegliere in **Quale procedura**.
 
 ## La schermata
 
-<!-- SCHERMATA: inventario/chiusura -->
+![Chiusura Inventario: la schermata](../assets/img/inventario/chiusura.png)
 
 Il riquadro **Situazione** mostra **Esercizio**, **Causale Lettura**, **Righe di Lettura**, **Articoli Letti** e **Depositi Letti**. Un avviso rosso segnala una causale mancante o sbagliata. Sotto ci sono i campi della procedura e, alla fine, l'esito.
 

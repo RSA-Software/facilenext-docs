@@ -22,7 +22,7 @@ Le [analisi del venduto](../analisi-dati/venduto.md) leggono lo storico. Se i su
 
 ## La schermata
 
-<!-- SCHERMATA: utility/storico-movimenti -->
+![Storico Movimenti: la schermata](../assets/img/utility/storico-movimenti.png)
 
 La schermata lavora sull'esercizio aperto e mostra due numeri: **Movimenti di Magazzino** e **Movimenti nello Storico**. Se sono uguali, lo storico è completo.
 

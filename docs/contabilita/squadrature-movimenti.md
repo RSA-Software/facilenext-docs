@@ -26,7 +26,7 @@ Una registrazione squadrata falsa il bilancio e i saldi. Per esempio, prima di s
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/squadrature-movimenti -->
+![Squadrature Movimenti: la schermata](../assets/img/contabilita/squadrature-movimenti.png)
 
 I filtri della stampa e, in alto, i comandi.
 

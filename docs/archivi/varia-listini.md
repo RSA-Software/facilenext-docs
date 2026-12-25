@@ -29,7 +29,7 @@ Esempio: il listino rivenditori deve stare al 10% sotto quello al pubblico. Sceg
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/varia-listini -->
+![Variazione Listini di Vendita: la schermata](../assets/img/archivi/varia-listini.png)
 
 In alto i filtri sugli articoli e la variazione; sotto, l'anteprima, che mostra al massimo 2000 articoli.
 

@@ -36,7 +36,7 @@ Se l'agente vende con il 15% di sconto cade nella seconda fascia e prende il 3%.
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/provvigioni-per-sconto -->
+![Provvigioni per sconto: la schermata](../assets/img/archivi/provvigioni-per-sconto.png)
 
 L'elenco delle tabelle, con codice e descrizione. **Aggiungi** e **Modifica** aprono la finestra con le fasce.
 

@@ -39,7 +39,7 @@ A fine mese ROSSI SRL ha ricevuto otto DDT. Cerchi i documenti del mese, li lasc
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/emissione-fatture -->
+![Emissione fatture: la schermata](../assets/img/vendite/emissione-fatture.png)
 
 - **Quale Emissione**, solo dove c'è più di una scelta.
 - **Documenti da Lavorare**: cliente, periodo, registri.

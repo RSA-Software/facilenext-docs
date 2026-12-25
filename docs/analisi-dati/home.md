@@ -18,7 +18,7 @@ pagina: Dashboard.vue
 
 ## La schermata
 
-<!-- SCHERMATA: analisi-dati/home -->
+![Dashboard: la schermata](../assets/img/analisi-dati/home.png)
 
 In alto leggi la data, il saluto, la ditta e l'esercizio in cui stai lavorando. Sotto ci sono **I miei preferiti**, poi le funzioni principali in quattro riquadri: **Anagrafiche**, **Vendite**, **Ordini e Magazzino**, **Contabilità**. Vedi solo le funzioni comprese nella tua licenza e nei tuoi permessi.
 

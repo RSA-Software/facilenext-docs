@@ -29,7 +29,7 @@ Esempio: per il reparto bevande guardi gli ultimi 60 giorni di vendite e vuoi me
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-scorta-ottimale -->
+![Calcolo Scorta Ottimale: la schermata](../assets/img/archivi/articoli-scorta-ottimale.png)
 
 L'elenco mostra le regole con **Ordine**, **Descrizione**, **Filtri**, **Storico**, **Copertura**, **L.S.** (livello di servizio) e **Stato**. Sotto compare l'esito dell'ultima simulazione o dell'ultimo ricalcolo.
 

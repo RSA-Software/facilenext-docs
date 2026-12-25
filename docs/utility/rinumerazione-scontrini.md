@@ -23,7 +23,7 @@ Assegna numeri nuovi, in ordine, a un gruppo di scontrini dell'anno.
 
 ## La schermata
 
-<!-- SCHERMATA: utility/rinumerazione-scontrini -->
+![Rinumerazione Scontrini: la schermata](../assets/img/utility/rinumerazione-scontrini.png)
 
 ## Campi e indicatori
 

@@ -26,7 +26,7 @@ Stampa la merce entrata dai fornitori e quella resa.
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/stampe-magazzino-fornitori -->
+![Stampa Magazzino Fornitore: la schermata](../assets/img/magazzino/stampe-magazzino-fornitori.png)
 
 A sinistra scegli la stampa, a destra compili i campi.
 

@@ -28,7 +28,7 @@ Esempio: scrivi *A-03-2*, accendi **Mantieni l'ubicazione dopo il salvataggio** 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-ubicazione -->
+![Aggiornamento Ubicazione: la schermata](../assets/img/archivi/articoli-ubicazione.png)
 
 In alto il deposito e l'articolo; sotto, **Assegnate in questa sessione** elenca quello che hai fatto.
 

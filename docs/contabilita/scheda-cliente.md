@@ -27,7 +27,7 @@ Vedi fatture e incassi di un cliente in ordine di data. Per esempio, ROSSI SRL c
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/scheda-cliente -->
+![Scheda Cliente: la schermata](../assets/img/contabilita/scheda-cliente.png)
 
 In alto il titolo **Scheda Cliente**, con il conto scelto, e i comandi; poi i filtri, la griglia **Movimenti** e in fondo i totali **Dare**, **Avere** e **Saldo**.
 

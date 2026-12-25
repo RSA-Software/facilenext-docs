@@ -28,7 +28,7 @@ Ogni formato ha regole proprie: alcuni creano anche gli articoli, altri aggiorna
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/importazione-listino -->
+![Importazione Listino: la schermata](../assets/img/archivi/importazione-listino.png)
 
 A sinistra **Quale listino**, l'elenco dei formati. A destra i campi richiesti dal formato e il file. Dopo l'importazione compare il riepilogo.
 

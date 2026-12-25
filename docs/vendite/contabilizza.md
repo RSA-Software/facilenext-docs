@@ -28,7 +28,7 @@ A fine settimana indichi il registro e il periodo e registri in una volta tutte 
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/contabilizza -->
+![Contabilizza e controllo: la schermata](../assets/img/vendite/contabilizza.png)
 
 Tre riquadri: **Documenti da Contabilizzare**, **Registrazione** e **Imputazioni Contabili**.
 

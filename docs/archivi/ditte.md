@@ -29,7 +29,7 @@ Ogni ditta ha una scheda per **anno** di esercizio: l'elenco può mostrare più 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/ditte -->
+![Ditte: la schermata](../assets/img/archivi/ditte.png)
 
 L'elenco mostra **Codice**, **Anno**, **Ragione Sociale**, **Città**, **Prov.**, **Partita IVA**, **Codice Fiscale** e **Telefono**. La scheda si apre in una linguetta propria, con la testata sempre visibile (**Codice**, **Anno**, **Ragione Sociale 1**, **Ragione Sociale 2**). Le sezioni stanno nel menu laterale, che si apre con **Mostra menu**, raccolte in gruppi:
 

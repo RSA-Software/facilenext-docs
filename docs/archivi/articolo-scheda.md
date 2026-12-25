@@ -30,7 +30,7 @@ Prezzi e fornitori sono in [Prezzi e fornitori dell'articolo](articolo-prezzi.md
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articolo-scheda -->
+![Scheda dell'articolo: la schermata](../assets/img/archivi/articolo-scheda.png)
 
 In alto ci sono il nome dell'articolo, lo stato (**Modifica** o **Nuovo**) e i comandi. Premi **Mostra menu** per aprire a destra il menu con la foto e le sezioni:
 

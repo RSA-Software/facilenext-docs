@@ -22,7 +22,7 @@ I lavori lunghi, come i ricalcoli, non ti obbligano ad aspettare: proseguono in 
 
 ## La schermata
 
-<!-- SCHERMATA: utility/elaborazioni-e-avvisi -->
+![Elaborazioni e avvisi: la schermata](../assets/img/utility/elaborazioni-e-avvisi.png)
 
 Il menu **Elaborazioni** ha due parti: **In corso**, con l'avanzamento, e **Concluse**, con quelle degli ultimi 7 giorni. L'icona **Avvisi** compare solo quando hai almeno un avviso.
 

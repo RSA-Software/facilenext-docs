@@ -28,7 +28,7 @@ Scrivi quanto vuoi produrre, o fallo ricavare dagli ordini dei clienti, e il pro
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/fabbisogno-produzione -->
+![Fabbisogno di Produzione: la schermata](../assets/img/magazzino/fabbisogno-produzione.png)
 
 In alto il **Deposito**; poi la griglia **Cosa Produrre**, con gli articoli che hanno una distinta, e la griglia **Fabbisogno** con il risultato. In fondo ci sono i totali e il **Costo Previsto**.
 

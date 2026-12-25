@@ -27,7 +27,7 @@ Per esempio, a fine mese controlli il **Brogliaccio Movimenti**, poi stampi il *
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/stampe-contabili -->
+![Stampe Contabili: la schermata](../assets/img/contabilita/stampe-contabili.png)
 
 A sinistra **Quale stampa**, con la casella **Cerca una stampa…** e le voci raggruppate; a destra i filtri della stampa scelta; in basso la spiegazione di cosa esce.
 

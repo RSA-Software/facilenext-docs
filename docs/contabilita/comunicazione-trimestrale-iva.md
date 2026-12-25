@@ -29,7 +29,7 @@ Il programma prepara il file ma non lo invia.
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/comunicazione-trimestrale-iva -->
+![Comunicazione Trimestrale Operaz. IVA: la schermata](../assets/img/contabilita/comunicazione-trimestrale-iva.png)
 
 In alto l'indicazione **Liquidazioni pronte** o **Liquidazioni mancanti**; poi i riquadri del periodo, dell'intestazione, del frontespizio e delle opzioni; in basso la griglia **Moduli della Comunicazione**.
 

@@ -28,7 +28,7 @@ Esempio: sugli articoli di una stagione passata riconosci il 3% invece del 5%.
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/varia-provvigioni -->
+![Variazione Provvigioni: la schermata](../assets/img/archivi/varia-provvigioni.png)
 
 In alto filtri, listino e percentuale; sotto, l'anteprima con le provvigioni attuali.
 

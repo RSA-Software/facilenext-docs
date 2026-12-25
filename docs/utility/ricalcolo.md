@@ -28,7 +28,7 @@ Il programma aggiorna i totali a ogni registrazione, quindi di solito non serve 
 
 ## La schermata
 
-<!-- SCHERMATA: utility/ricalcolo -->
+![Ricalcolo: la schermata](../assets/img/utility/ricalcolo.png)
 
 A sinistra, sotto **Quale ricalcolo**, scegli la procedura. A destra compili le scelte e, alla fine, leggi l'esito.
 

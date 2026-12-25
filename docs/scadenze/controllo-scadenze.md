@@ -26,7 +26,7 @@ I due importi dovrebbero coincidere. Per esempio, se ROSSI SRL risulta a zero in
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/controllo-scadenze -->
+![Controllo Scadenze ↔ Schede Contabili: la schermata](../assets/img/scadenze/controllo-scadenze.png)
 
 Una riga per soggetto, con la differenza in rosso quando i conti non tornano; in fondo i totali delle righe visibili.
 

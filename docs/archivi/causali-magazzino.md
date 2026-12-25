@@ -26,7 +26,7 @@ Ogni movimento porta una **causale**, cioè il suo motivo: vendita, acquisto, re
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/causali-magazzino -->
+![Causali Magazzino: la schermata](../assets/img/archivi/causali-magazzino.png)
 
 L'elenco mostra **Codice**, **Descrizione**, **Relazione**, **Tipo**, **Al Deposito** e **Causale Dep.** La scheda si apre in una linguetta propria.
 

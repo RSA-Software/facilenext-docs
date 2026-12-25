@@ -29,7 +29,7 @@ Esempio: il lunedì metti come periodo la settimana intera, programmi gli SMS e 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/compleanni -->
+![Gestione Compleanni: la schermata](../assets/img/archivi/compleanni.png)
 
 Un elenco con una spunta per riga. L'imbuto apre il periodo, che in partenza è la giornata di oggi. Il doppio clic apre la scheda del cliente.
 

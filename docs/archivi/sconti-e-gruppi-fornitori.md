@@ -20,7 +20,7 @@ Due piccole tabelle di classificazione, da compilare una volta e usare poi con i
 
 L'elenco dei **nomi** degli sconti che i fornitori concedono: *premio di fine anno*, *contributo espositori*, *sconto logistico*. Qui non si scrivono percentuali.
 
-<!-- SCHERMATA: archivi/sconti-fornitori -->
+![Sconti e gruppi fornitori: la schermata](../assets/img/archivi/sconti-fornitori.png)
 
 | Elemento | Descrizione |
 |---|---|
@@ -34,7 +34,7 @@ L'elenco dei **nomi** degli sconti che i fornitori concedono: *premio di fine an
 
 I gruppi in cui riunire i fornitori, per esempio *ALIMENTARI* o *IMBALLAGGI*. Un fornitore può stare in più gruppi: si assegnano nella linguetta **Gruppi** della [scheda del fornitore](fornitori.md).
 
-<!-- SCHERMATA: archivi/gruppi-fornitori -->
+![Sconti e gruppi fornitori: la schermata](../assets/img/archivi/gruppi-fornitori.png)
 
 | Elemento | Descrizione |
 |---|---|

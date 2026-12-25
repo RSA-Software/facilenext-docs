@@ -37,7 +37,7 @@ Una sola schermata contiene dodici stampe. A sinistra, in **Quale stampa**, sceg
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/stampe-magazzino-clienti -->
+![Stampa Magazzino Cliente: la schermata](../assets/img/magazzino/stampe-magazzino-clienti.png)
 
 La casella *Cerca una stampa…* restringe l'elenco. I campi cambiano con la stampa scelta: quelli descritti sotto non ci sono sempre tutti.
 

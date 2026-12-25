@@ -33,7 +33,7 @@ Un'esistenza negativa nasce di solito da una vendita registrata prima del carico
 
 ## La schermata
 
-<!-- SCHERMATA: inventario/azzeramenti -->
+![Azzeramenti: la schermata](../assets/img/inventario/azzeramenti.png)
 
 A sinistra, in **Cosa azzerare**, scegli l'operazione. A destra il riquadro **Situazione** mostra **Righe di Lettura**, **Articoli Letti**, **Ubicazioni Inventariate** e **Causale Lettura**.
 

@@ -27,7 +27,7 @@ Esempio: apri un secondo negozio e vuoi partire dagli stessi prezzi. Copi il lis
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/copia-listini -->
+![Copia Listini: la schermata](../assets/img/archivi/copia-listini.png)
 
 In alto i due listini, poi i filtri sugli articoli; nel titolo, quanti articoli rientrano nel filtro. Sotto, le **Righe non copiate**.
 

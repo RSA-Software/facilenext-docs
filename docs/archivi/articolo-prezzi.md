@@ -31,7 +31,7 @@ Per molti articoli insieme usa [Gestione Listini](listini-vendita.md).
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articolo-prezzi -->
+![Prezzi e fornitori dell'articolo: la schermata](../assets/img/archivi/articolo-prezzi.png)
 
 Nella scheda premi **Mostra menu** e scegli **Listini**, **Fornitori** o **Promozioni**. **Ricarico** è un pulsante in alto; **Codici Articolo Fornitori** sta sotto **Altri**.
 

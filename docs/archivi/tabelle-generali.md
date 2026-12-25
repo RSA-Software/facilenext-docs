@@ -26,7 +26,7 @@ Servono a scegliere da un elenco invece di riscrivere. Per esempio, assegni a og
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/tabelle-generali -->
+![Tabelle generali: la schermata](../assets/img/archivi/tabelle-generali.png)
 
 Ogni tabella è un elenco; la scheda si apre in una finestra. **Codice** e **Descrizione** sono sempre obbligatori e, dopo il salvataggio, il codice non si cambia.
 

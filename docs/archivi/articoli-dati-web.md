@@ -29,7 +29,7 @@ Esempio: scegli **Esclusi dal WEB**, completi il primo articolo, accendi **Inclu
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-dati-web -->
+![Impostazioni Dati Web: la schermata](../assets/img/archivi/articoli-dati-web.png)
 
 In alto scegli quali articoli scorrere; il contatore dice a che punto sei. Al centro ci sono i dati dell'articolo, a lato il menu con **Descrizioni Web**, **Immagini**, **Articoli Collegati** e **Tassonomie**.
 

@@ -26,7 +26,7 @@ La schermata **Stampa Rapporti** raccoglie in un colpo solo i fogli per la direz
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/rapporti-contabili -->
+![Stampa Rapporti: la schermata](../assets/img/contabilita/rapporti-contabili.png)
 
 La data **Alla Data** e tre gruppi di caselle: **Movimenti**, **Saldi**, **Scadenze del giorno**.
 

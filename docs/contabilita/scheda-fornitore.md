@@ -26,7 +26,7 @@ Vedi cosa hai registrato a un fornitore e quanto resta da pagare. Per esempio, p
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/scheda-fornitore -->
+![Scheda Fornitore: la schermata](../assets/img/contabilita/scheda-fornitore.png)
 
 Titolo e comandi in alto, poi i filtri, i movimenti e i totali **Dare**, **Avere** e **Saldo**.
 

@@ -24,7 +24,7 @@ Prepara i dati che la sede manda ai punti vendita e agli agenti, e quelli che un
 
 ## La schermata
 
-<!-- SCHERMATA: trasferimenti/generazione-dati -->
+![Generazione Dati: la schermata](../assets/img/trasferimenti/generazione-dati.png)
 
 A sinistra scegli che cosa generare; a destra compaiono i campi e, sotto, l'esito.
 

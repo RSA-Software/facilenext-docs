@@ -28,7 +28,7 @@ Esempio: ROSSI SRL ti chiama per sapere se una fattura è ancora da pagare e qua
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/cliente-linguette -->
+![Le altre linguette del cliente: la schermata](../assets/img/archivi/cliente-linguette.png)
 
 Premi **Mostra menu** nella fascia blu per aprire il menu laterale, poi clicca un gruppo e la linguetta che ti serve.
 

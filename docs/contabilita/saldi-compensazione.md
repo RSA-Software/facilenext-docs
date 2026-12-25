@@ -28,7 +28,7 @@ La schermata non registra nulla: la scrittura di compensazione si fa in [Gestion
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/saldi-compensazione -->
+![Saldi Compensazione Clienti/Fornitori: la schermata](../assets/img/contabilita/saldi-compensazione.png)
 
 Una griglia senza filtri, con le colonne del cliente, quelle del fornitore e la differenza; in fondo i totali.
 

@@ -38,7 +38,7 @@ L'ordine impegna la merce per il cliente senza farla uscire dal magazzino. Quand
 
 ## La schermata
 
-<!-- SCHERMATA: ordini/ordini-clienti -->
+![Ordini clienti: la schermata](../assets/img/ordini/ordini-clienti.png)
 
 **Gestione Ordini - Clienti** mostra gli ordini degli ultimi 30 giorni. Sopra l'elenco ci sono gli stati, ognuno con il numero di ordini: clicca su uno stato per vedere solo quelli. In fondo ci sono il numero dei documenti estratti e il totale. Il doppio clic apre la [scheda del documento](../vendite/documento.md).
 

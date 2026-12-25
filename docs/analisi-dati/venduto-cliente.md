@@ -18,7 +18,7 @@ Stampa che cosa ha comprato ogni cliente, a confronto con lo stesso periodo dell
 
 ## La schermata
 
-<!-- SCHERMATA: analisi-dati/venduto-cliente -->
+![Venduto Cliente: la schermata](../assets/img/analisi-dati/venduto-cliente.png)
 
 A sinistra scegli il dettaglio: **Venduto Cliente/Articolo**, **Venduto Cliente/Reparto** o **Venduto Cliente/Categoria Merceologica**.
 

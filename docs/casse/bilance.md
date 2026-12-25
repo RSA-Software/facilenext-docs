@@ -38,7 +38,7 @@ Facile Next genera il file che il programma della bilancia legge. Con le bilance
 
 ## La schermata
 
-<!-- SCHERMATA: casse/bilance -->
+![Bilance: la schermata](../assets/img/casse/bilance.png)
 
 A sinistra scegli l'operazione, a destra compaiono i campi, in basso trovi il nome del file e la cartella in cui copiarlo. Le voci «da Bilance» e «da File» caricano entrambe un file scelto da te: cambia solo quale file si aspettano.
 

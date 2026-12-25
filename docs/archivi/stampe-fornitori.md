@@ -26,7 +26,7 @@ Quattro stampe sui fornitori: l'elenco anagrafico e tre stampe contabili.
 
     Nei filtri su descrizione e città scrivi `*ROSSI*` per trovare chi **contiene** ROSSI e `ROSSI*` per chi comincia così. Scrivendo solo `ROSSI` trovi unicamente chi si chiama ROSSI e basta. Il punto interrogativo sta per un carattere qualsiasi.
 
-<!-- SCHERMATA: archivi/stampe-fornitori -->
+![Stampe fornitori: la schermata](../assets/img/archivi/stampe-fornitori.png)
 
 ## Stampa Fornitori
 

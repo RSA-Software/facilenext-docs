@@ -28,7 +28,7 @@ Esempio: crei la voce *Saldi*, elenchi gli articoli invernali e la attribuisci a
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/tassonomie -->
+![Tassonomie: la schermata](../assets/img/archivi/tassonomie.png)
 
 La griglia elenca gli articoli collegati alle voci spuntate. Il pulsante **Tassonomie**, con il numero delle voci spuntate, apre da sinistra il pannello con l'albero; si chiude con ++esc++ o cliccando fuori.
 

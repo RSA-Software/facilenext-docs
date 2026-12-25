@@ -26,7 +26,7 @@ I corrispettivi sono gli incassi al pubblico, registrati in un unico totale. Per
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/dettagli-corrispettivi -->
+![Dettagli Corrispettivi: la schermata](../assets/img/contabilita/dettagli-corrispettivi.png)
 
 In alto il corrispettivo scelto; sotto la griglia **Integrazioni**; in fondo il totale delle integrazioni.
 

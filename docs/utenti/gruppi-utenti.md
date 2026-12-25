@@ -26,7 +26,7 @@ Per esempio, crei il gruppo *MAGAZZINO*, ci metti chi riceve la merce e in [Perm
 
 ## La schermata
 
-<!-- SCHERMATA: utenti/gruppi-utenti -->
+![Gruppi Utenti: la schermata](../assets/img/utenti/gruppi-utenti.png)
 
 L'elenco dei gruppi, con il numero e i nomi degli utenti. La scheda si apre in una finestra.
 

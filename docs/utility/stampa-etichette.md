@@ -24,7 +24,7 @@ Stampa le etichette degli articoli, con codice a barre e prezzo, e quelle dei co
 
 ## La schermata
 
-<!-- SCHERMATA: utility/stampa-etichette -->
+![Stampa Etichette: la schermata](../assets/img/utility/stampa-etichette.png)
 
 A sinistra scegli il tipo di etichetta, a destra compili i dati.
 

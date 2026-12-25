@@ -29,7 +29,7 @@ Esempio: *NEGOZIO* ha 2 pezzi e una scorta minima di 10, *SEDE* ne ha 15 con sco
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-distribuzione-riordino -->
+![Distribuzione Automatica Scorte e Riordino: la schermata](../assets/img/archivi/articoli-distribuzione-riordino.png)
 
 A sinistra ci sono i depositi e gli articoli in elaborazione, ognuno con il suo esito. A destra le due proposte: articoli da prelevare e articoli da ordinare.
 

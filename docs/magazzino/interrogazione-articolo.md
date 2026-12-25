@@ -22,7 +22,7 @@ Scrivi il codice e hai la situazione in una schermata. Se l'articolo scarseggia 
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/interrogazione-articolo -->
+![Interrogazione Articolo: la schermata](../assets/img/magazzino/interrogazione-articolo.png)
 
 In alto l'articolo e il periodo, poi i riquadri con i totali e la griglia **Situazione per Deposito**, che si chiude con la riga dei totali.
 

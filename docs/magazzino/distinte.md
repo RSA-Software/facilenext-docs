@@ -28,7 +28,7 @@ Un componente può avere a sua volta una distinta: nella griglia è in grassetto
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/distinte -->
+![Distinte di Produzione: la schermata](../assets/img/magazzino/distinte.png)
 
 L'elenco mostra un articolo per riga con numero di componenti e costo. Nella scheda, in alto c'è l'**Articolo Prodotto** e sotto i **Componenti** con il **Totale**.
 

@@ -26,7 +26,7 @@ Quando togli un articolo dall'assortimento, la sua posizione in magazzino resta 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-fuori-assortimento -->
+![Fuori Assortimento con Ubicazione: la schermata](../assets/img/archivi/articoli-fuori-assortimento.png)
 
 La schermata non ha una voce di menu: la apre chi ne ha l'indirizzo. In alto scegli il **Deposito**, che parte dal tuo; sotto ci sono **Codice**, **Descrizione** e **Ubicazione**.
 

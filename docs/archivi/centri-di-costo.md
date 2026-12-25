@@ -26,7 +26,7 @@ La contabilità generale dice quanto hai speso; il **centro di costo** dice dove
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/centri-di-costo -->
+![Centri di Costo/Ricavo: la schermata](../assets/img/archivi/centri-di-costo.png)
 
 Un elenco con la scheda in una finestra.
 

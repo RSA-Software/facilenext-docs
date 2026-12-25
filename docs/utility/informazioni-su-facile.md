@@ -18,7 +18,7 @@ Mostra le versioni del programma e i dati della sessione da comunicare all'assis
 
 ## La schermata
 
-<!-- SCHERMATA: utility/informazioni-su-facile -->
+![Informazioni su Facile: la schermata](../assets/img/utility/informazioni-su-facile.png)
 
 ## Campi e indicatori
 

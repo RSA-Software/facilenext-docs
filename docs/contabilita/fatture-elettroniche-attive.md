@@ -30,7 +30,7 @@ Questa schermata non invia nulla. Per trasmettere le fatture fatte in Facile Nex
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/fatture-elettroniche-attive -->
+![Fatture Elettroniche Attive: la schermata](../assets/img/contabilita/fatture-elettroniche-attive.png)
 
 L'elenco dei documenti e il dettaglio di quello scelto, nelle linguette **Cliente**, **Dettaglio Iva**, **Dettaglio Linee**, **Pagamenti** e **Allegati**. Sotto l'elenco ci sono periodo, conteggi e totali. All'apertura sono mostrati gli ultimi 15 giorni.
 

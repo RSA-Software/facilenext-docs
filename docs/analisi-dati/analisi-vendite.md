@@ -18,7 +18,7 @@ Raccoglie le analisi del venduto che vanno oltre il semplice totale: margine, co
 
 ## La schermata
 
-<!-- SCHERMATA: analisi-dati/analisi-vendite -->
+![Analisi Vendite: la schermata](../assets/img/analisi-dati/analisi-vendite.png)
 
 A sinistra, in **Quale Analisi**, scegli l'analisi. A destra compaiono i suoi campi e in basso la spiegazione. **Analisi Lotti** e **Giacenza Lotti** compaiono solo se la ditta gestisce i lotti.
 

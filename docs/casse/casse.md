@@ -31,7 +31,7 @@ A fine giornata prendi il file delle vendite prodotto dalla cassa e lo carichi q
 
 ## La schermata
 
-<!-- SCHERMATA: casse/casse -->
+![Casse: la schermata](../assets/img/casse/casse.png)
 
 A sinistra, nel riquadro **Quale operazione**, scegli che cosa fare; a destra compaiono i campi di quella operazione; in basso trovi i nomi dei file e la cartella in cui copiarli. Dopo il lavoro si apre il riquadro dell'esito.
 

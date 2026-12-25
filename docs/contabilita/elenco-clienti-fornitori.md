@@ -26,7 +26,7 @@ Per esempio, a inizio anno apri la pagina **Errori**: trovi il fornitore con la 
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/elenco-clienti-fornitori -->
+![Elenco Clienti e Fornitori: la schermata](../assets/img/contabilita/elenco-clienti-fornitori.png)
 
 Tre pagine, **Clienti**, **Fornitori** ed **Errori**, ciascuna con il numero di righe; in fondo i totali. L'indicazione *A.P.* significa anni precedenti.
 

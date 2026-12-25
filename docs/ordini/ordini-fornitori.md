@@ -27,7 +27,7 @@ L'ordine dice al fornitore che cosa vuoi e a te che cosa aspettarti. Quando la m
 
 ## La schermata
 
-<!-- SCHERMATA: ordini/ordini-fornitori -->
+![Ordini fornitori: la schermata](../assets/img/ordini/ordini-fornitori.png)
 
 **Gestione Ordini - Fornitori** è fatta come quella degli [ordini clienti](ordini-clienti.md): stati in alto, elenco, totali in fondo. Il doppio clic apre la [scheda del documento](../vendite/documento.md).
 

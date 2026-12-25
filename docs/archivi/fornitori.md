@@ -29,7 +29,7 @@ Esempio: per il fornitore dell'energia elettrica indichi in **Contropartita abit
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/fornitori -->
+![Gestione Fornitori: la schermata](../assets/img/archivi/fornitori.png)
 
 **L'elenco** mostra codice, immagine, ragione sociale, sede, telefono e, se la finestra è abbastanza larga, partita IVA, email e codice fiscale. Il doppio clic apre la scheda.
 

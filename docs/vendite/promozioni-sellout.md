@@ -27,7 +27,7 @@ Qui prepari le offerte sulle vendite: quali articoli, con quale sconto, da quand
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/promozioni-sellout -->
+![Promozioni Sellout: la schermata](../assets/img/vendite/promozioni-sellout.png)
 
 L'elenco mostra le promozioni; il doppio clic ne apre la scheda. La scheda ha in alto la testata, che dice quando e dove vale la promozione, e sotto le righe, una per articolo.
 

@@ -26,7 +26,7 @@ Per esempio, devi comunicare una nota di variazione che rettifica una fattura de
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/operazioni-speciali -->
+![Operazioni Speciali: la schermata](../assets/img/contabilita/operazioni-speciali.png)
 
 L'elenco delle operazioni con intestatario, documento e importi; la scheda si apre con **Aggiungi** o **Modifica**.
 

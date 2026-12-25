@@ -29,7 +29,7 @@ La stessa schermata serve il privato che vuole lo scontrino e il cliente con par
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/vendita-al-banco -->
+![Vendita al banco: la schermata](../assets/img/vendite/vendita-al-banco.png)
 
 In alto ci sono cinque schede, da **Cliente 1** a **Cliente 5**: ognuna è una vendita a sé. Quando indichi il cliente, la scheda prende il suo nome; accanto c'è il numero delle righe.
 

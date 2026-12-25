@@ -27,7 +27,7 @@ La commessa è un lavoro o un progetto a cui assegni i documenti. Se per il cant
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/analisi-commessa -->
+![Analisi Commessa: la schermata](../assets/img/vendite/analisi-commessa.png)
 
 In alto scegli la commessa; sotto c'è l'elenco dei documenti e in fondo i totali. I documenti in evidenza sono quelli contati nei totali, quelli annullati sono in grigio.
 

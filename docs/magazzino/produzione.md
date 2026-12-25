@@ -29,7 +29,7 @@ Esempio: per 100 confezioni regalo servono 100 scatole e 300 vasetti. Avvii la p
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/produzione -->
+![Avanzamento Produzione: la schermata](../assets/img/magazzino/produzione.png)
 
 L'elenco parte dalle produzioni aperte. La scheda mostra lo stato (**Da avviare**, **In corso**, **Chiusa**), il costo e, sotto, i **Componenti dalla Distinta Base** prima dell'avvio o i **Movimenti della Produzione** dopo.
 

@@ -31,7 +31,7 @@ Il programma prepara il file ma non lo invia. Chiedi al consulente se questa com
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/spesometro -->
+![Spesometro: la schermata](../assets/img/contabilita/spesometro.png)
 
 In alto il periodo; al centro le pagine **Doc. Emessi (DTE)** e **Doc. Ricevuti (DTR)**; in fondo il numero dei documenti inclusi ed esclusi e i totali.
 

@@ -22,7 +22,7 @@ Il lavoro ha due tempi: prima riempi l'elenco, a mano o facendoti proporre gli a
 
 ## La schermata
 
-<!-- SCHERMATA: casse/frontalini -->
+![Gestione e Stampa Frontalini: la schermata](../assets/img/casse/frontalini.png)
 
 La griglia mostra i frontalini del periodo scelto nei filtri, in partenza quelli di oggi. In fondo ci sono il numero dei frontalini e quello dei **Selezionati**.
 

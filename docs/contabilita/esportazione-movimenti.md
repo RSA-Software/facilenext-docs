@@ -28,7 +28,7 @@ Per esempio, a inizio mese scegli **TeamSystem**, indichi il mese precedente e c
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/esportazione-movimenti -->
+![Esportazione Movimenti: la schermata](../assets/img/contabilita/esportazione-movimenti.png)
 
 A sinistra l'elenco dei formati, con la casella **Cerca uno studio…**; a destra i filtri e, dopo l'esportazione, l'esito con i file da scaricare.
 

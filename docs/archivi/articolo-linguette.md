@@ -28,7 +28,7 @@ Esempio: BIANCHI SPA chiede quando ha comprato l'ultima volta un prodotto. Apri 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articolo-linguette -->
+![Magazzino, documenti e contenuti dell'articolo: la schermata](../assets/img/archivi/articolo-linguette.png)
 
 Premi **Mostra menu** nella [scheda dell'articolo](articolo-scheda.md) e scegli la sezione.
 

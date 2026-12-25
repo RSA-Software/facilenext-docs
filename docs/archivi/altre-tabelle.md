@@ -26,7 +26,7 @@ Per l'anagrafica dei banchi crea prima marche, categorie e modelli.
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/altre-tabelle -->
+![Altre tabelle: la schermata](../assets/img/archivi/altre-tabelle.png)
 
 Ogni tabella è un elenco; la scheda si apre in una finestra. Dove non è indicato altro ci sono solo **Codice** e **Descrizione**, entrambi obbligatori.
 

@@ -26,7 +26,7 @@ Concordi con un cliente di spostare il pagamento: apri la scadenza, cambi **Data
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/scadenza -->
+![Scheda della scadenza: la schermata](../assets/img/scadenze/scadenza.png)
 
 La testata con numero e stato, poi i riquadri dell'intestatario, **Documento**, **Scadenza** e, quando serve, **Giro a Fornitore**.
 

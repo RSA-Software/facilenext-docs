@@ -27,7 +27,7 @@ Quattro stampe per controllare l'inventario prima di chiuderlo.
 
 ## La schermata
 
-<!-- SCHERMATA: inventario/stampe -->
+![Stampe Letture e Articoli: la schermata](../assets/img/inventario/stampe.png)
 
 A sinistra scegli la stampa, a destra compili i suoi campi.
 

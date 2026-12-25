@@ -18,7 +18,7 @@ Stampa le vendite arrivate da casse e bilance con un codice che non esiste in ar
 
 ## La schermata
 
-<!-- SCHERMATA: casse/stampa-scarti-ricezione -->
+![Stampa Scarti da Ricezione: la schermata](../assets/img/casse/stampa-scarti-ricezione.png)
 
 Aperta dal menu chiede il periodo. Aperta dall'esito di una ricezione stampa solo gli scarti di quella ricezione; con **Stampa per periodo** torni alla scelta delle date.
 

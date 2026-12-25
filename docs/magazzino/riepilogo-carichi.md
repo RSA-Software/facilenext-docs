@@ -22,7 +22,7 @@ Riunisce in una stampa i [carichi merci](carico-merci.md) del periodo, di tutti 
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/riepilogo-carichi -->
+![Stampa Riepilogo Carichi: la schermata](../assets/img/magazzino/riepilogo-carichi.png)
 
 Una schermata con i soli filtri e due comandi.
 

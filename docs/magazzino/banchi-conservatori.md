@@ -35,7 +35,7 @@ I banchi conservatori sono i congelatori e i frigoriferi con cui il cliente espo
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/banchi-conservatori -->
+![Banchi Conservatori: la schermata](../assets/img/magazzino/banchi-conservatori.png)
 
 Le cinque voci aprono la stessa schermata. In alto scegli il cliente e il documento; sotto c'è l'elenco dei banchi da spuntare: **Banchi Liberi** nelle consegne, **Banchi Consegnati al Cliente** nel ritiro, dove compare dopo aver scelto cliente e destinazione.
 

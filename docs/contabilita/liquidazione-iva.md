@@ -27,7 +27,7 @@ La schermata **Liquidazione IVA** riassume per sezione vendite e acquisti e comp
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/liquidazione-iva -->
+![Liquidazione IVA: la schermata](../assets/img/contabilita/liquidazione-iva.png)
 
 In alto il periodo; al centro la griglia **Sezioni**; in basso i riquadri **Dai registri IVA**, **Riporti, crediti e acconti** e il risultato **VP14**, con l'indicazione *salvata* o *non salvata*.
 

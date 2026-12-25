@@ -28,7 +28,7 @@ I prezzi già scritti sui listini non cambiano.
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/cancella-variazioni -->
+![Cancellazione Variazioni Listini: la schermata](../assets/img/archivi/cancella-variazioni.png)
 
 In alto listino, periodo e filtri sugli articoli. Nel titolo c'è il numero di variazioni trovate, che si aggiorna a ogni modifica. Sotto, le **Variazioni non cancellate**.
 

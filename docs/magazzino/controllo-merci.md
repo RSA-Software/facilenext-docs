@@ -30,7 +30,7 @@ Se qualcosa non torna, la verifica genera un documento di anomalia da contestare
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/controllo-merci -->
+![Controllo Merci in Entrata: la schermata](../assets/img/magazzino/controllo-merci.png)
 
 In alto ci sono i filtri, sotto la griglia con le righe di tipo Ordine, Ricezione e Carico. Si spuntano solo i carichi; in fondo vedi i totali di quelli spuntati. Un doppio clic apre il carico.
 

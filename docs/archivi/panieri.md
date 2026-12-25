@@ -28,7 +28,7 @@ Esempio: crei *COLAZIONE*, ci metti biscotti, latte e caffè, e la promozione va
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/panieri -->
+![Gestione Panieri: la schermata](../assets/img/archivi/panieri.png)
 
 In alto la tendina **Paniere**, con il numero di articoli di ognuno, e il campo per aggiungere leggendo un codice. Sotto, gli articoli del paniere e i contatori: articoli, selezionati, righe di promozione che lo usano.
 

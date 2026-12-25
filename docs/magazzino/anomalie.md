@@ -25,7 +25,7 @@ Un'anomalia è un documento con le righe che non tornano, per esempio 5 pezzi fa
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/anomalie -->
+![Anomalie: la schermata](../assets/img/magazzino/anomalie.png)
 
 Le due voci **Gestione** aprono lo stesso tipo di elenco, uno per i carichi e uno per i documenti interni. In alto ci sono i filtri per stato, con il numero di documenti di ciascuno; in basso i **Documenti estratti** e il **Totale**. Una riga gialla è un'anomalia contabilizzata ma ancora da risolvere.
 

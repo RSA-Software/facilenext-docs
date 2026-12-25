@@ -26,7 +26,7 @@ Per esempio, ROSSI SRL ti ha affidato una fornitura annuale fatturata in quattro
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/aggregazioni -->
+![Gestione Aggregazioni: la schermata](../assets/img/contabilita/aggregazioni.png)
 
 L'elenco delle aggregazioni con intestatario, anni, numero di documenti e importo. La scheda ha in alto i dati generali e sotto due linguette: **Impostazioni** e, dopo il primo salvataggio, **Documenti**.
 

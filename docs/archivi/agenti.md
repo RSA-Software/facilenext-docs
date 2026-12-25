@@ -30,11 +30,11 @@ Esempio: a un agente riconosci percentuali diverse secondo il cliente. Scegli *S
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/agenti -->
+![Agenti: la schermata](../assets/img/archivi/agenti.png)
 
 **L'elenco** mostra nome, indirizzo e recapiti. **Aggiungi** apre una finestra per il nuovo agente; il doppio clic o **Modifica** aprono la scheda.
 
-<!-- SCHERMATA: archivi/agenti-scheda -->
+![Agenti: la schermata](../assets/img/archivi/agenti-scheda.png)
 
 **La scheda** porta in alto il nome e l'anno di lavoro. Dal menu laterale scegli **Generale**, **Totali**, **Provvigioni** o **Maturato**.
 

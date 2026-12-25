@@ -28,7 +28,7 @@ Per stampare l'elenco usa **Stampa Variazioni Listini**: vedi [Stampe Articoli](
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/variazioni-listini -->
+![Variazioni Listini: la schermata](../assets/img/archivi/variazioni-listini.png)
 
 All'apertura mostra le variazioni di oggi sul listino della ditta. In alto scegli listino e periodo; sotto ci sono le variazioni.
 

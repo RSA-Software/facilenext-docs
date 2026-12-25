@@ -31,11 +31,11 @@ Dalla stessa scheda controlli poi quanto il cliente ti deve, che cosa ha comprat
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/clienti -->
+![Gestione Clienti: la schermata](../assets/img/archivi/clienti.png)
 
 **L'elenco.** Mostra codice, immagine, ragione sociale, indirizzo, città, provincia, telefono, email e partita IVA. Se la finestra è abbastanza larga compaiono anche **Cellulare**, **Cod. Fiscale** e **Fidelity**. Con l'imbuto filtri per **Categoria Economica**. Il doppio clic apre la scheda.
 
-<!-- SCHERMATA: archivi/clienti-scheda -->
+![Gestione Clienti: la schermata](../assets/img/archivi/clienti-scheda.png)
 
 **La scheda.** In alto la fascia blu porta il nome del cliente e i comandi. Il pulsante **Mostra menu**, a destra nella fascia, apre il menu laterale con l'immagine del cliente e le linguette raccolte in gruppi:
 

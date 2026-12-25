@@ -27,7 +27,7 @@ L'ordine ricorrente è un modello. Se ogni martedì consegni la stessa merce a v
 
 ## La schermata
 
-<!-- SCHERMATA: ordini/ordini-ricorrenti -->
+![Ordini ricorrenti: la schermata](../assets/img/ordini/ordini-ricorrenti.png)
 
 L'elenco è fatto come quello degli [ordini clienti](ordini-clienti.md), con in più la colonna **Giro Agente**.
 

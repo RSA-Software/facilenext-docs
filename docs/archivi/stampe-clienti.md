@@ -28,7 +28,7 @@ I clienti si scelgono con un codice iniziale e uno finale. Nei campi collegati a
 
     Nei filtri su descrizione e città scrivi `*ROSSI*` per trovare chi **contiene** ROSSI e `ROSSI*` per chi comincia così. Scrivendo solo `ROSSI` trovi unicamente chi si chiama ROSSI e basta. Il punto interrogativo sta per un carattere qualsiasi.
 
-<!-- SCHERMATA: archivi/stampe-clienti -->
+![Stampe clienti: la schermata](../assets/img/archivi/stampe-clienti.png)
 
 ## Stampa Clienti
 

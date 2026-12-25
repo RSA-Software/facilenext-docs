@@ -26,7 +26,7 @@ Per «RI.BA. 30/60 giorni fine mese» crei un pagamento con **Tipo Pagamento** *
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/pagamenti -->
+![Pagamenti: la schermata](../assets/img/archivi/pagamenti.png)
 
 L'elenco mostra **Codice**, **Descrizione**, **Tipo Pagamento**, **Tipo Scadenza**, **Rate**, **Giorni Inizio Scad.** e **Periodicità**. La scheda si apre in una finestra.
 

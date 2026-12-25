@@ -24,7 +24,7 @@ Carica i file che ricevi dalla sede, dai punti vendita, dai fornitori e dalle ce
 
 ## La schermata
 
-<!-- SCHERMATA: trasferimenti/ricezione-dati -->
+![Ricezione Dati: la schermata](../assets/img/trasferimenti/ricezione-dati.png)
 
 A sinistra c'è l'elenco delle importazioni, con la casella *Cerca un'importazione…*. A destra scegli il file e le opzioni. In basso è spiegato che cosa verrà scritto. L'esito conta i record **Letti**, **Inseriti**, **Aggiornati** e **Scartati**, con le segnalazioni.
 

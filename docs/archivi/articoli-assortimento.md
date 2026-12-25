@@ -28,7 +28,7 @@ Esempio: un prodotto in *NEGOZIO* non ha venduto nulla in un anno. Togli la spun
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-assortimento -->
+![Assortimento Depositi: la schermata](../assets/img/archivi/articoli-assortimento.png)
 
 In alto il riquadro **Esistenza e venduto**; sotto, la tabella degli articoli scelti con una colonna per deposito.
 

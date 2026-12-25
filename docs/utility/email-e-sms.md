@@ -24,7 +24,7 @@ Manda un messaggio libero a clienti, fornitori o contatti della rubrica, senza u
 
 ## La schermata
 
-<!-- SCHERMATA: utility/email-e-sms -->
+![Email e SMS: la schermata](../assets/img/utility/email-e-sms.png)
 
 ## Come si fa
 

@@ -29,7 +29,7 @@ Esempio: vuoi avvisare chi nell'ultimo anno ha comprato articoli di un certo mar
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/liste-di-mailing -->
+![Liste di Mailing: la schermata](../assets/img/archivi/liste-di-mailing.png)
 
 In alto scegli la **Lista** e trovi i comandi per gestirla. Sotto ci sono i clienti della lista, ciascuno con una spunta: all'apertura sono tutti selezionati. Il doppio clic apre la scheda del cliente.
 

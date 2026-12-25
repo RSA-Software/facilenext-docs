@@ -29,7 +29,7 @@ Esempio: chiudi i lotti con meno del 2% di quanto era stato caricato e ne azzeri
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-chiusura-lotti -->
+![Chiusura Lotti: la schermata](../assets/img/archivi/articoli-chiusura-lotti.png)
 
 In alto i criteri, sotto i lotti trovati, già spuntati.
 

@@ -29,7 +29,7 @@ Esempio: il fornitore annuncia l'aumento dal primo del mese. Prepari i prezzi un
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/apporta-variazioni -->
+![Apporta Variazioni: la schermata](../assets/img/archivi/apporta-variazioni.png)
 
 La **Data**, un messaggio con il numero di variazioni in attesa e il riquadro **Variazioni non apportate**.
 

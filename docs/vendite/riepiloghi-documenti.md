@@ -24,7 +24,7 @@ I riepiloghi servono al controllo interno: non sono registri fiscali e si rifann
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/riepiloghi-documenti -->
+![Riepiloghi e statistiche: la schermata](../assets/img/vendite/riepiloghi-documenti.png)
 
 Dove le stampe sono più d'una, le scegli dall'elenco a sinistra; a destra compaiono solo i campi che servono, in basso la spiegazione della stampa scelta.
 

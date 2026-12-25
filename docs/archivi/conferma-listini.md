@@ -29,7 +29,7 @@ Esempio: un prodotto passa da 1,00 a 1,20 euro. La colonna **Prezzo con Vecchio 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/conferma-listini -->
+![Conferma Listini: la schermata](../assets/img/archivi/conferma-listini.png)
 
 In alto il listino e i totali. Con l'imbuto si apre la ricerca dei documenti. Sotto c'è la griglia degli articoli.
 

@@ -26,7 +26,7 @@ La banca si richiama con il codice nelle anagrafiche, sui documenti e nelle scad
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/banche -->
+![Banche: la schermata](../assets/img/archivi/banche.png)
 
 L'elenco mostra **Codice**, **Descrizione**, **Indirizzo**, **Città**, **ABI**, **CAB** e **IBAN**. La scheda si apre in una finestra con i riquadri **Anagrafica**, **Coordinate bancarie** e **Contabilità**.
 

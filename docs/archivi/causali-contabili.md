@@ -27,7 +27,7 @@ La **causale contabile** compila quasi tutta la registrazione al posto tuo. Per 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/causali-contabili -->
+![Causali Contabili: la schermata](../assets/img/archivi/causali-contabili.png)
 
 L'elenco mostra **Codice**, **Descrizione** e **Registro**. La scheda ha i riquadri **Causale**, **Richieste in registrazione**, **Opzioni** e **Righe contabili**.
 

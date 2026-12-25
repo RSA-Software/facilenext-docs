@@ -34,7 +34,7 @@ A sinistra, in **Quale operazione**, scegli da dove arrivano i dati.
 
 ## La schermata
 
-<!-- SCHERMATA: inventario/acquisizione -->
+![Acquisizione ed Esportazione: la schermata](../assets/img/inventario/acquisizione.png)
 
 A destra ci sono i campi dell'operazione scelta e, dopo l'esecuzione, l'esito con le righe non acquisite.
 

@@ -26,7 +26,7 @@ Ogni settimana scegli lo stato **DA CONTROLLARE** e vedi subito le fatture scart
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/cruscotto-fatture -->
+![Cruscotto fatture elettroniche: la schermata](../assets/img/vendite/cruscotto-fatture.png)
 
 - Il riquadro **Selezione**, con periodo e stato.
 - La griglia **Fatture Trasmesse**.

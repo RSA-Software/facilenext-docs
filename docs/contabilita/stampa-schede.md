@@ -26,7 +26,7 @@ Invece di aprire una scheda per volta, scegli un intervallo. Per esempio, a fine
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/stampa-schede -->
+![Stampa Scheda Clienti, Fornitori e Conti: la schermata](../assets/img/contabilita/stampa-schede.png)
 
 Tre schermate con la stessa forma, una per voce di menu: i filtri e i comandi **Stampa** ed **Esp. Excel**.
 

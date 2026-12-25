@@ -28,7 +28,7 @@ Esempio: registri il gestore con **% Commissione** 5 e i tagli 5,00, 7,00 e 8,00
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/buoni-pasto -->
+![Buoni Pasto / Celiachia: la schermata](../assets/img/archivi/buoni-pasto.png)
 
 L'elenco dei gestori, con cliente, commissione e tagli: si vedono solo le colonne dei tagli usati. **Aggiungi** e **Modifica** aprono la finestra del gestore.
 

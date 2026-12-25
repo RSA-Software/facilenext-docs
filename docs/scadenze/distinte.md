@@ -27,7 +27,7 @@ ROSSI SRL manda un bonifico che copre tre fatture e una parte della quarta: inse
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/distinte -->
+![Distinte Incasso e Distinte Pagamento: la schermata](../assets/img/scadenze/distinte.png)
 
 **L'elenco** mostra Numero, Data, codice e nome del cliente o fornitore, Destinazione, Agente, A Mezzo, N. Assegno, Abbuoni, Totale, Mov. Prima Nota, Sez.
 

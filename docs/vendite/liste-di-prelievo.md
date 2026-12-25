@@ -26,7 +26,7 @@ Documenti già registrati: [ordini](../ordini/ordini-clienti.md), DDT o fatture.
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/liste-di-prelievo -->
+![Liste di prelievo: la schermata](../assets/img/vendite/liste-di-prelievo.png)
 
 La schermata si intitola **Stampa Liste Prelievo**. In alto ci sono i filtri, sotto i documenti con la spunta. I documenti annullati sono più chiari.
 

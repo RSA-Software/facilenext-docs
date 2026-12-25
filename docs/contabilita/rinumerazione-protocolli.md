@@ -27,7 +27,7 @@ Per esempio, hai registrato oggi una fattura d'acquisto di dieci giorni fa: rinu
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/rinumerazione-protocolli -->
+![Rinumerazione Protocolli: la schermata](../assets/img/contabilita/rinumerazione-protocolli.png)
 
 A sinistra **Anno e Sezione**, poi i registri in due gruppi (**Ordine per data** e **Ordine per numero documento**), sotto il **Riepilogo**.
 

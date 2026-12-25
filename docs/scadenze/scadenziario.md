@@ -27,7 +27,7 @@ Una scadenza è una rata da incassare o da pagare entro una data. Per esempio, i
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/scadenziario -->
+![Scadenziario Clienti e Fornitori: la schermata](../assets/img/scadenze/scadenziario.png)
 
 In alto i comandi, la ricerca e i filtri; al centro la griglia; in fondo la legenda, il numero di scadenze e il **Totale** di tutte quelle filtrate.
 

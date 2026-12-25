@@ -37,7 +37,7 @@ A sinistra, in **Quale stampa**, scegli la stampa; a destra compaiono i suoi cam
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/stampe-magazzino -->
+![Stampe di Magazzino: la schermata](../assets/img/magazzino/stampe-magazzino.png)
 
 La casella *Cerca una stampa…* restringe l'elenco. I campi cambiano con la stampa scelta.
 

@@ -28,7 +28,7 @@ Gli sconti sono in cascata: il secondo si calcola su ciò che resta dopo il prim
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/varia-sconti -->
+![Variazione Sconti: la schermata](../assets/img/archivi/varia-sconti.png)
 
 In alto filtri, listino e sconti; sotto, l'anteprima con gli sconti attuali, il **Netto attuale** e il **Netto nuovo**.
 

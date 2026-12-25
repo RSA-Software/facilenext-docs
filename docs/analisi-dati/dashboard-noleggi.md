@@ -18,7 +18,7 @@ Mostra dove si trovano i mezzi e gli accessori a noleggio. Si consulta soltanto.
 
 ## La schermata
 
-<!-- SCHERMATA: analisi-dati/dashboard-noleggi -->
+![Dashboard Noleggi: la schermata](../assets/img/analisi-dati/dashboard-noleggi.png)
 
 A sinistra scegli il **Deposito** e leggi **TOTALE RISORSE** e **VALORE DEPOSITO**. Il grafico divide le risorse fra mezzi e accessori, di proprietà o presi in subnoleggio.
 

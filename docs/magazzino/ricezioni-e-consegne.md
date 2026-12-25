@@ -24,13 +24,13 @@ I due elenchi mostrano merce in attesa. Non registrano niente: per far entrare l
 
 ### Ricezione Ordine Fornitore
 
-<!-- SCHERMATA: magazzino/ricezioni-ordini -->
+![Ricezioni e Risorse da Consegnare: la schermata](../assets/img/magazzino/ricezioni-ordini.png)
 
 I documenti partiti da un deposito e non ancora ricevuti, con **Numero**, **Data**, **Stato**, **Fornitore**, **Quantità**, **Consegna** e **Oggetto**.
 
 ### Risorse da Consegnare
 
-<!-- SCHERMATA: magazzino/risorse-da-consegnare -->
+![Ricezioni e Risorse da Consegnare: la schermata](../assets/img/magazzino/risorse-da-consegnare.png)
 
 Le macchine da consegnare ai clienti, con **Codice**, **Descrizione**, **Data**, **Matricole**, **Destinazione**, **Commessa** e **Note**.
 

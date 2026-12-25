@@ -20,7 +20,7 @@ Le quattro schermate si usano in quest'ordine: prima crei i giri, poi vi assegni
 
 ## Giri Agenti
 
-<!-- SCHERMATA: archivi/giri-agenti -->
+![Giri agenti: la schermata](../assets/img/archivi/giri-agenti.png)
 
 | Elemento | Descrizione |
 |---|---|
@@ -32,7 +32,7 @@ Le quattro schermate si usano in quest'ordine: prima crei i giri, poi vi assegni
 
 ## Associazione Giri
 
-<!-- SCHERMATA: archivi/associazione-giri -->
+![Giri agenti: la schermata](../assets/img/archivi/associazione-giri.png)
 
 Dice in quali giri dell'agente passa un cliente, o una sua destinazione, e in quale ordine. Scelto il cliente, in alto leggi se l'associazione esiste già o è nuova.
 

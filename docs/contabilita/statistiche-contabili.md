@@ -26,7 +26,7 @@ Per esempio, per sapere quanto hai speso di trasporti quest'anno usi **Statistic
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/statistiche-contabili -->
+![Statistiche Vendite e Acquisti: la schermata](../assets/img/contabilita/statistiche-contabili.png)
 
 Ogni statistica ha **Periodo** e **Filtri**; vendite e acquisti hanno il **Raggruppamento**, gli acquisti su conto hanno **Conto** e **Ordinamento**.
 

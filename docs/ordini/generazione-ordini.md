@@ -28,7 +28,7 @@ Se cinque clienti ordinano lo stesso articolo, ti serve un ordine solo al fornit
 
 ## La schermata
 
-<!-- SCHERMATA: ordini/generazione-ordini -->
+![Generazione ordini: la schermata](../assets/img/ordini/generazione-ordini.png)
 
 In alto indichi il periodo; sotto, **Ordini Clienti con Righe da Ordinare** elenca gli ordini dei clienti con merce da comprare. Il doppio clic apre l'ordine.
 

@@ -18,7 +18,7 @@ Stampa quanto hai venduto, raggruppato come scegli tu e messo a confronto con lo
 
 ## La schermata
 
-<!-- SCHERMATA: analisi-dati/venduto -->
+![Venduto: la schermata](../assets/img/analisi-dati/venduto.png)
 
 A sinistra scegli la stampa, a destra il periodo e i filtri.
 

@@ -26,7 +26,7 @@ Ogni [agente](agenti.md) può essere collegato a un capo area, che riceve una pr
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/capi-area -->
+![Capi Area: la schermata](../assets/img/archivi/capi-area.png)
 
 Un elenco con nome, indirizzo e recapiti. **Aggiungi** e **Modifica** aprono la finestra con i dati.
 

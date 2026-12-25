@@ -27,7 +27,7 @@ In un **trasfert** consegni al cliente merce di un fornitore, e in cambio il for
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/trasfert-e-concessionari -->
+![Trasfert e concessionari: la schermata](../assets/img/vendite/trasfert-e-concessionari.png)
 
 In alto il periodo; sotto, i pulsanti **Documenti** e **Segnalazioni** cambiano l'elenco mostrato, con il numero di righe di ciascuno.
 

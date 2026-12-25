@@ -25,7 +25,7 @@ Collega al programma l'account WhatsApp Business dell'azienda e mostra se il col
 
 ## La schermata
 
-<!-- SCHERMATA: utility/whatsapp -->
+![Impostazioni WhatsApp: la schermata](../assets/img/utility/whatsapp.png)
 
 Dall'alto in basso trovi **Collegamento**, **Numeri e depositi** e **Diagnostica**. L'ultima parte si vede solo con il permesso sulla diagnostica. Durante il collegamento la pagina si aggiorna da sola ogni 15 secondi.
 

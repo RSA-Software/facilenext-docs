@@ -27,7 +27,7 @@ Un agente incassa da ROSSI SRL e registra l'incasso con Facile Mobile sul suo pa
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/incassi-agente -->
+![Incassi degli agenti: la schermata](../assets/img/scadenze/incassi-agente.png)
 
 **Ricezione Distinte Incasso** ha in alto la provenienza e sotto l'esito, distinta per distinta. **Acquisizione Incassi Agente** ha in alto agente e data e sotto le distinte da confermare.
 

@@ -24,7 +24,7 @@ Gli elenchi sono: fatture, DDT clienti e fornitori, bolle clienti e fornitori, b
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/gestione-documenti -->
+![Gestione dei documenti: la schermata](../assets/img/vendite/gestione-documenti.png)
 
 In alto i comandi, il periodo, il registro e gli stati con il numero di documenti di ciascuno; al centro l'elenco; in fondo **Documenti estratti:** e **Totale:**, che contano tutti i documenti trovati. L'uso generale degli elenchi è in [La finestra di lavoro](../introduzione/finestra-di-lavoro.md).
 

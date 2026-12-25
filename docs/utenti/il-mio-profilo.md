@@ -26,7 +26,7 @@ Hai ricevuto per email la password temporanea: la sostituisci subito con una che
 
 ## La schermata
 
-<!-- SCHERMATA: utenti/il-mio-profilo -->
+![Il mio profilo: la schermata](../assets/img/utenti/il-mio-profilo.png)
 
 In alto il tuo nome con nome utente ed email; sotto i riquadri **Informazioni Personali** e **Accesso**.
 

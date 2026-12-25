@@ -18,7 +18,7 @@ Stampa l'elenco degli articoli collegati alle bilance e le etichette con il nume
 
 ## La schermata
 
-<!-- SCHERMATA: casse/stampe-bilance -->
+![Stampe Bilance: la schermata](../assets/img/casse/stampe-bilance.png)
 
 A sinistra scegli la stampa: **Stampa Articoli Gestione Bilance** o **Stampa Etichette per Banconi**. A destra restringi gli articoli e scegli le opzioni.
 

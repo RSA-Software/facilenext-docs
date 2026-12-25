@@ -27,7 +27,7 @@ Ogni fattura ricevuta compare in elenco con il suo stato. Per esempio, la fattur
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/fatture-elettroniche-passive -->
+![Fatture Elettroniche Passive: la schermata](../assets/img/contabilita/fatture-elettroniche-passive.png)
 
 A sinistra l'elenco dei documenti; a destra il dettaglio di quello scelto, nelle linguette **Fornitore**, **Dettaglio Iva**, **Dettaglio Linee**, **Pagamenti** e **Allegati**. In fondo ci sono periodo, conteggi e totali. All'apertura sono mostrati gli ultimi 15 giorni di acquisizione.
 

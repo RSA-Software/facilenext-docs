@@ -26,7 +26,7 @@ Le giacenze sono separate per deposito. Per esempio, con i depositi *SEDE* e *NE
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/depositi -->
+![Depositi: la schermata](../assets/img/archivi/depositi.png)
 
 L'elenco mostra **Codice**, **Descrizione**, **Registro**, **Telefono 1** e **Telefono 2**. La scheda si apre in una finestra.
 

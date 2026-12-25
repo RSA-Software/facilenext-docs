@@ -28,7 +28,7 @@ Per esempio, a inizio mese scegli i clienti con dello scaduto e con un solo coma
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/estratti-conto -->
+![Calcolo e Invio Estratti Conto: la schermata](../assets/img/scadenze/estratti-conto.png)
 
 In alto i comandi, i filtri e le opzioni di invio; al centro un cliente per riga, con lo scaduto e il saldo; in fondo i totali. Compaiono solo i clienti con scadenze da incassare.
 

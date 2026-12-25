@@ -18,7 +18,7 @@ Riassume in una pagina scadenze, vendite, fatturato e incassi della ditta. Si co
 
 ## La schermata
 
-<!-- SCHERMATA: analisi-dati/dashboard-statistiche -->
+![Dashboard Statistiche: la schermata](../assets/img/analisi-dati/dashboard-statistiche.png)
 
 | Riquadro | Che cosa mostra |
 |---|---|

@@ -26,7 +26,7 @@ Per esempio, una fattura è intestata a due comproprietari: il primo è il clien
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/cointestatari-fatture -->
+![Cointestatari Fatture: la schermata](../assets/img/contabilita/cointestatari-fatture.png)
 
 In alto il riquadro della fattura, sotto la griglia **Cointestatari**.
 

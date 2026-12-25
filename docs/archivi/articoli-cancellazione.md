@@ -28,7 +28,7 @@ Esempio: scegli gli articoli a zero, senza vendite né acquisti da tre anni, e l
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-cancellazione -->
+![Cancellazione Articoli: la schermata](../assets/img/archivi/articoli-cancellazione.png)
 
 In alto i filtri, sotto l'anteprima con i contatori **Esaminati**, **Selezionati**, **Marcati cancellati**, **Rimossi** e **Saltati**.
 

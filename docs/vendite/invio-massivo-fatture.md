@@ -29,7 +29,7 @@ Dopo la fatturazione di fine mese spunti le nuove fatture e premi **Invia allo S
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/invio-massivo-fatture -->
+![Invio massivo fatture elettroniche: la schermata](../assets/img/vendite/invio-massivo-fatture.png)
 
 In alto comandi, periodo (ultimi 30 giorni), registro e stato; al centro le fatture; in fondo la legenda dei colori, quante sono selezionate e il loro totale. Durante l'invio compare l'avanzamento, con completate, saltate ed errori.
 

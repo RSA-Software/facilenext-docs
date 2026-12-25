@@ -18,7 +18,7 @@ Permette agli utenti del programma di scriversi fra loro, uno a uno o in gruppo.
 
 ## La schermata
 
-<!-- SCHERMATA: utility/chat -->
+![Chat: la schermata](../assets/img/utility/chat.png)
 
 L'icona apre un pannello laterale, che resta disponibile sopra qualunque schermata. Con **Apri a pagina intera** vedi l'elenco a sinistra e la conversazione a destra. Il numero sull'icona conta i messaggi non letti.
 

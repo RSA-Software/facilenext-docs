@@ -26,7 +26,7 @@ Riporta i movimenti dei soli articoli contrassegnati come sostanze zuccherine, u
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/registro-zuccheri -->
+![Stampa Registro Sostanze Zuccherine: la schermata](../assets/img/magazzino/registro-zuccheri.png)
 
 Accanto al titolo un contrassegno dice se stai per fare una stampa di prova o definitiva.
 

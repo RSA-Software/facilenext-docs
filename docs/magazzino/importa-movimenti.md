@@ -28,7 +28,7 @@ Inserire a mano centinaia di movimenti è lungo. Qui prepari un foglio con codic
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/importa-movimenti -->
+![Importa Movimenti da Excel: la schermata](../assets/img/magazzino/importa-movimenti.png)
 
 Un riquadro con le impostazioni, uno con il **Formato del Foglio** e, dopo il controllo, l'esito con le righe scartate. Accanto al titolo c'è l'esercizio, cioè l'anno di lavoro.
 

@@ -30,7 +30,7 @@ Esempio: un articolo ha 200 pezzi e in 30 giorni ne ha venduti 2. Gli metti un p
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/analisi-listino -->
+![Analisi Listino da Vendite/Esistenza: la schermata](../assets/img/archivi/analisi-listino.png)
 
 In alto **Depositi, listino e periodo**. L'imbuto apre la selezione degli articoli. La griglia ha un blocco di colonne per ogni deposito, preceduto da **TOTALE DEPOSITI** se ne hai scelti più di uno, e contiene al massimo 500 articoli.
 

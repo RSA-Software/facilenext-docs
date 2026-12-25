@@ -26,7 +26,7 @@ Ogni codice dice quale percentuale applicare o, se l'operazione è senza IVA, pe
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/aliquote-iva -->
+![Aliquote Iva: la schermata](../assets/img/archivi/aliquote-iva.png)
 
 L'elenco mostra **Codice**, **Descrizione**, **Natura** e **% Aliquota**. La scheda ha due linguette: **Generale** e, per i codici già salvati, **Totali IVA**.
 

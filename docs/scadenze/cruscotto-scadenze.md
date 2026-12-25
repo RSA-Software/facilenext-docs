@@ -27,7 +27,7 @@ Per esempio, scegli 90 giorni e vedi se il saldo delle banche, gli incassi e gli
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/cruscotto-scadenze -->
+![Cruscotto Scadenze: la schermata](../assets/img/scadenze/cruscotto-scadenze.png)
 
 In alto il periodo; al centro i riquadri delle entrate e delle uscite; in basso la situazione per banca.
 

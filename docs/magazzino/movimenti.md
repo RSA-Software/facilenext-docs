@@ -28,7 +28,7 @@ La **causale** decide tutto: se il movimento aggiunge o toglie, se è una vendit
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/movimenti -->
+![Movimenti di Magazzino: la schermata](../assets/img/magazzino/movimenti.png)
 
 L'elenco mostra i movimenti dal 1° gennaio dell'anno di lavoro. Nella scheda i riquadri raccolgono documento, tabelle collegate, articolo, quantità e valori, sconti e note; in fondo ci sono il deposito e il totale calcolato.
 

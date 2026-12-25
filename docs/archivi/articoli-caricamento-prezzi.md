@@ -29,7 +29,7 @@ Esempio: apri uno scatolone, leggi il codice a barre, scrivi il prezzo e premi +
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-caricamento-prezzi -->
+![Caricamento Prezzi: la schermata](../assets/img/archivi/articoli-caricamento-prezzi.png)
 
 In alto l'articolo, i prezzi e la classificazione; il titolo mostra il listino su cui lavori. Sotto c'è l'elenco **Caricati in questa sessione**.
 

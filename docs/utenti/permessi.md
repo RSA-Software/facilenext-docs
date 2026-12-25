@@ -26,7 +26,7 @@ Per esempio, il magazzino può consultare i fornitori ma non modificarli: per qu
 
 ## La schermata
 
-<!-- SCHERMATA: utenti/permessi -->
+![Permessi: la schermata](../assets/img/utenti/permessi.png)
 
 In alto **Gruppo Utenti** e **Cerca**; sotto la tabella **Schermate**, una riga per schermata, con le voci collegate rientrate sotto la principale.
 

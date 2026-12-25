@@ -28,7 +28,7 @@ Esempio: BIANCHI SPA per te è il cliente 120, per il fornitore è il cliente *A
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/agganci-documenti -->
+![Agganci Trasf. Documenti: la schermata](../assets/img/archivi/agganci-documenti.png)
 
 In alto il riquadro **Aggancio**, con un'indicazione che dice se è nuovo o già registrato; sotto i **Codici sul Documento Trasferito** e l'elenco degli agganci del fornitore. Clicca una riga per caricarla.
 

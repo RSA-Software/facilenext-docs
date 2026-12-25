@@ -18,7 +18,7 @@ Stampa il venduto di ogni agente nel dettaglio, o mette a confronto due anni int
 
 ## La schermata
 
-<!-- SCHERMATA: analisi-dati/venduto-agenti -->
+![Venduto Agenti: la schermata](../assets/img/analisi-dati/venduto-agenti.png)
 
 | Gruppo | Stampe |
 |---|---|

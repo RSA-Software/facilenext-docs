@@ -28,7 +28,7 @@ Ogni registrazione parte da una causale contabile (il tipo di operazione: fattur
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/prima-nota -->
+![Gestione Prima Nota: la schermata](../assets/img/contabilita/prima-nota.png)
 
 L'elenco **Gestione Prima Nota** ha in alto i comandi, la casella **Cerca** e il pulsante a imbuto che apre i filtri. In fondo alle colonne **Dare** e **Avere** ci sono le somme. Le righe dei fornitori sono in rosso, quelle senza cliente né fornitore in verde.
 

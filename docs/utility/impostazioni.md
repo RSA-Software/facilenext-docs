@@ -31,7 +31,7 @@ Le prime due vanno ripetute su ogni PC, e anche su ogni browser dello stesso PC.
 
 ## La schermata
 
-<!-- SCHERMATA: utility/impostazioni -->
+![Impostazioni: la schermata](../assets/img/utility/impostazioni.png)
 
 A sinistra, sotto **Quali impostazioni**, scegli la voce; a destra ne compili i dati.
 

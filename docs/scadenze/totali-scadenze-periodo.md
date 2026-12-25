@@ -26,7 +26,7 @@ Per esempio, prima di fissare un acquisto importante controlli se nei prossimi 6
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/totali-scadenze-periodo -->
+![Totali Scadenze Periodo: la schermata](../assets/img/scadenze/totali-scadenze-periodo.png)
 
 In alto la data di riferimento, sotto un prospetto per i clienti e uno per i fornitori.
 

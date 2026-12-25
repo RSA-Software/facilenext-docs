@@ -32,7 +32,7 @@ Raccoglie quattro stampe sulle vendite: due per chi consegna la merce, una sui c
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/stampe-vendite -->
+![Stampe vendite: la schermata](../assets/img/vendite/stampe-vendite.png)
 
 A sinistra scegli la stampa, a destra compili i campi. In fondo una nota dice quali documenti entrano.
 

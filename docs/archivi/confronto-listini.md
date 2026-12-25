@@ -27,7 +27,7 @@ Esempio: il listino del secondo negozio dovrebbe essere uguale al primo. Li conf
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/confronto-listini -->
+![Confronto Differenze Listini: la schermata](../assets/img/archivi/confronto-listini.png)
 
 In alto i due listini e i filtri; sotto, le differenze, con quante sono in tutto, quante a video e quante spuntate.
 

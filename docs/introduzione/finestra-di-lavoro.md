@@ -8,7 +8,7 @@ description: Menu, linguette, ricerca rapida, scorciatoie, elenchi, schede, mess
 Tutte le schermate stanno nella stessa cornice: il menu a sinistra, le linguette e i pulsanti generali in alto, la
 schermata al centro. Le altre pagine del manuale danno per noto quello che leggi qui.
 
-<!-- SCHERMATA: introduzione/finestra-di-lavoro -->
+![La finestra di lavoro: la schermata](../assets/img/introduzione/finestra-di-lavoro.png)
 
 ## Il menu
 
@@ -96,7 +96,7 @@ funzione sono indicati nella pagina della schermata che li usa.
 Premi ++f1++, o **Guida di questa schermata** in alto: a destra si apre il manuale, già alla pagina della schermata che stai
 usando. Se passi a un'altra schermata cambia pagina anche la guida.
 
-<!-- SCHERMATA: introduzione/guida -->
+![La finestra di lavoro: la schermata](../assets/img/introduzione/guida.png)
 
 - Per chiuderla premi di nuovo ++f1++, oppure la **X**. ++esc++ la chiude quando stai leggendo il manuale.
 - **Apri in una nuova scheda** mostra la stessa pagina a tutta larghezza.

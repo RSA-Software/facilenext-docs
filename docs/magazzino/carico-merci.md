@@ -29,7 +29,7 @@ Esempio: BIANCHI SPA consegna 10 cartoni con il DDT 125. Crei un carico con quel
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/carico-merci -->
+![Carico Merci: la schermata](../assets/img/magazzino/carico-merci.png)
 
 La voce di menu apre l'elenco dei carichi. Aprendone uno, o creandone uno nuovo, compare la scheda, con i comandi in alto e quattro linguette: **Righe**, **Totali**, **Note** e **Allegati**. **Totali** e **Allegati** si aprono solo dopo il primo salvataggio.
 

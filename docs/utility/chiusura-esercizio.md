@@ -29,7 +29,7 @@ La chiusura porta a zero tutti i conti dell'anno. I conti patrimoniali (cassa, b
 
 ## La schermata
 
-<!-- SCHERMATA: utility/chiusura-esercizio -->
+![Chiusura Esercizio: la schermata](../assets/img/utility/chiusura-esercizio.png)
 
 A sinistra, sotto **Quale procedura**, scegli l'operazione; a destra compili i dati e poi leggi l'esito.
 

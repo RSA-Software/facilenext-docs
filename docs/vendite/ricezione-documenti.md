@@ -27,7 +27,7 @@ L'agente consegna la merce e stampa la fattura sul posto. La sera premi **Antepr
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/ricezione-documenti -->
+![Ricezione fatture e DDT: la schermata](../assets/img/vendite/ricezione-documenti.png)
 
 In alto **Da Dove Arrivano** i documenti; sotto **Documenti della Consegna**, con i contatori **Letti**, **Importabili** (poi **Importati**), **Scartati** ed **Errori**.
 

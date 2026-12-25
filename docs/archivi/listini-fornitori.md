@@ -28,7 +28,7 @@ Esempio: BIANCHI SPA ti manda il listino in un foglio. Lo salvi in formato CSV, 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/listini-fornitori -->
+![Gestione Listini Fornitori: la schermata](../assets/img/archivi/listini-fornitori.png)
 
 In alto scegli il **Fornitore**; sotto compaiono le sue righe. Il colore giallo segnala le righe in cui l'articolo è stato riconosciuto solo per somiglianza, dal codice del fornitore: controllale e conferma il collegamento.
 

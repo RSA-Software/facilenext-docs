@@ -27,7 +27,7 @@ Le voci hanno tre livelli: il **mastro** raggruppa i **conti**, il conto raggrup
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/piano-dei-conti -->
+![Piano dei conti: la schermata](../assets/img/archivi/piano-dei-conti.png)
 
 Mastri, conti e sottoconti sono tre elenchi, ciascuno con **Dare**, **Avere** e **Saldo** dell'anno. La scheda si apre in una finestra e in basso ha il riquadro **Saldi per sezione**.
 

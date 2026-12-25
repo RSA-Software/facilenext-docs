@@ -27,7 +27,7 @@ I corrispettivi sono gli incassi al pubblico, registrati a totale. Se vendi beni
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/ventilazione-corrispettivi -->
+![Ventilazione Corrispettivi: la schermata](../assets/img/contabilita/ventilazione-corrispettivi.png)
 
 In alto il periodo, sotto il **Prospetto di Ventilazione** con una riga per sezione; in fondo i totali e **Totale Iva Vendite**.
 

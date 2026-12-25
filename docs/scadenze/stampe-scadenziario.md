@@ -26,7 +26,7 @@ Devi sollecitare i clienti in ritardo: scegli **Stampa Solleciti**, indichi i pe
 
 ## La schermata
 
-<!-- SCHERMATA: scadenze/stampe-scadenziario -->
+![Stampe dello scadenziario: la schermata](../assets/img/scadenze/stampe-scadenziario.png)
 
 A sinistra l'elenco delle voci con la ricerca **Cerca una voce…**; a destra i filtri della voce scelta.
 

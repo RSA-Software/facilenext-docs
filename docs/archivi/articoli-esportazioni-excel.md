@@ -26,7 +26,7 @@ Ogni tracciato, cioè ogni insieme di colonne, risponde a una domanda diversa. P
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-esportazioni-excel -->
+![Esportazioni su Excel: la schermata](../assets/img/archivi/articoli-esportazioni-excel.png)
 
 In alto tracciato e filtri; sotto, le righe estratte.
 

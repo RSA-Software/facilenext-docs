@@ -8,7 +8,7 @@ description: Entrare in Facile Next, confermare l'accesso con il codice dal tele
 Facile Next si apre dal browser, all'indirizzo della tua azienda. Ti servono l'indirizzo, il nome utente e la password
 che ti ha dato l'amministratore, cioè la persona che gestisce gli utenti.
 
-<!-- SCHERMATA: introduzione/accesso -->
+![Accesso al programma: la schermata](../assets/img/introduzione/accesso.png)
 
 ## Entrare
 

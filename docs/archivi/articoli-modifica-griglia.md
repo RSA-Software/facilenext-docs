@@ -29,7 +29,7 @@ Esempio: hai ricevuto da un fornitore l'elenco dei prodotti che non farà più. 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-modifica-griglia -->
+![Modifica Articoli da Griglia: la schermata](../assets/img/archivi/articoli-modifica-griglia.png)
 
 In testata ci sono **Deposito** e **Listino**: decidono quali esistenze, ubicazioni e prezzi si vedono. Accanto, **Cerca nella griglia** e i contatori degli articoli in griglia, selezionati e da salvare.
 

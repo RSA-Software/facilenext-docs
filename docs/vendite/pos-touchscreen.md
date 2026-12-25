@@ -30,7 +30,7 @@ Fa in una schermata sola tutto il lavoro del cassiere: vendita, sconti, resi, pa
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/pos-touchscreen -->
+![Pos TouchScreen: la schermata](../assets/img/vendite/pos-touchscreen.png)
 
 La cassa si apre a schermo intero, se il browser lo permette.
 

@@ -38,7 +38,7 @@ Ogni documento attraversa degli **stati**, scritti nella pastiglia accanto al ti
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/documento -->
+![Scheda del documento: la schermata](../assets/img/vendite/documento.png)
 
 In alto il titolo, con il tipo e il numero del documento, lo stato e i comandi. **Mostra menu** apre a destra le sezioni:
 

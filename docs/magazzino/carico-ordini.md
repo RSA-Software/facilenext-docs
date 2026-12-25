@@ -28,7 +28,7 @@ Esempio: hai ordinato 100 pezzi a BIANCHI SPA e ne arrivano 80. Scrivi 80, crei 
 
 ## La schermata
 
-<!-- SCHERMATA: magazzino/carico-ordini -->
+![Carico da Ordini: la schermata](../assets/img/magazzino/carico-ordini.png)
 
 Dopo la scelta del **Fornitore** vedi gli **Ordini da Ricevere**; scegliendone uno compaiono le **Righe dell'Ordine**.
 

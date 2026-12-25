@@ -26,7 +26,7 @@ Per esempio, per la riconciliazione di fine mese scegli mastro, conto e sottocon
 
 ## La schermata
 
-<!-- SCHERMATA: contabilita/scheda-conto -->
+![Scheda Conto: la schermata](../assets/img/contabilita/scheda-conto.png)
 
 Come le schede cliente e fornitore: comandi, filtri, movimenti e totali. Le righe dei fornitori sono in rosso, quelle senza intestatario in verde.
 

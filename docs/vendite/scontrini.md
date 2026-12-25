@@ -27,7 +27,7 @@ Gli scontrini nascono dalla [Vendita al banco](vendita-al-banco.md) e dal [Pos T
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/scontrini -->
+![Scontrini: la schermata](../assets/img/vendite/scontrini.png)
 
 **Gestione Scontrini** apre l'elenco **Scontrini** con gli scontrini di oggi. In fondo ci sono **Scontrini estratti** e **Totale**. Il doppio clic su una riga apre la scheda dello scontrino, con le righe vendute, i pagamenti e l'IVA.
 

@@ -25,7 +25,7 @@ Raccoglie le spese sanitarie dei clienti in un file e lo trasmette al Sistema Te
 
 ## La schermata
 
-<!-- SCHERMATA: trasferimenti/invio-dati-730 -->
+![Invio Dati 730 Precompilati: la schermata](../assets/img/trasferimenti/invio-dati-730.png)
 
 In alto ci sono il periodo e il tipo di invio. I riquadri **Configurazione**, **Struttura Sanitaria** (o **Professionista**) e **Credenziali per l’Invio** mostrano i dati che verranno usati. Dopo l'invio compare l'esito.
 

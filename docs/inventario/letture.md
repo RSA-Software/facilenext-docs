@@ -28,7 +28,7 @@ Registrare una lettura non cambia l'esistenza: succede solo con la [chiusura](ch
 
 ## La schermata
 
-<!-- SCHERMATA: inventario/letture -->
+![Letture Inventario: la schermata](../assets/img/inventario/letture.png)
 
 L'elenco mostra le letture, con il loro numero e la **Quantità** totale in fondo. La scheda resta aperta per inserire più articoli di seguito: mostra l'ultima lettura registrata e quante ne hai fatte nella sessione.
 

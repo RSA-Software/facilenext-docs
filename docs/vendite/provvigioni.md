@@ -29,7 +29,7 @@ Per esempio: una fattura a ROSSI SRL di 1.000 euro con provvigione al 5% dà 50 
 
 ## La schermata
 
-<!-- SCHERMATA: vendite/provvigioni -->
+![Provvigioni: la schermata](../assets/img/vendite/provvigioni.png)
 
 **Gestione Provvigioni** è l'elenco **Provvigioni**, una riga per documento, dal 1° gennaio a oggi. Il doppio clic apre la scheda della provvigione.
 

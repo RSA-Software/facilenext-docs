@@ -26,7 +26,7 @@ Ogni listino ha un codice e un nome, per esempio 1 *PUBBLICO* e 2 *RIVENDITORI*.
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/tabella-listini -->
+![Tabella Listini: la schermata](../assets/img/archivi/tabella-listini.png)
 
 L'elenco mostra la **Descrizione** dei listini. La scheda si apre in una finestra.
 

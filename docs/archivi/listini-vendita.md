@@ -31,7 +31,7 @@ Per cambiare molti prezzi con una percentuale usa [Varia Listini](varia-listini.
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/listini-vendita -->
+![Gestione Listini di Vendita: la schermata](../assets/img/archivi/listini-vendita.png)
 
 La schermata si apre sul filtro, che poi si riapre con l'imbuto. Il riquadro **Listini affiancati** dice quali tre listini vedere: parte da 1, 2 e 3. Sotto c'è la griglia, che carica al massimo 2000 articoli.
 

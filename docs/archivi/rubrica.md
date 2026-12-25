@@ -30,7 +30,7 @@ Puoi anche importare in un colpo solo clienti, fornitori e agenti.
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/rubrica -->
+![Rubrica: la schermata](../assets/img/archivi/rubrica.png)
 
 L'elenco mostra nome, telefono e cellulare e, se la finestra è abbastanza larga, categoria, indirizzo ed email. **Aggiungi** e **Modifica** aprono la finestra del contatto.
 

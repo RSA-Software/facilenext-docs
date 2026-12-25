@@ -30,7 +30,7 @@ Esempio: ROSSI SRL compra i surgelati da un agente, con consegna refrigerata, e 
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/associazione-gruppi -->
+![Associazione Gruppi: la schermata](../assets/img/archivi/associazione-gruppi.png)
 
 In alto indichi a chi e a che cosa si riferisce la regola, sotto i **Dati Associati**. In fondo ci sono le associazioni già registrate per il cliente: clicca una riga per caricarla.
 

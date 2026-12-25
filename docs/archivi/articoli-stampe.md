@@ -28,7 +28,7 @@ Esempio: prima di un ordine scegli **Stampa Articoli Sottoscorta**, indichi il d
 
 ## La schermata
 
-<!-- SCHERMATA: archivi/articoli-stampe -->
+![Stampe Articoli: la schermata](../assets/img/archivi/articoli-stampe.png)
 
 A sinistra l'elenco delle stampe, con una casella per cercarle. A destra i criteri, che cambiano secondo la stampa.
 
