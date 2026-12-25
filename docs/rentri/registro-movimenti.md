@@ -112,14 +112,15 @@ Il significato completo è nella tabella [Causali Operazioni](anagrafiche.md).
 | Comando | Effetto |
 |---|---|
 | **Duplica** | Crea una copia con la data di oggi, senza progressivo |
-| **Elimina** | Cancella un movimento mai trasmesso. Leggi l'avviso nelle note prima di usarlo |
-| **Invio** | Trasmette il movimento selezionato |
+| **Elimina** | Cancella, dopo una conferma, un movimento mai trasmesso o respinto |
+| **Invio** | Trasmette il movimento selezionato, anche se era stato respinto |
 | **Scarica Esiti** | Legge dal portale gli esiti in attesa del registro scelto, o di tutti i registri. Ne legge al massimo 100 per volta |
 | **Ricevuta** | Scarica la ricevuta del movimento |
 | **Assegna Progressivi** | Numera, in ordine di data, i movimenti non ancora inviati dell'anno in corso e del precedente |
 | **Rettifica** | Prepara la correzione di un movimento accettato |
 | **Annulla** | Annulla un movimento accettato |
-| **SALVA**, **INVIO**, **RICEVUTA**, **ESITO** | Gli stessi comandi, dalla scheda. ++f2++ equivale a **SALVA** |
+| **SALVA**, **INVIO**, **RICEVUTA** | Gli stessi comandi, dalla scheda. ++f2++ equivale a **SALVA** |
+| **ESITO** | Nella scheda, legge dal portale l'esito di quel solo movimento e aggiorna la fascia in testa |
 
 ## Come si fa
 
@@ -142,7 +143,7 @@ Il significato completo è nella tabella [Causali Operazioni](anagrafiche.md).
 
 1. Apri la scheda del movimento con la X rossa.
 2. Correggi i dati e premi **SALVA**.
-3. Premi **INVIO** dalla scheda. Il comando **Invio** dell'elenco lo rifiuta.
+3. Premi **INVIO** dalla scheda, oppure **Invio** dall'elenco.
 
 ### Rettificare un movimento accettato
 
@@ -166,7 +167,9 @@ Il significato completo è nella tabella [Causali Operazioni](anagrafiche.md).
 | *Deve essere eseguita la numerazione dei Progressivi!* / *Prima dell'invio è necessario attribuire i progressivi.* | Il movimento non ha progressivo | Premi **Assegna Progressivi** |
 | *I movimenti vanno inviati a Rentri in ordine di progressivo: prima va inviato il progressivo …* | C'è un movimento precedente da inviare | Invia prima quello indicato |
 | *Progressivi non consecutivi: eseguire l'attribuzione dei progressivi prima dell'invio. Manca il progressivo …* | C'è un vuoto nella numerazione | Premi **Assegna Progressivi** |
-| *Il movimento è già stato inviato!* | È in attesa, accettato o respinto | Se è respinto, invialo dalla scheda |
+| *Il movimento è già stato inviato!* | È in attesa di esito o già accettato | Leggi l'esito con **Scarica Esiti**; se è accettato e va corretto, usa **Rettifica** |
+| *Rentri non ha ancora dato l'esito di questo movimento: riprova fra qualche minuto.* | Hai premuto **ESITO** nella scheda e il portale sta ancora elaborando | Riprova più tardi |
+| *Vuoi eliminare il movimento selezionato? L'operazione non si può annullare.* | Conferma di **Elimina** | **Elimina** cancella il movimento, **Annulla** lo lascia dov'è |
 | *Il movimento non è stato inviato!* | Hai chiesto la ricevuta di un movimento da inviare | Invialo |
 | *Nessuna ricevuta trovata* | Il portale non ha ancora la ricevuta | Riprova più tardi |
 | *Il movimento non è stato accettato da Rentri!* / *La registrazione non è stata inviata correttamente a Rentri* | Si rettificano e si annullano solo i movimenti accettati | Scarica gli esiti; se è respinto, correggilo |
@@ -188,10 +191,6 @@ Il significato completo è nella tabella [Causali Operazioni](anagrafiche.md).
 | *Non viene specificata la Data Iniziale* / *Non viene specificata la Data Finale* / *Non viene specificato il Registro* | In **Movimenti Acquisiti Rentri** manca un filtro | Compila tutti e tre |
 
 ## Note
-
-!!! warning "Leggi bene la domanda di Elimina"
-
-    **Elimina** chiede *Vuoi annullare la cancellazione del record?*. **No** cancella il movimento, **Si** lo lascia dov'è.
 
 !!! warning "L'annullamento non torna indietro"
 

@@ -21,11 +21,7 @@ Gli elenchi che movimenti e formulari usano per i loro codici. Quasi tutti si sc
 1. Apri la tabella dal menu.
 2. Premi **Scarica**: il programma legge i dati dal portale e l'elenco si aggiorna.
 
-Le codifiche hanno sempre le stesse tre colonne: **Id**, **Code** (il codice ufficiale) e **Nome** (il significato). Sono dati del portale: non modificarli.
-
-!!! warning "Attenzione al doppio clic"
-
-    Nelle codifiche non ci sono **Aggiungi** e **Modifica**, ma il doppio clic su una riga apre lo stesso la scheda di modifica. Chiudila senza salvare.
+Le codifiche hanno sempre le stesse tre colonne: **Id**, **Code** (il codice ufficiale) e **Nome** (il significato). Sono dati del portale: si consultano e non si modificano.
 
 <!-- SCHERMATA: rentri/anagrafiche -->
 
@@ -37,7 +33,7 @@ La scheda mostra i dati del registro (**Identificativo**, **Descrizione**, date 
 
 ## Unità Locali
 
-Le sedi operative dell'azienda iscritte al portale: **Iscritti Sito**, **Iscritti Operatore**, **Data Iscrizione**, **Denominazione Operatore**, **Nome**, **Sede Legale**. Con **Scarica** le aggiorni. La scheda contiene anche indirizzo e attività svolte.
+Le sedi operative dell'azienda iscritte al portale: **Iscritti Sito**, **Iscritti Operatore**, **Data Iscrizione**, **Denominazione Operatore**, **Nome**, **Sede Legale**. Con **Scarica** le aggiorni. La scheda contiene anche l'indirizzo e le attività svolte: **Centro Raccolta**, **Produzione**, **Recupero**, **Smaltimento**, **Trasporto**, **Intermediazione**.
 
 ## Attività
 

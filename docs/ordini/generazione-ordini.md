@@ -11,7 +11,7 @@ Qui il programma prepara gli ordini al posto tuo: ai fornitori, partendo da quel
 
 !!! info "In sintesi"
 
-    - **Dove si trova:** Ordini ▸ Generazione Ordini a Fornitori; Ordini ▸ Stampa Situazione Articoli; Ordini ▸ Ordini Clienti ▸ Rissortimento Punti Vendita da Vendite.
+    - **Dove si trova:** Ordini ▸ Generazione Ordini a Fornitori; Ordini ▸ Stampa Situazione Articoli; Ordini ▸ Ordini Clienti ▸ Riassortimento Punti Vendita da Vendite.
     - **Quando si usa:** quando i clienti hanno ordinato merce che non hai, o quando un negozio va rifornito.
 
 ---
@@ -86,7 +86,7 @@ La proposta è la quantità venduta. Se l'articolo ha una scorta minima, è quel
 
 Prepara l'ordine per rifornire un negozio dal deposito centrale.
 
-1. Apri **Ordini ▸ Ordini Clienti ▸ Rissortimento Punti Vendita da Vendite**.
+1. Apri **Ordini ▸ Ordini Clienti ▸ Riassortimento Punti Vendita da Vendite**.
 2. Indica il periodo e il **Punto Vendita da Riassortire**. Se vuoi, restringi per articolo, reparto, fornitore o altro.
 3. Premi **Cerca Vendite**: compaiono gli articoli venduti con la quantità proposta.
 4. Correggi **Quantità da Ordinare** dove serve.

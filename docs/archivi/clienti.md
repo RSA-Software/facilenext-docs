@@ -60,7 +60,7 @@ Questa pagina descrive il gruppo **Anagrafica**. Per gli altri vedi [Le altre li
 
 | Elemento | Descrizione |
 |---|---|
-| **Codice** | Numero che identifica il cliente. Lo assegna il programma al primo salvataggio e poi non cambia più. |
+| **Codice** | Numero che identifica il cliente. Il programma propone il primo libero e puoi scriverne un altro; dopo il primo salvataggio non cambia più. |
 | **Rag. Sociale 1 / Cognome** | Obbligatorio, fino a 45 caratteri. Per una persona fisica è il cognome. Viene salvato in maiuscolo. |
 | **Rag. Sociale 2 / Nome** | Il seguito della ragione sociale, oppure il nome della persona. Fino a 45 caratteri. |
 | **Tipo Persona** | FISICA per privati e ditte individuali, GIURIDICA per le società. |
@@ -96,7 +96,7 @@ Nei campi collegati a una tabella scrivi il codice, oppure premi la lente, la ba
 | **Cod. Destinatario** | Il codice di 7 caratteri con cui aziende e professionisti ricevono le fatture elettroniche. |
 | **Formato** | STANDARD, oppure il formato chiesto da alcune catene della grande distribuzione. |
 | **Ufficio U.R.I.**, **Numero R.E.A.**, **Capitale Sociale**, **In Liquidazione** | I dati di iscrizione al Registro delle Imprese. |
-| **Data Acquisizione** | Quando è diventato tuo cliente. Alla creazione è la data di oggi. |
+| **Data Acquisizione** | Quando è diventato tuo cliente. Su una scheda nuova è proposta la data di oggi: puoi cambiarla. |
 | **Data Cessazione**, **Causale Cessazione** | Quando e perché il rapporto è finito. |
 | **Tipo Doc. Predefinito** | Il documento che emetti di solito a questo cliente. |
 | **Trasporto a Cura** | VETTORE, MITTENTE o DESTINATARIO. |
@@ -212,15 +212,22 @@ L'Agenzia delle Entrate rilascia a ogni partita IVA un codice QR con i dati per 
 2. Trascina il file nel riquadro, oppure sceglilo dal computer.
 3. Con la matita scrivi una **Descrizione** e salvala. Il file compare nell'elenco con la sua data.
 
+Per riaverlo sul computer premi il pulsante **Scarica** sulla riga del file.
+
 ## Controlli e messaggi
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *I dati sono stati correttamente salvati!* | Il salvataggio è riuscito. | Niente. |
-| *La Ragione Sociale 1 non può essere vuota* | Manca la ragione sociale o il cognome. | Compila **Rag. Sociale 1 / Cognome**. |
+| *Manca il codice del cliente: scrivi un numero maggiore di zero.* | Il **Codice** è vuoto o zero. | Scrivi un codice. |
+| *Manca la ragione sociale (o il cognome) del cliente.* | **Rag. Sociale 1 / Cognome** è vuoto. | Compila il campo. |
+| *La Ragione Sociale 1 non può essere vuota* | Come sopra, premendo **Salva** da un'altra linguetta. | Compila **Rag. Sociale 1 / Cognome** in **Generale**. |
+| *In archivio esiste già un record con lo stesso codice.* | Hai scritto un codice già usato. | Scegline un altro. |
+| *Il codice &lt;numero&gt; non si può usare: per questa ditta i codici vanno da &lt;numero&gt; a &lt;numero&gt;.* | Nella ditta è impostato un intervallo per i codici dei clienti. | Scrivi un codice compreso nell'intervallo, o lascia quello proposto. |
+| *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un altro utente ha usato il codice proposto. | Prendi nota del codice nuovo. |
 | *Il codice del Tipo di Pagamento non è valido o disponibile.* | Il pagamento indicato non esiste più. Messaggi simili riguardano banca, trasportatore, agente, zona e le altre tabelle. | Scegli il codice dall'elenco con la lente. |
 | *Il codice della tessera fidelity è già presente in archivio* | La tessera indicata è di un altro cliente. | Controlla il codice della tessera. |
-| *L'albo gestori ambientali deve avere : 2 Lettere / 6 numeri* | Il numero di iscrizione nella linguetta **Rentri** non ha la forma richiesta. | Scrivi due lettere maiuscole, la barra e sei cifre. |
+| *Il formato dell'Albo Gestori Ambientali non è corretto* | Il numero di iscrizione nella linguetta **Rentri** non ha la forma richiesta. | Scrivi due lettere maiuscole, la barra e sei cifre. |
 | *Il cliente indicato come precedente non esiste.* | Il codice in **Cliente Precedente** non corrisponde a nessuno. | Scegli il cliente dall'elenco o svuota il campo. |
 | *Il cliente indicato come precedente è già collegato a questo cliente.* | I due clienti si indicherebbero a vicenda. | Indica il cliente giusto o svuota il campo. |
 | *Il record è stato modificato da un altro nodo della rete.* | Un altro utente ha salvato lo stesso cliente mentre lo modificavi. | Torna all'elenco, riapri il cliente e ripeti la modifica. |
@@ -231,7 +238,7 @@ L'Agenzia delle Entrate rilascia a ogni partita IVA un codice QR con i dati per 
 | *Impossibile acquisire i dati!* | Il testo letto non è un codice QR dell'Agenzia delle Entrate. | Ripeti la lettura, o compila a mano. |
 | *Codice Fiscale Cliente non impostato!* | Manca un dato per l'autorizzazione al trattamento dei dati. Messaggi simili riguardano indirizzo, città e i dati della tua azienda. | Completa il dato indicato: quelli dell'azienda stanno in [Ditte](ditte.md). |
 | *Mancano i dati del titolare/legale rappresentante!* | Serve per il modulo di fidejussione. | Inseriscilo nella linguetta **Titolare/Rappr. Legale**. |
-| *Vuoi annullare la cancellazione del record?* | Hai premuto il cestino su un allegato. | Attenzione: **No** elimina l'allegato, **Si** lo conserva. |
+| *Vuoi eliminare l'allegato? L'operazione non si può annullare.* | Hai premuto il cestino su un allegato. | **Elimina** lo cancella, **Annulla** lo conserva. |
 | *Nessun cliente da esportare.* | La ricerca o il filtro non trovano clienti. | Allarga la ricerca. |
 
 ## Note

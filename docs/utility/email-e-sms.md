@@ -65,7 +65,8 @@ Manda un messaggio libero a clienti, fornitori o contatti della rubrica, senza u
 | *&lt;nome&gt; non ha numeri di cellulare.* | La voce della rubrica ha solo numeri fissi. | Aggiungi il cellulare nella [rubrica](../archivi/rubrica.md). |
 | *Per inviare il testo inserito è necessario inviare più di un messaggio!* | Il testo supera la lunghezza di un SMS. | Conferma, o annulla e accorcia il testo. |
 | *Il messaggio è partito, ma questi numeri non sono validi e sono stati scartati: &lt;numeri&gt;* | Alcuni numeri sono sbagliati. | Correggili e rimanda solo a quelli. |
-| *Sms Provider non valido* | Nella ditta non è scelto il fornitore degli SMS. | Impostalo nella scheda della ditta. |
+| *Il Provider SMS non è impostato: sceglilo nella scheda della ditta, linguetta Comunicazioni, riquadro SMS.* | Nella ditta non è scelto il fornitore degli SMS. | Sceglilo nella scheda della [ditta](../archivi/ditte.md). |
+| *Per inviare gli SMS manca il campo &lt;campo&gt;: compilalo nella scheda della ditta, linguetta Comunicazioni, riquadro SMS.* | Manca **Email Provider**, **Utente**, **Password** o **Token**, secondo il fornitore scelto. | Compila il campo indicato. |
 
 ## Vedi anche
 

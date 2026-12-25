@@ -47,7 +47,7 @@ La casella *Cerca una stampa…* restringe l'elenco. I campi cambiano con la sta
 
 | Elemento | Descrizione |
 |---|---|
-| **Data Iniziale**, **Data Finale** | In partenza il primo e l'ultimo movimento dell'anno di lavoro. |
+| **Data Iniziale**, **Data Finale** | In partenza il primo e l'ultimo movimento dell'anno di lavoro. In **Valore Magazzino** non ci sono. |
 | **Sezioni** | Nessuna spunta vuol dire tutte. |
 | **Deposito** | In partenza quello attivo della ditta: svuotalo per averli tutti. Nelle stampe Sell-Out ne puoi scegliere più d'uno in **Depositi**. |
 | **Causale**, **Operatore**, **Agente**, **Cliente** | Vuoti prendono tutto. |
@@ -70,7 +70,7 @@ La casella *Cerca una stampa…* restringe l'elenco. I campi cambiano con la sta
 
 | Elemento | Descrizione |
 |---|---|
-| **Data di Riferimento** | La data riportata sulla stampa. Vedi le note. |
+| **Data di Riferimento** | Il giorno a cui valutare la merce: in partenza oggi. Deve essere dell'anno di lavoro. |
 | **Valorizzazione** | Il prezzo con cui valutare la merce: `COSTO MEDIO PONDERATO`, `METODO LIFO`, `METODO FIFO`, `ULTIMO PREZZO ACQUISTO`, uno dei primi tre listini o `PREZZO MEDIO VENDITA`. |
 | **Calcolo** | `IVA ESCLUSA` o `IVA INCLUSA`. |
 | **Raggruppamento** | Nessuno, per categoria, marchio, stagione, fornitore o reparto; oppure solo i totali, o solo le quantità. |
@@ -90,10 +90,11 @@ La casella *Cerca una stampa…* restringe l'elenco. I campi cambiano con la sta
 ### Stampare il valore del magazzino
 
 1. Clicca **Valore Magazzino**.
-2. Scegli il **Deposito**, o svuotalo per averli tutti.
-3. Scegli la **Valorizzazione** indicata dal tuo consulente.
-4. Controlla **Calcolo** e **Raggruppamento**.
-5. Premi **Stampa**: vedi quantità e valore degli articoli presenti adesso.
+2. Indica la **Data di Riferimento**, per esempio il 31 dicembre.
+3. Scegli il **Deposito**, o svuotalo per averli tutti.
+4. Scegli la **Valorizzazione** indicata dal tuo consulente.
+5. Controlla **Calcolo** e **Raggruppamento**.
+6. Premi **Stampa**: vedi quantità e valore degli articoli presenti a quella data.
 
 ### Stampare i movimenti di un mese
 
@@ -108,16 +109,14 @@ La casella *Cerca una stampa…* restringe l'elenco. I campi cambiano con la sta
 | *Indicare la data iniziale.* | Manca la data. | Compilala. |
 | *La data finale è anteriore a quella iniziale.* | Le date sono invertite o manca la seconda. | Correggile. |
 | *Indicare la data di riferimento.* | Manca la data nel valore di magazzino. | Compilala. |
+| *La data di riferimento deve essere dell'anno &lt;anno&gt;.* | La data non è dell'anno di lavoro. | Correggila, o cambia anno di lavoro. |
+| *Il deposito è escluso dall'inventario.* | Il deposito scelto non partecipa al valore di magazzino. | Scegline un altro. |
 
 ## Note
 
-!!! warning "Il valore è quello di adesso"
-
-    **Valore Magazzino** valuta l'esistenza presente al momento della stampa. La **Data di Riferimento** compare sul foglio ma non ricostruisce le giacenze di quel giorno. Per il valore di fine anno stampa quando i movimenti dell'anno sono completi e prima di registrarne altri.
-
+- **Valore Magazzino** somma i movimenti dell'anno di lavoro fino alla **Data di Riferimento**, compresa. I movimenti registrati dopo non contano, quindi il valore di fine anno si può stampare anche in seguito, lavorando nell'anno che ti interessa.
+- **Valore Magazzino** lascia fuori i depositi segnati come esclusi dall'inventario o dal magazzino.
 - Il Sell-Out conta sempre dal 1° gennaio dell'anno della **Data Iniziale**.
-
-<!-- DA VERIFICARE: la Data di Riferimento del Valore Magazzino deve ricostruire l'esistenza a quella data o serve solo come data di stampa? -->
 
 ## Vedi anche
 

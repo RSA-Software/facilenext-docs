@@ -53,7 +53,7 @@ Su un fornitore nuovo trovi solo **Generale** e **Impostazioni**: le altre compa
 
 | Elemento | Descrizione |
 |---|---|
-| **Codice** | Lo assegna il programma al primo salvataggio e poi non cambia. |
+| **Codice** | Il programma propone il primo libero e puoi scriverne un altro; dopo il primo salvataggio non cambia. |
 | **Rag. Sociale 1 / Cognome** | Obbligatorio, fino a 45 caratteri. |
 | **Rag. Sociale 2 / Nome** | Il seguito della ragione sociale, o il nome. |
 | **Tipo Persona**, **Sesso** | FISICA o GIURIDICA; il sesso vale solo per le persone fisiche. |
@@ -156,6 +156,12 @@ Se nella ditta è attiva la gestione farmaceutica compaiono **Tipo Destinatario*
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *I dati sono stati correttamente salvati!* | Il salvataggio è riuscito. | Niente. |
+| *Manca il codice del fornitore: scrivi un numero maggiore di zero.* | Il **Codice** è vuoto o zero. | Scrivi un codice. |
+| *Manca la ragione sociale (o il cognome) del fornitore.* | **Rag. Sociale 1 / Cognome** è vuoto. | Compila il campo. |
+| *La Ragione Sociale 1 non può essere vuota* | Come sopra, salvando un fornitore nuovo da un'altra linguetta. | Compila **Rag. Sociale 1 / Cognome** in **Generale**. |
+| *In archivio esiste già un record con lo stesso codice.* | Hai scritto un codice già usato. | Scegline un altro. |
+| *Il codice &lt;numero&gt; non si può usare: per questa ditta i codici vanno da &lt;numero&gt; a &lt;numero&gt;.* | Nella ditta è impostato un intervallo per i codici dei fornitori. | Scrivi un codice compreso nell'intervallo, o lascia quello proposto. |
+| *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un altro utente ha usato il codice proposto. | Prendi nota del codice nuovo. |
 | *Il codice del Tipo di Pagamento non è valido o disponibile.* | Il pagamento non esiste più. Messaggi simili riguardano banca, trasportatore, zona e le altre tabelle. | Scegli il codice con la lente. |
 | *Il codice del Sottoconto non é valido o disponibile.* | La contropartita è incompleta o non esiste. | Scegli il sottoconto dall'elenco, o svuota i tre campi. |
 | *La cancellazione puo' compromettere il corretto funzionamento sugli altri esercizi! Vuoi continuare?* | Hai premuto **Elimina** nella scheda. | Conferma solo se il fornitore non serve in nessun anno. |

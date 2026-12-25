@@ -94,6 +94,7 @@ Si copiano anagrafica e listini. Date, prezzi e sconti d'acquisto ripartono da z
 | *Seleziona nella griglia l'articolo da duplicare.* | Nessuna riga è selezionata. | Clicca una riga e riprova. |
 | *Scrivi il codice del nuovo articolo.* | Il codice è vuoto. | Scrivilo. |
 | *Il codice non può contenere spazi.* | C'è uno spazio nel codice. | Toglilo, o usa il trattino. |
+| *Il codice non può contenere il carattere &lt;carattere&gt;* | Il codice ha uno fra `/ . ? _ % *` o una barra rovesciata. | Togli il carattere. |
 | *Il nuovo codice è uguale a quello di partenza.* | Non hai cambiato il codice. | Scrivine un altro. |
 | *Scrivi la descrizione del nuovo articolo.* | La descrizione è vuota. | Scrivila. |
 | *L'articolo &lt;codice&gt; esiste già.* | Il codice è occupato. | Scegline un altro. |
@@ -104,7 +105,7 @@ Si copiano anagrafica e listini. Date, prezzi e sconti d'acquisto ripartono da z
 
     **Elimina** nell'elenco cancella subito l'articolo. **Elimina** nella [scheda](articolo-scheda.md), invece, la prima volta lo segna soltanto come eliminato e puoi recuperarlo.
 
-Nel codice del nuovo articolo non usare `/ . ? _ % *` né la barra rovesciata: sono caratteri non ammessi e la scheda non si salverebbe più.
+Nel codice di un articolo non puoi usare `/ . ? _ % *` né la barra rovesciata.
 
 ## Vedi anche
 

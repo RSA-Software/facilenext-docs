@@ -29,7 +29,7 @@ L'ordine impegna la merce per il cliente senza farla uscire dal magazzino. Quand
 | **Carica Ordini da Files**, **Invio Ordini al Server**, **Ricezione Ordini** | Scambiano ordini con altre sedi e con gli agenti. |
 | **Stampe** | Riepiloghi per cliente, articolo e fornitore. |
 
-**Rissortimento Punti Vendita da Vendite** è descritto in [Generazione ordini](generazione-ordini.md).
+**Riassortimento Punti Vendita da Vendite** è descritto in [Generazione ordini](generazione-ordini.md).
 
 ## Prima di cominciare
 
@@ -183,7 +183,7 @@ Prepara un file con i documenti da mandare alla sede.
 3. Accendi **Deposita sul server FTP** per spedire il file al server della ditta; spenta, il file si scarica soltanto.
 4. Premi **Anteprima** per contare i documenti e poi **Invia**.
 
-L'archivio non cambia: puoi ripetere l'invio. Gli incassi non sono compresi.
+L'archivio non cambia: puoi ripetere l'invio. Gli incassi non sono compresi: per trasmetterli alla sede chiedi all'assistenza.
 
 ### Ricezione Ordini
 
@@ -236,7 +236,7 @@ Nelle ultime tre gli ordini salvati e annullati restano fuori; **Includi Ordini 
 
 ## Note
 
-**Ricezione Ordini da Facile Mobile** compare nella schermata di ricezione ma non è disponibile.
+**Ricezione Ordini da Facile Mobile** compare nella schermata di ricezione ma non è ancora disponibile: per far arrivare in archivio gli ordini e gli incassi raccolti con Facile Mobile chiedi all'assistenza.
 
 ## Vedi anche
 

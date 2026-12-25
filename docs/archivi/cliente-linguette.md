@@ -49,7 +49,7 @@ Premi **Mostra menu** nella fascia blu per aprire il menu laterale, poi clicca u
 | Elemento | Descrizione |
 |---|---|
 | **Destinazioni** | Gli indirizzi di consegna diversi dalla sede. |
-| **Luoghi Carico** | I luoghi in cui si carica la merce. <!-- DA VERIFICARE: la finestra di inserimento oggi si apre vuota (vedi difetti): descrivere i campi dopo la correzione --> |
+| **Luoghi Carico** | I luoghi in cui si carica la merce, con nome, indirizzo e recapiti. |
 | **Titolare/Rappr. Legale** | Chi firma per l'azienda: serve per i moduli del comando **Altri**. |
 | **Collaboratori** | Le altre persone di riferimento. |
 | **Delegati** | Le persone delegate dal cliente. Solo con la licenza Fiscali. |
@@ -150,6 +150,7 @@ Servono a chi trasporta o gestisce rifiuti e usa il modulo [RENTRI](../rentri/in
 | *Codice Tessera già attribuito al cliente (&lt;codice&gt;)!* | La tessera è già di un altro cliente. | Controlla il codice, o togli la tessera all'altro cliente. |
 | *Il formato dell'Albo Gestori Ambientali non è corretto* | Il numero di iscrizione non è scritto come richiesto. | Scrivi due lettere maiuscole, la barra e sei cifre. |
 | *Nessuna destinazione per questo cliente* | Non ci sono ancora indirizzi di consegna. | Premi **Aggiungi** se te ne serve uno. |
+| *Nessun luogo di carico per questo cliente* | Non ci sono ancora luoghi di carico. | Premi **Aggiungi** se te ne serve uno. |
 
 ## Note
 

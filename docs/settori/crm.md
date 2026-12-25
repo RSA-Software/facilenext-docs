@@ -33,7 +33,7 @@ Il **CRM** è la parte del programma che segue i clienti e le macchine installat
 
 | Elemento | Descrizione |
 |---|---|
-| **Codice**, **Descrizione** | La descrizione è obbligatoria, fino a 30 caratteri, e dopo il salvataggio non si cambia |
+| **Codice**, **Descrizione** | La descrizione è obbligatoria, fino a 30 caratteri. Dopo il salvataggio il codice non si cambia, la descrizione sì |
 | **Verifica** | Ogni quanto la macchina va verificata: da **MENSILE** a ogni cinque anni, oppure non prevista |
 | Da **1° Contatore** a **6° Contatore** | I nomi dei contatori da leggere sulla macchina, fino a 20 caratteri |
 
@@ -43,7 +43,7 @@ Il **CRM** è la parte del programma che segue i clienti e le macchine installat
 
 | Elemento | Descrizione |
 |---|---|
-| **Codice**, **Descrizione** | La descrizione è obbligatoria, fino a 30 caratteri, e dopo il salvataggio non si cambia |
+| **Codice**, **Descrizione** | La descrizione è obbligatoria, fino a 30 caratteri. Dopo il salvataggio il codice non si cambia, la descrizione sì |
 | **Cod. Produttore** | Il codice del modello secondo il fabbricante |
 | **Marchio**, **Tipo Prodotto** | Si cercano con la lente, la barra spaziatrice o il doppio clic |
 | **N. Decreto**, **Del** | Numero e data del decreto di omologazione, cioè dell'autorizzazione all'uso del modello |
@@ -64,10 +64,6 @@ Il **CRM** è la parte del programma che segue i clienti e le macchine installat
 |---|---|---|
 | Nessun messaggio, il cursore torna su un campo | Manca il **Codice** o la **Descrizione**, oppure marchio o tipo non esistono | Compila il campo |
 | *Non è possibile eliminare il record.* | La voce è già usata | Lasciala in archivio |
-
-## Note
-
-Controlla la descrizione prima di salvare: in modifica il campo è bloccato.
 
 ## Vedi anche
 

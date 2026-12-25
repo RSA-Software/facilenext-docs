@@ -61,6 +61,8 @@ Ogni riga è un file generato. I filtri di data cercano per data di generazione.
 4. Premi **ESITO**: lo stato diventa validato. Se resta la clessidra, riprova più tardi.
 5. Premi **INVIA IN CONSERVAZIONE**: compare la cartella.
 
+Se il portale rifiuta il file, dopo **VALIDAZIONE** compare il suo messaggio di errore e lo stato resta com'era: correggi quanto indicato e premi di nuovo **VALIDAZIONE**.
+
 ## Controlli e messaggi
 
 | Messaggio | Causa | Cosa fare |

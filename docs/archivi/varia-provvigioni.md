@@ -63,12 +63,13 @@ In alto filtri, listino e percentuale; sotto, l'anteprima con le provvigioni att
 |---|---|---|
 | *Indichi il listino su cui variare le provvigioni.* | Manca il listino. | Sceglilo. |
 | *Confermi la variazione delle provvigioni?* | Stai per scrivere. | Conferma. |
+| *Sugli stessi articoli le provvigioni di &lt;elenco&gt; verranno azzerate.* | Fa parte della domanda di conferma. | **Annulla** se usi quelle provvigioni. |
 
 ## Note
 
 !!! warning "Le altre provvigioni si azzerano"
 
-    **Applica** mette a zero le provvigioni per trasfert, concessionario e delivery, anche se la schermata non le chiede. Se le usi, cambia la provvigione dalla [scheda dell'articolo](articolo-prezzi.md). <!-- DA VERIFICARE: difetto segnalato, togliere l'avviso dopo la correzione -->
+    **Applica** mette a zero le provvigioni per trasfert, concessionario e delivery, anche se la schermata non le chiede: la domanda di conferma lo ricorda. Se le usi, cambia la provvigione dalla [scheda dell'articolo](articolo-prezzi.md).
 
 ## Vedi anche
 

@@ -143,7 +143,7 @@ Titolare, numero e comune della rivendita, codice cliente del deposito fiscale e
 |---|---|
 | **Posta in Uscita (SMTP)** | Il server con cui il programma spedisce le email. |
 | **FTP** | Il server per lo scambio di file. |
-| **SMS** | Il fornitore del servizio SMS, con mittente e credenziali. Fallo impostare dall'assistenza. |
+| **SMS** | Il fornitore del servizio (**Provider SMS**), le credenziali e il mittente. I campi cambiano secondo il fornitore: **Email Provider**, **Utente** e **Password**, oppure **Token**. Fallo impostare dall'assistenza. |
 | **Posta Certificata (PEC)** | Il server della PEC. |
 
 Le password di posta e PEC non si rileggono: scrivile solo per cambiarle.
@@ -209,7 +209,7 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 
 !!! info "Voci che oggi non hanno effetto"
 
-    Queste voci si possono compilare e salvare, ma nessuna funzione di Facile Next le usa ancora: **IVA per cassa** con le sue date, **Formato Codice** con **Prefisso**, **Cifre** e **Suffisso**, le sezioni **E-Commerce**, **Rivendita Tabacchi** e **Parametri Ristorazione**, **Abilita Emissione Buoni Sconto**, **Deposito CE.DI.** e gli scaglioni della sezione **Bolli - Spese**.
+    Queste voci si possono compilare e salvare, ma nessuna funzione di Facile Next le usa ancora: **IVA per cassa** con le sue date, **Formato Codice** con **Prefisso**, **Cifre** e **Suffisso**, le sezioni **E-Commerce**, **Rivendita Tabacchi** e **Parametri Ristorazione**, **Abilita Emissione Buoni Sconto**, **Deposito CE.DI.** e, nella sezione **Bolli - Spese**, gli scaglioni delle RI.BA. e delle tratte.
 
 <!-- DA VERIFICARE: come passa un cliente solo web a lavorare su un'altra ditta o su un altro anno? Nella schermata Ditte non c'è un comando. -->
 

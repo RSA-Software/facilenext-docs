@@ -70,6 +70,8 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
+| *In archivio esiste già un record con lo stesso codice.* | Hai scritto un codice già usato. | Scegline un altro. |
+| *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un altro utente ha usato il codice proposto. | Prendi nota del codice nuovo. |
 | *Non è possibile eliminare il record.* | Il pagamento è usato da clienti, fornitori, documenti, prima nota o scadenze. | Lascialo in archivio. |
 
 ## Note
@@ -83,7 +85,6 @@ Con una fattura di 1.000 euro più 220 di IVA e due rate, **Tratta IVA** dà que
 | **Si Tratta** | 220 + 500 + 500: una rata in più, per prima, con la sola IVA. |
 
 - Cambiando un pagamento, le scadenze già generate restano come sono.
-- Se scrivi un codice già usato, il pagamento nuovo prende il primo codice libero successivo.
 
 ## Vedi anche
 

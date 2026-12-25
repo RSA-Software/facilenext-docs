@@ -70,6 +70,10 @@ In alto ci sono il periodo e il tipo di invio. I riquadri **Configurazione**, **
 | *Indichi la Data Iniziale.* / *Indichi la Data Finale.* | Manca una data. | Compilala. |
 | *La Data Finale non può essere minore di quella Iniziale.* | Le date sono invertite. | Correggile. |
 | *Le due date devono ricadere nello stesso anno!* | Il periodo è a cavallo di due anni. | Fai due invii. |
+| *Configurazione non trovata!* / *Manca la configurazione per il Sistema Tessera Sanitaria: contattare l'assistenza.* | L'invio non è stato ancora preparato. | Chiedi all'assistenza. |
+| *Certificato del Sistema Tessera Sanitaria non trovato: serve a cifrare codice fiscale e pincode. Contattare l'assistenza per installarlo.* | Manca il certificato. | Chiedi all'assistenza. |
+| *Il certificato del Sistema Tessera Sanitaria è scaduto il &lt;data&gt;: contattare l’assistenza per installare quello nuovo.* | Il certificato non è più valido. | Chiedi all'assistenza. |
+| *Manca l'utente del Sistema Tessera Sanitaria: contattare l'assistenza.* (o *l'indirizzo*, *la password*, *il pincode*) | Manca una credenziale per l'invio. | Chiedi all'assistenza. |
 | *Manca Codice Struttura! Deve essere omesso solo dai professionisti. Vuoi continuare?* | Nella configurazione non c'è il codice della struttura. | **Continua** se sei un professionista; altrimenti **Annulla** e chiedi all'assistenza. |
 | *Non ci sono dati da trasmettere nel periodo indicato!* | Nessuna spesa detraibile. | Controlla il periodo e **730 Precompilato** negli articoli. |
 | *Non è stata trovata in archivio nessuna ricevuta che soddisfa i filtri richiesti!* | Nessun documento nel periodo. | Controlla le date. |

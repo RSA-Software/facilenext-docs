@@ -69,11 +69,9 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
+| *In archivio esiste già un record con lo stesso codice.* | Hai scritto un codice già usato. | Scegline un altro. |
+| *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un altro utente ha usato il codice proposto. | Prendi nota del codice nuovo. |
 | *Non è possibile eliminare il record.* | Il deposito compare in movimenti, documenti o causali. | Lascialo in archivio. |
-
-## Note
-
-Se scrivi un codice già usato, il deposito nuovo prende il primo codice libero successivo.
 
 ## Vedi anche
 

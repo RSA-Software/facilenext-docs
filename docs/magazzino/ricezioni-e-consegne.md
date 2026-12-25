@@ -37,7 +37,7 @@ Le macchine da consegnare ai clienti, con **Codice**, **Descrizione**, **Data**,
 ## Note
 
 - I comandi **Dettagli** e **Consegna** non sono ancora disponibili.
-- In **Risorse da Consegnare** il filtro sulle date non è ancora disponibile: l'elenco è sempre completo.
+- In **Risorse da Consegnare** l'elenco si apre completo. Con **Data Inizio** e **Data Fine**, nella finestra dei filtri, lo restringi a un periodo; **Azzera** torna all'elenco completo.
 
 ## Vedi anche
 

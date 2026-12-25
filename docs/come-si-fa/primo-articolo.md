@@ -58,7 +58,7 @@ la merce non è ancora arrivata.
 | --- | --- |
 | *Codice non valido* | Il codice contiene la barra: sostituiscila con un trattino |
 | *Il codice dell'articolo contiene un carattere non ammesso (&lt;carattere&gt;)* | Togli il carattere indicato |
-| Premi **Salva** e non accade nulla | Manca il codice, la descrizione o il conto: il cursore è sul campo da compilare |
+| *Il codice conto è obbligatorio: indica mastro, conto e sottoconto.* | Scegli il **Codice Conto** con la lente. Messaggi simili compaiono se mancano codice o descrizione |
 | La linguetta **Listini** non c'è | Salva l'articolo: compare dopo il primo salvataggio |
 | *Non e' stato modificato alcun dato!* | Hai premuto **Salva** nel listino senza scrivere il prezzo |
 | Non sai se scrivere il prezzo con o senza IVA | Guarda la spunta **IVA Inclusa** nella scheda dell'articolo: se è spenta, il prezzo è senza IVA |

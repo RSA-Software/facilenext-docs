@@ -11,7 +11,7 @@ Stampa, o esporta in Excel, le schede contabili di più clienti, fornitori o con
 
 !!! info "In sintesi"
 
-    - **Dove si trova:** Contabilità ▸ Stampa Scheda Clienti / Fornitori / Conti.
+    - **Dove si trova:** Contabilità ▸ Stampa Scheda Clienti, Stampa Scheda Fornitori, Stampa Schede Conti.
     - **Quando si usa:** a fine mese o fine anno, per il consulente o per l'archivio.
 
 ---
@@ -61,7 +61,7 @@ Tre schermate con la stessa forma, una per voce di menu: i filtri e i comandi **
 
 ### Stampare le schede dei conti
 
-1. Apri Contabilità ▸ Stampa Scheda Conti.
+1. Apri Contabilità ▸ Stampa Schede Conti.
 2. Lascia a zero mastro, conto e sottoconto per stamparli tutti, oppure scegli quelli che ti servono.
 3. Premi **Stampa**.
 

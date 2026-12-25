@@ -77,6 +77,11 @@ Nella linguetta **Documenti**:
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
+| *Indicare il codice dell'aggregazione.* | **Codice** è vuoto. | Compilalo. |
+| *L'anno di apertura non può essere precedente al 2010.* | **Anno Apertura** mancante o errato. | Correggilo. |
+| *L'anno di chiusura non può essere precedente a quello di apertura.* | Anni invertiti. | Correggi **Anno Chiusura**. |
+| *Indicare la descrizione dell'aggregazione.* | **Descrizione** è vuota. | Compilala. |
+| *Indicare il cliente a cui è intestata l'aggregazione.* / *Indicare il fornitore a cui è intestata l'aggregazione.* | Manca l'intestatario. | Sceglilo. |
 | *Selezionare almeno un movimento.* | Nessuna riga selezionata. | Seleziona i movimenti. |
 | *Selezionare una nota di variazione legata all' aggregazione !* | La riga non è una nota di variazione collegata. | Scegline una collegata. |
 | *Deve essere selezionata una Nota di variazione!* | **Separa** con nessuna o più righe. | Seleziona una sola riga. |
@@ -84,8 +89,6 @@ Nella linguetta **Documenti**:
 | *L'anno della comunicazione deve cadere fra l'anno di apertura e quello di chiusura.* | Anno incoerente. | Correggi **Anno Comunicazione**. |
 
 ## Note
-
-Se premi salva e non succede nulla, manca un dato obbligatorio: il cursore si sposta sul campo da compilare.
 
 !!! warning
 

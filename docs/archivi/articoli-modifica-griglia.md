@@ -88,12 +88,12 @@ I pannelli **Selezione** e **Importa** si aprono con i loro comandi. Sotto c'è 
 | *Aggiunti &lt;numero&gt; articoli su &lt;numero&gt; codici letti: gli altri non esistono in anagrafica.* | Alcuni codici sono sconosciuti. | Controlla l'elenco. |
 | *Non è stato riconosciuto nessun codice articolo.* | Il testo incollato non contiene codici. | Incolla solo la colonna dei codici. |
 | *Ci sono &lt;numero&gt; articoli modificati e non ancora salvati. Vuole proseguire perdendo le modifiche?* | Stai per svuotare o ricaricare la griglia. | **Annulla** per tornare a salvare. |
+| *Le ubicazioni scritte valgono per il deposito &lt;numero&gt; e non sono ancora salvate. Salvare le modifiche e poi cambiare deposito?* | Hai cambiato **Deposito** con ubicazioni ancora da salvare. | **Salva e cambia** le registra sul deposito giusto; **Annulla** torna al deposito di prima. |
 | *Il suo profilo non ha il permesso di modificare gli articoli: la griglia è in sola lettura.* | Ti manca il permesso. | Chiedi all'amministratore. |
 
 ## Note
 
 - I testi si registrano in maiuscolo.
-- Salva **prima** di cambiare **Deposito**: le ubicazioni ancora da salvare verrebbero scritte sul deposito nuovo. <!-- DA VERIFICARE: difetto segnalato, togliere la nota dopo la correzione -->
 
 ## Vedi anche
 

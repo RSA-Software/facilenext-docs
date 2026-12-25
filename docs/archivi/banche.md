@@ -34,7 +34,7 @@ L'elenco mostra **Codice**, **Descrizione**, **Indirizzo**, **Città**, **ABI**,
 
 | Elemento | Descrizione |
 |---|---|
-| **Codice** | Obbligatorio. Il programma propone il primo libero; dopo il salvataggio non si cambia. |
+| **Codice** | Obbligatorio. Il programma propone il primo libero e puoi scriverne un altro; dopo il salvataggio non si cambia. |
 | **Descrizione** | Obbligatoria. Il nome della banca. |
 | **Indirizzo**, **Città**, **Prov.**, **CAP**, **Telefono** | La filiale. La lente accanto alla città cerca fra i comuni e riempie anche provincia e CAP. |
 | **Cod. Azienda**, **Dipendenza** | I codici con cui la banca identifica la tua azienda e la filiale. |
@@ -64,6 +64,8 @@ I comandi dell'elenco (**Aggiungi**, **Modifica**, **Duplica**, **Elimina**, **S
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
+| *In archivio esiste già un record con lo stesso codice.* | Hai scritto un codice già usato. | Scegline un altro. |
+| *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un altro utente ha usato il codice proposto. | Prendi nota del codice nuovo. |
 | *L'IBAN non supera il controllo del carattere di verifica: potrebbe esserci un errore di battitura. Vuoi salvare lo stesso?* | L'IBAN contiene quasi certamente un errore. | Premi **Correggi** e confrontalo con quello della banca. **Salva** lo registra com'è. |
 | *Non è possibile eliminare il record.* | La banca è usata da clienti, fornitori, scadenze o documenti. | Lasciala in archivio. |
 
@@ -71,7 +73,6 @@ I comandi dell'elenco (**Aggiungi**, **Modifica**, **Duplica**, **Elimina**, **S
 
 - Se manca il codice o la descrizione, **Salva** non mostra messaggi: porta il cursore sul campo da compilare.
 - Un sottoconto inesistente viene tolto dal campo appena esci.
-- Se scrivi un codice già usato, la banca nuova prende il primo codice libero successivo: controllalo dopo il salvataggio.
 
 ## Vedi anche
 

@@ -59,7 +59,7 @@ le altre linguette, per esempio **Destinazioni** e **Scadenze**.
 
 | Che cosa succede | Che cosa fare |
 | --- | --- |
-| Premi **Salva** e non accade nulla | Manca il codice o la ragione sociale: il cursore è sul campo da compilare |
+| Compare *Manca la ragione sociale (o il cognome) del cliente.* | Compila **Rag. Sociale 1 / Cognome** e premi di nuovo **Salva** |
 | Il pagamento che ti serve non c'è | Crealo in [Pagamenti](../archivi/pagamenti.md), poi torna qui |
 | La merce va consegnata a un altro indirizzo | Dopo il primo salvataggio aggiungilo nella linguetta **Destinazioni** |
 | Hai creato un doppione | Se non ha documenti, aprilo e premi **Elimina** |

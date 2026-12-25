@@ -36,7 +36,7 @@ La griglia mostra i frontalini del periodo scelto nei filtri, in partenza quelli
 | **Prezzo** | Il prezzo di vendita. |
 | **Prezzo Promo**, **Inizio Promo**, **Fine Promo** | Il prezzo in promozione e il periodo in cui vale. |
 | **Data** | Il giorno in cui la riga è entrata in elenco. |
-| **Ultima Stampa** | Quando è stata chiesta l'ultima stampa. |
+| **Ultima Stampa** | Data e ora dell'ultima stampa. Con il formato `ETICHETTE` si aggiorna solo quando confermi il numero di etichette, e solo per gli articoli stampati. |
 
 ### Filtri
 

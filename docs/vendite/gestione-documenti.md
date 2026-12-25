@@ -74,7 +74,7 @@ In alto i comandi, il periodo, il registro e gli stati con il numero di document
 
 ### Stampare con o senza importi
 
-Dall'elenco, **Stampa** chiede *Vuoi stampare gli importi?* su bolle, ordini e consegne terzi. Per scegliere anche su un DDT, aprilo e usa **Esp. PDF** dalla scheda.
+Dall'elenco, **Stampa** chiede *Vuoi stampare gli importi?* su DDT, bolle, ordini e consegne terzi: scegli **Con importi** o **Senza importi**. La stessa domanda compare con **Esp. PDF** nella scheda del documento.
 
 ### Esportare in Excel
 

@@ -82,6 +82,7 @@ Colori: testo rosso per gli articoli fuori assortimento, grigio per quelli esclu
 | *Indichi il listino da confermare.* | Manca il listino. | Sceglilo. |
 | *Spunti almeno un documento da confermare.* | Nessun documento spuntato. | Spuntane uno. |
 | *Nessun documento nel periodo indicato.* | Il periodo o lo stato escludono tutto. | Allarga le date. |
+| *Sono stati spuntati sia carichi sia ordini: si guardano solo i carichi, gli ordini vengono ignorati.* | Hai spuntato documenti dei due tipi. | Per gli ordini ripeti l'operazione da soli. |
 | *I documenti scelti non hanno righe articolo.* | I documenti sono vuoti. | Scegline altri. |
 | *Nessun prezzo è stato cambiato: non c'è niente da scrivere.* | Non hai cambiato prezzi. | Se vanno bene così, esci: il documento resta da confermare. |
 
@@ -91,7 +92,7 @@ Colori: testo rosso per gli articoli fuori assortimento, grigio per quelli esclu
 
     Sui prezzi cambiati **Salva** mette a zero i sette sconti: il prezzo che scrivi è quello finale.
 
-- Usa questa schermata per il listino 1: prezzi e margini mostrati sono sempre quelli del listino 1, anche se ne scegli un altro, e **Salva** li confronta con quelli. <!-- DA VERIFICARE: difetto segnalato, rivedere la nota dopo la correzione -->
+- Usa questa schermata per il listino 1: prezzi e margini delle righe sono sempre quelli del listino 1, anche se ne scegli un altro, e **Salva** li confronta con quelli. Solo il totale di vendita dei documenti segue il listino scelto.
 - Se spunti insieme carichi e ordini, valgono solo i carichi.
 - Il prezzo di un articolo si propaga agli altri dello stesso gruppo mix.
 - Per i prezzi cambiati si preparano i [frontalini](../casse/frontalini.md), cioè i cartellini da scaffale.

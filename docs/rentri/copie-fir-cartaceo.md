@@ -29,7 +29,7 @@ Le copie inviate con **4° COPIA** dalla scheda dei [FIR emessi](fir-emessi.md).
 | **Numero Fir**, **Data Caricamento** | Il formulario e quando ne hai caricato la copia |
 | **Confermata** | Spuntata quando gli altri soggetti l'hanno confermata |
 | **Scarica** | Scarica il file |
-| **Elimina** | Toglie la copia dal portale |
+| **Elimina** | Toglie la copia dal portale, dopo una conferma |
 
 ### Copie Disponibili
 
@@ -58,12 +58,7 @@ Le copie caricate da altri per i formulari in cui compare la tua azienda.
 | *E' necessario selezionare almeno una riga!* | Nessuna riga selezionata | Clicca una riga |
 | *Azione non disponibile* | La tua azienda non ha un ruolo da confermare in quella copia | Scegli un'altra copia |
 | *Non è possibile eliminare la copia in quanto è stata confermata da uno o più soggetti coinvolti* | Qualcuno l'ha già confermata | La copia resta |
-
-## Note
-
-!!! warning "Elimina non chiede conferma"
-
-    In **Copie Caricate**, **Elimina** toglie subito la copia dal portale.
+| *Vuoi eliminare la copia selezionata dal portale RENTRI? L'operazione non si può annullare.* | Conferma di **Elimina** in **Copie Caricate** | **Elimina** toglie la copia dal portale, **Annulla** la lascia |
 
 ## Vedi anche
 

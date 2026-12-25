@@ -60,7 +60,7 @@ In alto il tuo nome con nome utente ed email; sotto i riquadri **Informazioni Pe
 
 1. Premi **Cambia Email**.
 2. Scrivi il **Nuovo indirizzo email**.
-3. Premi **Aggiorna Email**: il riquadro mostra il nuovo indirizzo.
+3. Premi **Aggiorna Email**: compare *I dati sono stati correttamente salvati!* e il riquadro mostra il nuovo indirizzo.
 
 ## Controlli e messaggi
 

@@ -112,6 +112,10 @@ I documenti in cui compare l'articolo, per tipo: **Movimenti**, **Fatture**, **D
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *Codice a Barre vuoto* | Hai premuto **Check** senza codice. | Scrivi o leggi il codice. |
+| *Scrivi il codice a barre.* | Hai premuto **Salva** senza codice. | Scrivilo o premi **Genera**. |
+| *La quantità deve essere maggiore di zero.* | Manca la **Quantità**. | Scrivila: di solito 1. |
+| *Il codice a barre deve contenere solo cifre.* | Hai premuto **Check** su un codice con lettere o altri segni. | Correggi il codice. |
+| *Per calcolare la cifra di controllo scrivi 7 o 12 cifre.* | **Check** aggiunge l'ultima cifra a un codice di 7 o 12. | Scrivi il codice senza l'ultima cifra. |
 | *Il prefisso della nazione deve essere inferiore a 1000!* | Il prefisso nelle impostazioni della ditta non è valido. | Correggilo in [Ditte](ditte.md). |
 | *Indicare l'articolo da associare.* | Manca l'articolo da collegare. | Sceglilo con la lente. |
 | *Un articolo non puo' essere in relazione con se stesso.* | Hai scelto lo stesso articolo. | Scegline un altro. |
@@ -127,8 +131,6 @@ I documenti in cui compare l'articolo, per tipo: **Movimenti**, **Fatture**, **D
 
 ## Note
 
-- Se premi **Salva** in **Barcode** e non succede nulla, manca il codice o la quantità. Se non reagisce **Check**, il codice non ha 7 o 12 cifre.
-- Dopo **Cerca** la sezione **Barcode** può mostrare ancora i codici dell'articolo precedente: esci e riapri la scheda dall'elenco. <!-- DA VERIFICARE: difetto segnalato, togliere la nota dopo la correzione -->
 - Immagini, allegati, relazioni e tassonomie si registrano subito; i testi di **Web** con **Salva**.
 - Lotti e matricole dell'articolo non si gestiscono da questa scheda.
 

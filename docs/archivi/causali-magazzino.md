@@ -84,6 +84,8 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
+| *In archivio esiste già un record con lo stesso codice.* | Hai scritto un codice già usato. | Scegline un altro. |
+| *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un altro utente ha usato il codice proposto. | Prendi nota del codice nuovo. |
 | *Non è possibile eliminare il record.* | La causale è usata in movimenti, documenti, scontrini, carichi, clienti o altre causali. | Lasciala in archivio. |
 
 ## Note
@@ -93,7 +95,6 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
     Se modifichi i contatori di una causale già usata, la regola nuova vale solo da quel momento. Per riallineare esistenze e progressivi esegui il [ricalcolo](../utility/ricalcolo.md).
 
 - Il programma non segnala le combinazioni incoerenti, come un CARICO che sottrae dall'**Esistenza**: ricontrolla i segni prima di salvare.
-- Se scrivi un codice già usato, la causale nuova prende il primo codice libero successivo.
 
 ## Vedi anche
 

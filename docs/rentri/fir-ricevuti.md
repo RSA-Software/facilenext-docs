@@ -65,12 +65,9 @@ In alto **Data Inizio**, **Data Fine** e **Cliente**. La scheda ha le stesse par
 | *Verifica effettuata con Successo* | Il portale conosce il numero | Controlla che **Annullato** sia **NO** |
 | *Fir non trovato!* | Il numero non esiste sul portale | Ricontrollalo sul formulario |
 | *Errore durante la verifica del FIR* | Il portale non ha risposto | Riprova |
-
-## Note
-
-!!! warning "Leggi bene la domanda di Elimina"
-
-    **Elimina** chiede *Vuoi annullare la cancellazione del record?*. **No** cancella il formulario, **Si** lo lascia dov'è.
+| *Il movimento non è stato creato: la tua azienda non è il destinatario di questo FIR. Controlla il codice fiscale del destinatario.* | **REGISTRO C/S** lavora solo se la tua azienda è il destinatario | Controlla il destinatario del formulario e il suo codice fiscale in [Clienti](../archivi/clienti.md) |
+| *Vuoi eliminare il formulario selezionato? L'operazione non si può annullare.* | Conferma di **Elimina** nell'elenco | **Elimina** cancella il formulario, **Annulla** lo lascia dov'è |
+| *Vuoi eliminare l'allegato selezionato?* | Conferma di **Elimina** in **Allegati FIR** | **Elimina** toglie l'allegato, **Annulla** lo lascia |
 
 ## Vedi anche
 

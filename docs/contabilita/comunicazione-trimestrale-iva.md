@@ -72,7 +72,7 @@ In alto l'indicazione **Liquidazioni pronte** o **Liquidazioni mancanti**; poi i
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *Liquidazione da inviare non trovata in archivio! Fare la liquidazione periodica.* | Manca la liquidazione di un mese o del trimestre. | Salvala in [Liquidazione IVA](liquidazione-iva.md). |
-| *la liquidazione periodica non è nel formato richiesto! Annularre la liquidazione ed rifarla nuovamente.* | Liquidazione salvata con un formato superato. | In [Liquidazione IVA](liquidazione-iva.md) eliminala e salvala di nuovo. |
+| *La liquidazione periodica non è nel formato richiesto! Annullare la liquidazione e rifarla.* | Liquidazione salvata con un formato superato. | In [Liquidazione IVA](liquidazione-iva.md) eliminala e salvala di nuovo. |
 | *Impostare la partita iva sulla ditta!* / *Impostare codice nazione sulla ditta (IT - Italia)!* / *Codice Fiscale ditta non impostato o non valido!* | Dati della ditta incompleti. | Completali nella [ditta](../archivi/ditte.md). |
 | *Codice Fiscale Dichiarante non valido!* | Codice fiscale errato. | Correggilo. |
 | *Codice carica obbligatorio se presente il Codice Fiscale Dichiarante!* | Dichiarante senza carica. | Scegli la **Carica**. |
@@ -83,7 +83,7 @@ In alto l'indicazione **Liquidazioni pronte** o **Liquidazioni mancanti**; poi i
 
 ## Note
 
-Se salvi una liquidazione mentre questa schermata è già aperta e il modulo resta *MANCANTE*, chiudi la scheda e riaprila.
+Se salvi una liquidazione mentre questa schermata è già aperta, al ritorno sulla scheda i moduli si aggiornano da soli e i dati che avevi compilato restano.
 
 ## Vedi anche
 

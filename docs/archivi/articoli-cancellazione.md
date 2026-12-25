@@ -57,7 +57,7 @@ In alto i filtri, sotto l'anteprima con i contatori **Esaminati**, **Selezionati
 
 1. Imposta i filtri.
 2. Premi **Anteprima** e controlla l'elenco.
-3. Senza cambiare i filtri, premi **Cancella**.
+3. Premi **Cancella**.
 4. Premi **Continua**, poi **Cancella definitivamente**: un messaggio riassume l'esito.
 
 ## Controlli e messaggi
@@ -67,15 +67,12 @@ In alto i filtri, sotto l'anteprima con i contatori **Esaminati**, **Selezionati
 | *Nessun articolo soddisfa i criteri impostati.* | I filtri sono troppo stretti. | Allargali. |
 | *Codice inesistente.* | Un codice del filtro non esiste. | Usa la lente. |
 | *Confermi la cancellazione di &lt;numero&gt; articoli?* | Prima conferma. | **Continua** solo se il numero è quello atteso. |
-| *La procedura non e reversibile. Procedere?* | Seconda conferma. | **Cancella definitivamente**. |
+| *La procedura non è reversibile. Procedere?* | Seconda conferma. | **Cancella definitivamente**. |
 | *Marcati cancellati: &lt;numero&gt; - rimossi: &lt;numero&gt; - non rimovibili: &lt;numero&gt;.* | È l'esito. | Per i non rimovibili leggi il motivo nell'elenco. |
 
 ## Note
 
-!!! warning "Ripeti l'anteprima se cambi un filtro"
-
-    **Cancella** usa i filtri che vedi in quel momento, non quelli dell'anteprima: dopo una modifica cancelleresti articoli diversi da quelli in elenco. <!-- DA VERIFICARE: difetto segnalato, togliere l'avviso dopo la correzione -->
-
+- Se cambi un filtro l'anteprima si svuota: rifalla prima di premere **Cancella**.
 - Gli articoli con movimenti, documenti, promozioni o inventari non si rimuovono.
 - L'elenco mostra al massimo 500 righe, ma la cancellazione vale per tutti gli articoli selezionati.
 - Gli articoli solo segnati si recuperano dalla [scheda](articolo-scheda.md).

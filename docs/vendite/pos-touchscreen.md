@@ -100,7 +100,7 @@ Sconti e maggiorazioni agiscono sull'ultimo articolo; dopo **Subtotale** agiscon
 | **Info Prezzo** | Mostra il prezzo di un articolo senza venderlo. |
 | **Pre Conto** | Stampa un conto provvisorio. |
 | **Apre Casset.** | Apre il cassetto. |
-| **Doc.** | Emette un documento al posto dello scontrino; serve il cliente. |
+| **Doc.** | Emette un documento al posto dello scontrino; serve il cliente. Prima di emetterlo controlla il fido e, se la ditta controlla le scadenze, mostra lo scaduto del cliente. |
 | **Cliente**, **Cod. Fiscale**, **Lotteria**, **Note**, **Listino** | Aggiungono allo scontrino il dato corrispondente. |
 | **Storno Acconto**, **Omaggio**, **Storno Buono** | Scalano un acconto, registrano un omaggio, scalano un buono monouso. Richiedono gli articoli con codice ACCONTI, OMAGGI e BUONI. |
 | **Interroga** | Mostra la situazione di un articolo. |
@@ -173,6 +173,9 @@ Gli errori di battuta compaiono sul display e bloccano la cassa finché non tocc
 | *Obbligo subtotale* | Hai toccato un pagamento senza **Subtotale**. | Tocca **Subtotale**. |
 | *Superato limite battuta* | L'importo supera il limite impostato. | Controlla la battuta o le impostazioni. |
 | *Vendita + reso non ammessa* | Vendita e reso nello stesso scontrino. | Fai due scontrini. |
+| *Questi articoli non si trovano più in archivio e non sono entrati nel reso:* | Lo scontrino contiene articoli eliminati. | Rendi a parte il loro importo: il totale a video non lo comprende. |
+| *E' stato superato il fido concesso al cliente (€ &lt;fido&gt;) per l'importo di € &lt;importo&gt;. Vuoi continuare?* | Con questo documento il cliente supera il credito che gli concedi. | **Continua** per emetterlo lo stesso, **Annulla** per rinunciare. Su ordini e preventivi il controllo non si fa. |
+| *Nel documento ci sono troppe aliquote Iva.* | Hai scelto **Doc.** con più di quattro aliquote IVA in riga. | Dividi la vendita in due documenti. |
 | *Causale Vendita non impostata o non valida!* | Manca la causale nella ditta. | Completa la [Ditta](../archivi/ditte.md). |
 | *Deposito attivo non impostato o non valido!* | Manca il deposito attivo. | Impostalo nella ditta. |
 | *Anno di esercizio diverso da anno emissione scontrini!* | Lavori in un esercizio diverso dall'anno di oggi. | Entra nell'esercizio giusto. |
@@ -188,7 +191,7 @@ Se il registratore rifiuta lo scontrino, il pagamento viene tolto e lo scontrino
 
 ## Note
 
-Un reso riprende solo gli articoli ancora presenti in archivio: confronta le righe con lo scontrino del cliente prima di chiudere.
+Un reso riprende solo gli articoli ancora presenti in archivio. Se qualcuno manca, il programma te lo dice ed elenca quali: il totale da rendere non li comprende.
 
 ## Vedi anche
 

@@ -24,14 +24,14 @@ Trasmette in sequenza i movimenti che scegli, partendo dal progressivo più bass
 
 <!-- SCHERMATA: rentri/invio-massivo -->
 
-In alto **Data Inizio** (all'apertura sette giorni fa), **Data Fine**, **Registro** e **Visualizza Mov. inviati**, che aggiunge all'elenco quelli già trasmessi. La colonna **Sel.** contiene la spunta. Durante l'invio una barra mostra l'avanzamento.
+In alto **Data Inizio** (all'apertura sette giorni fa), **Data Fine**, **Registro** e **Visualizza Mov. inviati**, che aggiunge all'elenco quelli già trasmessi, compresi i respinti. La colonna **Sel.** contiene la spunta. Durante l'invio una barra mostra l'avanzamento.
 
 ## Pulsanti e comandi
 
 | Comando | Effetto |
 |---|---|
 | **Invio** | Trasmette i movimenti spuntati, uno per volta. Si ferma al primo errore |
-| **Ricevuta** | Scarica la ricevuta. Per ora non è affidabile da qui: usa **Ricevuta** in [Gestione Movimenti](registro-movimenti.md) |
+| **Ricevuta** | Scarica un file per ogni movimento spuntato. Si ferma al primo movimento senza esito |
 | **Assegna Progressivi** | Numera i movimenti non ancora inviati |
 
 ## Come si fa
@@ -51,7 +51,9 @@ In alto **Data Inizio** (all'apertura sette giorni fa), **Data Fine**, **Registr
 | *Non è possibile eseguire operazioni in questo momento!* | Un invio è in corso | Attendi che finisca |
 | *E' necessario selezionare almeno una riga!* | Nessuna spunta in **Sel.** | Spunta i movimenti |
 | *Deve essere eseguita la numerazione dei Progressivi!* | Fra gli spuntati ce n'è uno senza progressivo | Premi **Assegna Progressivi** |
-| *Il movimento è già stato inviato!* | Fra gli spuntati ce n'è uno già trasmesso, anche respinto | Togli la spunta; se è respinto invialo dalla sua scheda |
+| *Il movimento è già stato inviato!* | Fra gli spuntati ce n'è uno in attesa di esito o già accettato | Togli la spunta. Un movimento respinto invece si può inviare di nuovo |
+| *Il movimento non è stato inviato!* | Hai chiesto la ricevuta di un movimento senza esito | Invialo, o leggi prima l'esito in [Gestione Movimenti](registro-movimenti.md) |
+| *Nessuna ricevuta trovata* | La ricevuta non è disponibile | Riprova dopo aver letto l'esito |
 
 ## Vedi anche
 

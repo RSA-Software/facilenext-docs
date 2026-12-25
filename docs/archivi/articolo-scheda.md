@@ -138,6 +138,9 @@ Un testo libero, con grassetti ed elenchi, a uso interno. La descrizione per i c
 | *Il codice articolo non puo' contenere il carattere '/'. Utilizzare ad esempio '-' al suo posto.* | C'è una barra nel codice. | Sostituiscila con un trattino. |
 | *Il codice dell'articolo contiene un carattere non ammesso (&lt;carattere&gt;)* | Il codice contiene `? _ % * .` o una barra rovesciata. | Togli il carattere. |
 | *In archivio esiste già un record con lo stesso codice.* | Il codice è già di un altro articolo, o è un suo codice a barre. | Usane un altro. |
+| *Il codice dell'articolo è obbligatorio.* | Manca il **Codice**. | Scrivilo. |
+| *La descrizione dell'articolo è obbligatoria.* | Manca la **Descrizione Articolo**. | Scrivila. |
+| *Il codice conto è obbligatorio: indica mastro, conto e sottoconto.* | **Codice Conto** è vuoto o incompleto. | Sceglilo con la lente. |
 | *Codice iva obbligatorio* | Manca l'aliquota. | Scegli il **Codice IVA**. |
 | *Codice reparto obbligatorio* | La ditta richiede il reparto. | Scegli il **Reparto**. |
 | *Il Codice Minsan/AIC deve avere 9 cifre, oppure la lettera E seguita da 8 cifre.* | Il codice del farmaco è scritto male. | Ricopialo dalla confezione. |
@@ -152,7 +155,6 @@ Un testo libero, con grassetti ed elenchi, a uso interno. La descrizione per i c
 
 ## Note
 
-- Se premi **Salva** e non succede nulla, manca un dato obbligatorio: il cursore si è spostato sul campo da compilare, che è il codice, la descrizione o il conto.
 - **Salva** registra solo la sezione aperta: salva prima di passare a un'altra.
 
 ## Vedi anche

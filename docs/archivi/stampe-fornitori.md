@@ -35,7 +35,7 @@ Quattro stampe sui fornitori: l'elenco anagrafico e tre stampe contabili.
 | **Formato** | **Elenco Fornitori**, **Etichette Fornitori** o **Richiesta Dati Fiscali** (la lettera con cui chiedi la conferma dei dati). |
 | **Ordinamento** | Codice o Descrizione. |
 | **Codice da**, **Codice a**, **Filtro Descrizione** | Quali fornitori. |
-| **Tipo Fornitore** | *Tutti*, oppure un tipo solo: *Tipo 0* sono i GENERICO, *Tipo 1* i MATERIE, *Tipo 2* i SERVIZI. |
+| **Tipo Fornitore** | *Tutti*, oppure un tipo solo: *GENERICO*, *MATERIE* o *SERVIZI*. |
 | **Tabelle Collegate** | **Banca**, **Trasportatore**, **Pagamento**, **Categoria Economica**. |
 
 ## Stampa Scheda Fornitori

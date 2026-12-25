@@ -38,7 +38,7 @@ L'elenco mostra i formulari letti dal portale. I filtri sono **Data Creazione Da
 
 ### Trasmissione xFIR
 
-Voce di menu a parte. Elenca solo i formulari di rifiuti pericolosi già accettati, o respinti e accettati in parte: sono quelli da trasmettere. Ha i comandi **Invio** e **Annulla**. Spunta più righe per inviarle insieme; **Annulla** agisce invece su una riga sola, la prima.
+Voce di menu a parte. Elenca solo i formulari di rifiuti pericolosi già accettati, o respinti e accettati in parte: sono quelli da trasmettere. Ha i comandi **Invio** e **Annulla**. Agiscono su tutte le righe spuntate; **Annulla** ritira la trasmissione dopo una conferma.
 
 ### Copie Caricate
 
@@ -110,7 +110,7 @@ I comandi compaiono solo quando lo stato li ammette.
 | **MOVIMENTI** | Crea le registrazioni nel registro secondo una causale movimenti. Compare finché il formulario non ne ha |
 | **INVIO**, **ANNULLA INVIO** | Trasmette il formulario concluso, o ritira la trasmissione. Solo per i rifiuti pericolosi |
 | **4° COPIA** | Carica la copia finale sul portale. Solo se la tua azienda è il destinatario |
-| **ANNULLA** | Annulla il formulario |
+| **ANNULLA** | Annulla il formulario sul portale, dopo una conferma |
 
 ## Come si fa
 
@@ -153,12 +153,15 @@ I comandi compaiono solo quando lo stato li ammette.
 | *L'utente non ha credenziali associate.* | Manca **ID Credenziali** | Compilalo nella scheda dell'utente |
 | *Tutte le righe selezionate sono già state inviate!* | In **Trasmissione xFIR** non c'è niente da inviare fra le righe spuntate | Scegli altre righe |
 | *Tutte le righe selezionate sono già state annullate!* | Le righe spuntate non risultano inviate | Scegli una riga inviata |
+| *Vuoi annullare l'invio del FIR …?* / *Vuoi annullare l'invio dei … FIR selezionati?* | Conferma di **Annulla** in **Trasmissione xFIR** | **Annulla l'invio** ritira la trasmissione, **Indietro** la lascia |
+| *Il formulario viene annullato sul portale RENTRI e l'operazione non si può riprendere. Vuoi annullarlo?* | Conferma di **ANNULLA** nella scheda | **Annulla il FIR** procede, **Indietro** lascia tutto com'è |
+| *La causale del trasbordo parziale è obbligatoria* | Manca **Causale** nel trasbordo parziale | Compilala |
 
 ## Note
 
-!!! warning "ANNULLA non chiede conferma"
+!!! warning "L'annullamento non torna indietro"
 
-    Nella scheda, **ANNULLA** annulla subito il formulario sul portale. Per tornare indietro di un solo passaggio usa **CORREGGI** o **ROLLBACK**.
+    Nella scheda, **ANNULLA** annulla il formulario sul portale in modo definitivo. Per tornare indietro di un solo passaggio usa **CORREGGI** o **ROLLBACK**.
 
 In questo elenco non c'è **Elimina**: un formulario digitale si annulla, non si cancella.
 

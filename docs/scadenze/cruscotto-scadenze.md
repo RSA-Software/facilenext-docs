@@ -7,7 +7,7 @@ pagina: CruscottoScadenze.vue
 
 # Cruscotto Scadenze
 
-Mette a confronto, per i prossimi mesi, il denaro disponibile e in arrivo con quello in uscita. A video il titolo è **Cruscotto Finanziario**.
+Mette a confronto, per i prossimi mesi, il denaro disponibile e in arrivo con quello in uscita.
 
 !!! info "In sintesi"
 

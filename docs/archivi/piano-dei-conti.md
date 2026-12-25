@@ -120,7 +120,8 @@ I comandi degli elenchi sono descritti in [Finestra di lavoro](../introduzione/f
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
-| *Il codice del Mastro non é valido o disponibile.* | Il mastro non esiste. Compare anche se a mancare è il conto. | Controlla mastro e conto con la lente. |
+| *Il codice del Mastro non é valido o disponibile.* | Il mastro non esiste. | Sceglilo con la lente. |
+| *Il codice del Conto non è valido o disponibile.* | Il conto non esiste sotto quel mastro. | Sceglilo con la lente. |
 | *Non si possono inserire conti sul Mastro Clienti o sul Mastro Fornitori* | Stai creando una voce sotto un mastro riservato. | Inserisci il cliente o il fornitore nella sua anagrafica. |
 | *Il codice del centro di Costo non è valido o disponibile.* | Il centro di costo non esiste. | Sceglilo con la lente. |
 | *Il codice del conto di riclassificazione non é valido o disponibile.* | La combinazione di livelli non esiste. | Creala in **Conti di Riclassificazione**. |

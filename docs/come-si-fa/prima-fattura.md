@@ -103,7 +103,7 @@ Finché non la contabilizzi, la fattura non entra nei registri IVA. Se nella sch
 | **Aggiungi Riga** è spento | Salva prima la fattura |
 | Il prezzo è zero | L'articolo non ha prezzo nel listino del cliente: scrivilo nella riga o completa il listino |
 | *Da correggere prima di procedere:* | La conferma è bloccata: l'elenco dice che cosa manca, per esempio *Indicare il tipo di pagamento !* |
-| *Da verificare:* | È un avviso: controlla, poi decidi se proseguire |
+| *Da verificare:* | Anche questo ferma la conferma, per esempio quando il cliente supera il fido o manca la merce: sistema la causa e premi di nuovo **Conferma** |
 | Ti accorgi di un errore dopo la conferma, prima dell'invio | Premi **Annulla Doc.**: magazzino, scadenze e provvigioni vengono stornati. Poi **Ripristina** lo riporta modificabile |
 | *Indicare il Codice Destinatario o la PEC.* | Scrivili nella finestra di invio e completa anche la scheda del cliente |
 | *Errori di Comunicazione Fattura n.&lt;numero&gt;* | La fattura non è stata trasmessa: controlla il collegamento e riprova |

@@ -97,7 +97,7 @@ Se i banchi tornano da una riparazione il documento non viene generato.
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *Non e' stato selezionato nessun Banco!* | Nessuna riga spuntata. | Spunta almeno un banco. |
-| *Indicare il cliente.* | Manca il cliente. | Sceglilo. |
+| *Indicare il cliente.* | Manca il cliente: serve per ogni operazione, anche per la rottamazione. | Sceglilo. |
 | *Indicare la data del documento.* | Hai scritto il numero senza la data. | Completa la data o svuota il numero. |
 | *Senza numero e data del documento ne viene generato uno nuovo: indicare la causale di trasporto.* | Manca **Cau. Trasporto**. | Sceglila. |
 | *Non possono essere mischiate operazioni di Ritiro da Comodati con Ritiro da Riparazioni!* | Hai spuntato banchi in comodato e banchi in riparazione. | Fai due ritiri distinti. |
@@ -108,8 +108,6 @@ Se i banchi tornano da una riparazione il documento non viene generato.
 !!! warning "Correggere un movimento non sposta il banco"
 
     In **Modifica Movimenti** cambi solo la traccia storica. Se modifichi o elimini un movimento, il banco resta assegnato dov'era: per spostarlo registra l'operazione opposta, per esempio un ritiro.
-
-<!-- DA VERIFICARE: nella Rottamazione il cliente è facoltativo a video ma il servizio rifiuta il movimento senza cliente: va descritto come obbligatorio o si corregge il programma? -->
 
 ## Vedi anche
 

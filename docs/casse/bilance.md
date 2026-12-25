@@ -25,7 +25,7 @@ Facile Next genera il file che il programma della bilancia legge. Con le bilance
 ## Prima di cominciare
 
 - In [Articoli](../archivi/articoli.md) ogni articolo del banco deve avere **Num. PLU** e **Bancone**. Se due articoli hanno la stessa coppia, la bilancia ne tiene uno solo: controllala con le [Stampe Bilance](stampe-bilance.md).
-- Per ricevere le vendite serve la causale **Vendite** nella scheda della [ditta](../archivi/ditte.md), linguetta **Parametri Magazzino**.
+- Per ricevere le vendite serve la causale **Vendite Senza Documenti** nella scheda della [ditta](../archivi/ditte.md), linguetta **Parametri Magazzino**.
 
 | Marca | Bancone | PLU |
 |---|---|---|
@@ -46,12 +46,14 @@ A sinistra scegli l'operazione, a destra compaiono i campi, in basso trovi il no
 
 | Operazione | File |
 |---|---|
-| **Invio Variazioni Articoli** | `zenart.txt`. Contiene tutti gli articoli con PLU, non solo quelli cambiati. |
+| **Invio Variazioni Articoli** | `zenart.txt`. Contiene tutti gli articoli con PLU, non solo quelli cambiati: è il programma ZSServer a mandare alle bilance le variazioni. |
 | **Cancellazione Archivi e Invio Articoli** | `zenart.txt`. La bilancia svuota il suo archivio e lo ricarica. |
 | **Ricezione Totali Vendite da Bilance** | `zentotart.txt` |
-| **Ricezione Totali Vendite da File** | `DC-AAAAMMGG.TXT` |
+| **Ricezione Totali Vendite da File** | `DC-AAAAMMGG.TXT`: un `zentotart.txt` conservato con la data nel nome |
 | **Ricezione Scontrini da Bilance** | `zensco.txt` |
-| **Ricezione Scontrini da File** | `sco-AAAAMMGG.TXT` |
+| **Ricezione Scontrini da File** | `sco-AAAAMMGG.TXT`: uno `zensco.txt` conservato con la data nel nome |
+
+Con questi nomi le vendite prendono la data scritta nel nome; con un altro nome prendono quella di oggi.
 
 ### Bilance OMEGA
 
@@ -180,6 +182,7 @@ Se rispondi **No** le vendite non vengono caricate. Così lo stesso totale non p
 | *Scegliere il file delle vendite prodotto dalle bilance.* | Non hai scelto il file. | Scegli il file. |
 | *Deposito Attivo non Impostato!* | Manca il deposito. | Scegli **Deposito**, o imposta **Deposito Principale** nella scheda della ditta. |
 | *&lt;nome&gt;: Formato File non Valido! (atteso plu3NN.tot)* | Il file OMEGA ha un altro nome. | Scegli il file `plu3NN.tot`. |
+| *Manca la causale di magazzino «Vendite Senza Documenti»: va impostata nella scheda della ditta, Parametri Magazzino.* | La ditta non ha la causale per scaricare le vendite. | Impostala nella scheda della [ditta](../archivi/ditte.md) e ripeti la ricezione. |
 | *Bancone/PLU non trovato in anagrafica* | Fra gli scarti: nessun articolo ha quella coppia. | Correggi la scheda dell'articolo e registra a mano lo scarico. |
 | *Indicare il bancone (da 1 a 99).* | Manca il bancone ELGA. | Indicalo. |
 | *Non è stato trovato nessun articolo con PLU per il bancone &lt;numero&gt;.* | Il bancone indicato non ha articoli. | Controlla il numero e la scheda degli articoli. |

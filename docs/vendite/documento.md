@@ -72,6 +72,7 @@ Su un documento nuovo alcune sezioni compaiono dopo il primo salvataggio.
 | **Pagamento**, **Banca**, **Agente** | Proposti dalla scheda del cliente. |
 | **Causale Magazzino**, **Causale Contabile** | Decidono i movimenti di magazzino e la registrazione contabile. |
 | **Commessa**, **Cen. Costo/Ricavo** | Il lavoro e il centro a cui attribuire il documento. |
+| **Raggruppa**, **Pagato**, **Frazionabile**, **Ric. Fiscale**, **Stampa Totali** | È la stessa casella, con un nome diverso secondo il documento: **Raggruppa** su DDT, bolle, consegne terzi e resi, **Pagato** sui buoni di consegna, **Frazionabile** sugli ordini, **Ric. Fiscale** sulle fatture, **Stampa Totali** sui preventivi. |
 
 Quando scegli il cliente il programma propone pagamento, banca, agente e listino. Se la ditta controlla le scadenze sui documenti e il cliente ha rate scadute, si apre la finestra **Scaduto del cliente**.
 
@@ -92,6 +93,7 @@ La griglia mostra codice, descrizione, IVA, quantità, colli, prezzo, sconti, to
 | **Ultime Vendite** | Gli ultimi prezzi fatti al cliente per l'articolo. |
 | **Lotto**, **Numeri di Serie** | Per gli articoli che li gestiscono. |
 | **Importo** | Il totale della riga. |
+| **Commessa**, **Cen. Costo/Ricavo** | Il lavoro e il centro di quella riga, se diversi da quelli del documento. Compaiono solo se la causale di magazzino del documento li gestisce. |
 
 ### Piede
 
@@ -120,8 +122,8 @@ Compaiono solo i comandi adatti al tipo e allo stato del documento.
 | **Esp. PDF** | Produce il PDF. Su DDT, bolle e ordini chiede prima se mostrare gli importi. |
 | **Email** | Spedisce il PDF. |
 | **Integrazioni FE** | Dati aggiuntivi della fattura elettronica: ordine d'acquisto, contratto, convenzione, CUP e CIG. |
-| **Esporta FE** | Scarica il file della fattura elettronica senza trasmetterlo. |
-| **Invio FE** | Trasmette la fattura al Sistema di Interscambio (SdI), il servizio dell'Agenzia delle Entrate che la consegna al cliente. |
+| **Esporta FE** | Solo su fatture e autofatture: scarica il file della fattura elettronica senza trasmetterlo. |
+| **Invio FE** | Solo su fatture e autofatture: trasmette la fattura al Sistema di Interscambio (SdI), il servizio dell'Agenzia delle Entrate che la consegna al cliente. |
 | **Controlla Esiti** | Mostra le risposte ricevute sulla fattura trasmessa. |
 | **Lista Prelievo** | Sugli ordini clienti: l'elenco della merce da preparare. Vedi [Liste di prelievo](liste-di-prelievo.md). |
 | **Chiudi Ordine** | Chiude un ordine consegnato in parte e libera la merce ancora impegnata. |
@@ -168,7 +170,7 @@ Se la ditta contabilizza in automatico, la fattura diventa subito CONTABILIZZATA
 ### Trasmettere la fattura elettronica
 
 1. Apri la fattura confermata e premi **Invio FE**.
-2. Controlla **Formato** e destinatario: serve il **Codice Destinatario** (7 caratteri), l'**Univoco IPA** (6 caratteri, per gli enti pubblici) o la **PEC**.
+2. Controlla **Formato** e destinatario: serve il **Codice Destinatario** (7 caratteri), l'**Univoco IPA** (6 caratteri, per gli enti pubblici) o la **PEC**. Su un'autofattura il programma propone quelli della tua ditta.
 3. Premi **Invia** (++f2++): compare la fascia **Inviata Digithub il** con la data.
 4. Più tardi premi **Controlla Esiti** per leggere la risposta.
 
@@ -209,7 +211,7 @@ Il **Tipo Documento** decide se è una fattura, una nota di credito, una parcell
 
 ### Fattura accompagnatoria { #fattura-accompagnatoria }
 
-È una fattura che viaggia con la merce e fa anche da documento di trasporto: nel **Piede** trovi i dati di trasporto e **N. Spedizione**.
+È una fattura che viaggia con la merce e fa anche da documento di trasporto: nel **Piede** trovi i dati di trasporto e **N. Spedizione**. Non ha i comandi **Esporta FE** e **Invio FE**.
 
 ### DDT { #ddt }
 
@@ -279,6 +281,7 @@ Se qualcosa non va, il programma apre una finestra che dice che il documento non
 | *Il tipo di pagamento non e' stato impostato: sara' richiesto al momento della fatturazione.* | Ordine senza pagamento. | Puoi proseguire; indicalo prima di fatturare. |
 | *Il cliente selezionato risulta non più attivo !* | Cliente disattivato. | Controlla la scheda del cliente. |
 | *E' stato superato il Fido concesso al Cliente (&lt;fido&gt;) per l' importo di &lt;importo&gt;* | Il cliente ha superato il credito che gli concedi. | Incassa, oppure alza il fido nella scheda del cliente. |
+| *Deposito &lt;numero&gt;  Articolo &lt;codice&gt; - Esistenza insufficiente per poter effettuare la vendita!* | Nella scheda della ditta è attivo **Blocca Scarico senza Giacenza** e nel deposito della riga non c'è abbastanza merce. Il documento non viene confermato. | Riduci la quantità, cambia deposito o registra prima il carico. |
 | *La data di consegna non puo' essere precedente alla data del documento.* | Data **Consegna** errata. | Correggila. |
 | *E' necessario indicare prima l'articolo!* | Riga senza articolo. | Indica l'articolo. |
 | *E' necessario selezionare una riga!* | Nessuna riga scelta. | Clicca una riga. |

@@ -73,7 +73,7 @@ La spunta **Escludi** accanto a un campo rovescia il filtro: entra tutto tranne 
 | **Azzera** | Riporta i campi ai valori di partenza. |
 | **Contabilizza** | Solo per **Contabilizza Effetti**. |
 | **Genera File** | Solo per il flusso RI.BA. |
-| **Aggiorna**, **Apri**, **Incassa** | Solo per i clienti: servono al **Credito Circolante**. |
+| **Aggiorna**, **Apri**, **Incassa** | Solo per i clienti e solo con **Credito Circolante** scelto. |
 
 ## Come si fa
 

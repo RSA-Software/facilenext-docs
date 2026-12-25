@@ -73,7 +73,7 @@ Un file .csv con i nomi delle colonne nella prima riga; l'ordine delle colonne Ã
 1. Salva il foglio del fornitore in formato CSV, con i nomi delle colonne indicati sopra.
 2. Scegli il **Fornitore**.
 3. Premi **Importa** e scegli il file.
-4. Conferma con **Importa**: il riepilogo dice quante righe sono state inserite, aggiornate e saltate.
+4. Conferma con **Importa**: il riepilogo dice quante righe sono state inserite, aggiornate, saltate e scartate. Sotto trovi il motivo delle prime venti segnalazioni.
 
 ### Collegare una riga a un tuo articolo
 

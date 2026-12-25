@@ -62,7 +62,7 @@ Si apre con **Aggiungi**, **Modifica** o doppio clic e ha quattro parti: **Gener
 | **Frazionamento del Carico su più Veicoli** | Il carico diviso fra più mezzi |
 | **Sosta Tecnica** | Fino a tre sospensioni del viaggio |
 | **Secondo Destinatario** | Se il primo ha respinto il carico |
-| **Allegati FIR** | I soggetti del trasporto intermodale, cioè con più mezzi diversi: **Vettore**, **Terminalista**, **Intermediario**, **Gestore Marittimo**, **Gestore Ferroviario**, ciascuno con la sua tratta |
+| **Allegati FIR** | I soggetti del trasporto intermodale, cioè con più mezzi diversi: **Vettore**, **Terminalista**, **Intermediario**, **Gestore Marittimo**, **Gestore Ferroviario**, ciascuno con la sua tratta. Si sceglie in **Tipo Soggetto** |
 
 ## Pulsanti e comandi
 
@@ -104,13 +104,10 @@ Si apre con **Aggiungi**, **Modifica** o doppio clic e ha quattro parti: **Gener
 | *Inserire il registro* | **REGISTRO C/S** senza registro | Sceglilo |
 | *Data emissione documento assente.* | Il formulario non ha data | Compila **Data Emissione** e salva |
 | *Confermi l'annullamento del fir?* | Conferma di **ANNULLA** | Conferma solo se il trasporto non si fa |
+| *Il movimento non è stato creato: la tua azienda non è né il trasportatore né il destinatario di questo FIR. Controlla il codice fiscale dei due soggetti.* | **REGISTRO C/S** lavora solo se la tua azienda è uno dei due | Controlla i soggetti del formulario e il loro codice fiscale in [Clienti](../archivi/clienti.md) |
+| *Vuoi eliminare il formulario selezionato? L'operazione non si può annullare.* | Conferma di **Elimina** nell'elenco | **Elimina** cancella il formulario, **Annulla** lo lascia dov'è |
+| *Vuoi eliminare l'allegato selezionato?* | Conferma di **Elimina** in **Allegati FIR** | **Elimina** toglie l'allegato, **Annulla** lo lascia |
 | *Fir già annullato* | L'annullamento è già avvenuto | Emetti un nuovo formulario |
-
-## Note
-
-!!! warning "Leggi bene la domanda di Elimina"
-
-    **Elimina**, sia nell'elenco sia in **Allegati FIR**, chiede *Vuoi annullare la cancellazione del record?*. **No** cancella, **Si** lascia tutto com'è.
 
 ## Vedi anche
 

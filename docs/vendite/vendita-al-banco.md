@@ -179,13 +179,14 @@ Se il foglio contiene **PREZZO**, quel prezzo vale al posto del listino.
 | *Si e' in presenza di resto superiore ai 100,00 €. Vuoi proseguire?* | Forse hai scritto un importo sbagliato. | Controlla prima di confermare. |
 | *Il codice fiscale (o la partita IVA) non e' valido.* | Il codice è scritto male. | Correggilo o svuota la casella. |
 | *Scegliere il cliente: un documento e' intestato a qualcuno.* | Hai premuto **Documenti** senza cliente. | Indica il **Cliente**. |
+| *Le righe usano più di quattro aliquote IVA diverse: un documento ne può contenere al massimo quattro. Dividi la vendita in più documenti.* | Hai premuto **Documenti** con cinque o più aliquote in riga. | Emetti due documenti, oppure fai lo scontrino. |
 | *Colonna CODICE non trovata nel documento.* | Nel foglio manca l'intestazione. | Aggiungi la riga delle intestazioni. |
 | *Vuoi svuotare la scheda corrente? Le righe non ancora scaricate vanno perse.* | Hai premuto **Azzera**. | Conferma solo se vuoi rinunciare alla vendita. |
 
 ## Note
 
 - Se la registrazione fallisce dopo la stampa dello scontrino, premi di nuovo **Emetti Scontrino**: lo scontrino non viene ristampato.
-- Con più di quattro aliquote IVA nella stessa vendita il totale a video non comprende quelle oltre la quarta e lo scontrino può essere rifiutato: dividi la vendita in due.
+- Lo scontrino e lo scarico accettano quante aliquote IVA vuoi. Una fattura o un altro documento ne contiene al massimo quattro.
 
 ## Vedi anche
 

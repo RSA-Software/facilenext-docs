@@ -91,7 +91,9 @@ A fine mese ROSSI SRL ha ricevuto otto DDT. Cerchi i documenti del mese, li lasc
 
 ### Fatturare da ordini
 
-La fattura prende la quantità ancora da consegnare e la merce esce dal magazzino. L'ordine passa a EVASO e l'impegno si libera.
+L'elenco propone gli ordini stampati e non ancora consegnati. La merce esce dal magazzino con la fattura, l'ordine passa a EVASO e l'impegno si libera.
+
+Gli ordini già consegnati in parte (PARZ. EVASO) non compaiono: preleva il resto dalla [Vendita al banco](vendita-al-banco.md) ed emetti da lì la fattura.
 
 ### Trasformare una sola pro forma
 

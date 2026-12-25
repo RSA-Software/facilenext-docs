@@ -52,7 +52,8 @@ Il riquadro **Situazione** mostra **Esercizio**, **Causale Lettura**, **Righe di
 | Comando | Effetto |
 |---|---|
 | **Chiudi Inventario** | Avvia la chiusura. |
-| **Azzera** | Nell'azzeramento ci sono due comandi con questo nome: quello con l'icona della freccia all'indietro ripristina i campi, l'altro avvia l'azzeramento. |
+| **Azzera** | Avvia l'azzeramento degli articoli non contati. |
+| **Azzera campi** | Riporta i campi ai valori di partenza, senza toccare i dati. |
 | **Aggiorna** | Rilegge la situazione. |
 | **Scarica differenze (CSV)** | Salva in un file gli articoli che non coincidono. |
 

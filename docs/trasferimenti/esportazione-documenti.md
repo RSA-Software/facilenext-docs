@@ -100,7 +100,7 @@ Ogni tracciato mostra solo i campi che gli servono.
 
 | Elemento | Descrizione |
 |---|---|
-| **Fornitore**, **Cliente** o **Marchio** | Di chi sono i documenti o gli articoli da esportare. |
+| **Fornitore**, **Cliente** o **Marchio** | Di chi sono i documenti o gli articoli da esportare. Quando si legge `TUTTI` puoi lasciarlo vuoto. Nel sellout EXCEL il fornitore è obbligatorio con la **Modalità** `STANDARD` e facoltativo con `DGC`. |
 | **Da Data** e **A Data** | Il periodo dei documenti. |
 | **Deposito** | Il magazzino da considerare. |
 | **Cod. Concess.** | Il codice che il destinatario ti ha assegnato come concessionario. Si compila da solo se è già nella scheda del fornitore. |
@@ -137,6 +137,9 @@ L'esito riporta i documenti e le righe esportate, i file prodotti e le segnalazi
 | *Indichi il campo «&lt;campo&gt;».* | Un campo obbligatorio è vuoto. | Compilalo. |
 | *«A Data» non può essere vuota né minore di «Da Data».* | Le date sono incomplete o invertite. | Correggile. |
 | *Nessun documento da esportare con i filtri scelti.* | Non ci sono documenti nel periodo, oppure sono ancora da emettere. | Controlla periodo, cliente o fornitore e lo stato dei documenti. |
+| *Indicare il Codice Cerved.* | Il codice non è né configurato né scritto nel campo. | Compila **Codice Cerved**. |
+| *I conti delle spese per questo tracciato non sono configurati: contattare l'assistenza.* | Il tracciato SISTEMI DATA non è stato preparato. | Chiedi all'assistenza. |
+| *Il collegamento con Flormar-Proserpina non è configurato (manca il server FTP): contattare l'assistenza.* (o *l'utente FTP*, *la password FTP*) | L'esportazione FLORMAR non è stata preparata. | Chiedi all'assistenza. |
 | *Questo tracciato non è disponibile sul server a cui è collegato.* | Il server non ha questa esportazione. | Chiedi all'assistenza di aggiornarlo. |
 
 ## Vedi anche

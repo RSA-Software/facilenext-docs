@@ -119,7 +119,7 @@ Per togliere la promozione scrivi zero.
 
 - **Nuovo Prezzo** azzera i sette sconti dell'articolo. Se l'articolo è in un gruppo mix, cambia il prezzo di tutto il gruppo senza chiedere.
 - Cambiare il periodo svuota la griglia: carica di nuovo gli articoli.
-- **Data Ult. Carico** riporta il primo carico da fornitore trovato nel periodo, non il più recente. <!-- DA VERIFICARE: difetto segnalato, togliere la nota dopo la correzione -->
+- **Data Ult. Carico** riporta il primo carico da fornitore trovato nel periodo, non il più recente.
 
 ## Vedi anche
 

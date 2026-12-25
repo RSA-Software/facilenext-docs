@@ -104,7 +104,7 @@ Dopo l'avvio articolo, quantità, deposito e sezione non si cambiano più.
 | *Ci sono ancora &lt;numero&gt; righe di impegno: verranno tolte. Confermi ?* | Chiudi senza aver consumato tutto ciò che era impegnato. | Se hai dimenticato dei consumi, annulla e registrali. |
 | *La produzione e' chiusa: non si possono aggiungere righe.* | Il ciclo è terminato. | Non si riapre: rettifica con un [movimento](movimenti.md). |
 | *Il movimento e' dell'anno &lt;anno&gt;: va tolto dall'esercizio in cui e' stato generato.* | La riga è di un altro anno. | Cambia anno di lavoro ed eliminala lì. |
-| *Ci sono &lt;numero&gt; righe di impegno fatte in anni diversi da quello corrente: vanno rimosse dall'esercizio in cui sono state generate.* | La produzione è cominciata l'anno prima. | Togli gli impegni lavorando nell'anno in cui sono nati, poi chiudi. |
+| *Ci sono &lt;numero&gt; righe di impegno fatte in anni diversi da quello corrente: vanno rimosse dall'esercizio in cui sono state generate.* | La produzione è cominciata l'anno prima. Non viene scritto niente: gli impegni di quest'anno restano. | Togli gli impegni lavorando nell'anno in cui sono nati, poi chiudi. |
 | *La causale di impegno produzione richiede le matricole: dal web non si possono indicare.* | La causale di impegno gestisce le matricole. | Usa una causale di impegno senza matricole. |
 | *Cancellando la produzione vengono cancellati anche i suoi movimenti di magazzino. Confermi ?* | Hai premuto **Elimina**. | Conferma solo se la produzione è da annullare. |
 

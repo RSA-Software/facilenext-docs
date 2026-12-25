@@ -73,6 +73,8 @@ In alto i filtri sugli articoli e la variazione; sotto, l'anteprima, che mostra 
 | *Con la conferma manuale bisogna prima guardare l'anteprima e scegliere le righe.* | Hai premuto **Applica** senza anteprima. | Premi **Anteprima**. |
 | *Non è stata scelta nessuna riga in anteprima.* | Nessuna riga selezionata. | Selezionale. |
 | *Non è stata guardata nessuna anteprima: verranno scritti tutti gli articoli che soddisfano il filtro.* | Fa parte della domanda di conferma. | **Annulla** se vuoi prima controllare. |
+| *Il filtro seleziona &lt;numero&gt; articoli: l'anteprima ne mostra i primi &lt;numero&gt;. L'applicazione senza conferma manuale li scriverebbe comunque tutti.* | Gli articoli sono più di quelli che l'elenco può mostrare. | Restringi i filtri se vuoi vederli tutti. |
+| *Verranno scritti &lt;numero&gt; articoli.* | Fa parte della domanda di conferma. | Controlla che il numero sia quello atteso. |
 | *Il suo profilo non ha il permesso di modificare i listini.* | Ti manca il permesso. | Chiedi all'amministratore. |
 
 ## Note
@@ -82,7 +84,7 @@ In alto i filtri sugli articoli e la variazione; sotto, l'anteprima, che mostra 
     Per tornare indietro serve una variazione contraria, con risultati arrotondati diversi. Se il listino è importante, fanne prima una copia con [Copia Listini](copia-listini.md).
 
 - Senza **Conferma manuale** si scrivono tutti gli articoli del filtro, anche oltre i 2000 mostrati.
-- Se cambi un criterio dopo l'anteprima, ripetila: **Applica** usa i criteri del momento.
+- Se cambi un criterio l'anteprima si svuota: rifalla per controllare i nuovi prezzi.
 
 ## Vedi anche
 

@@ -20,7 +20,7 @@ Prepara i dati che la sede manda ai punti vendita e agli agenti, e quelli che un
 
 - Per spedire i file senza passaggi a mano serve un server FTP (uno spazio in rete da cui l'altra parte li preleva), indicato nella scheda della [ditta](../archivi/ditte.md), linguetta **Comunicazioni**. Senza, le caselle di invio restano spente e i file si scaricano.
 - Per l'esportazione dei movimenti ogni installazione deve avere il suo **N. Postazione**, nella linguetta **Impostazioni Protette** della ditta. La vede solo l'amministratore.
-- I dati per Facile Mobile dipendono da un file di configurazione preparato dall'assistenza sul server.
+- I dati per Facile Mobile si possono preparare solo dopo che l'assistenza ha configurato Facile Mobile.
 
 ## La schermata
 
@@ -92,8 +92,8 @@ Prepara un unico file con i dati per il programma degli agenti.
 | *Per il deposito selezionato l' esportazione risulta disabilitata !* | Il deposito è escluso dagli invii. | Controlla la scheda in [Depositi](../archivi/depositi.md). |
 | *Nessuna variazione da esportare nel periodo.* | Non è cambiato nulla. | Se ti aspettavi dei dati, allarga il **Tipo Esportazione**. |
 | *Identificatore postazione non impostato ! Va indicato nelle impostazioni della ditta prima di esportare.* | Manca il **N. Postazione**. | Chiedi all'amministratore di indicarlo nella scheda della ditta. |
-| *File di configurazione non trovato!* | Facile Mobile non è configurato sul server. | Chiedi all'assistenza. |
-| *Nessun agente abilitato nel file di configurazione!* | Nessun agente può ricevere i dati. | Chiedi all'assistenza di abilitarli. |
+| *Configurazione non trovata!* / *Facile Mobile non è ancora configurato: contattare l'assistenza.* | Facile Mobile non è ancora configurato. | Chiedi all'assistenza. |
+| *Nessun agente è abilitato a Facile Mobile: contattare l'assistenza.* | Nessun agente può ricevere i dati. | Chiedi all'assistenza di abilitarli. |
 | *Invio al server FTP non riuscito.* | Il file è pronto ma non è partito. | Scaricalo dall'esito e controlla i dati FTP della ditta. |
 
 ## Vedi anche
