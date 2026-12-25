@@ -1,0 +1,12 @@
+- RENTRI:
+    - rentri/index.md
+    - Registri Carico / Scarico:
+        - Gestione Movimenti: rentri/registro-movimenti.md
+        - Invio Massivo Rentri: rentri/invio-massivo.md
+        - Conservazione Registro Cronologico: rentri/conservazione-registro.md
+    - Fir Cartaceo:
+        - Gestione FIR Emessi: rentri/fir-emessi.md
+        - Gestione FIR Ricevuti: rentri/fir-ricevuti.md
+        - Copie Caricate e Disponibili: rentri/copie-fir-cartaceo.md
+    - Fir Digitale: rentri/fir-digitale.md
+    - Tabelle Rentri: rentri/anagrafiche.md

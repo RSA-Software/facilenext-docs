@@ -1,0 +1,100 @@
+# Elenchi
+gestione-fatture-view: vendite/gestione-documenti.md
+gestione-ddt-clienti-view: vendite/gestione-documenti.md
+gestione-ddt-fornitori-view: vendite/gestione-documenti.md
+gestione-fatture-pro-forma-view: vendite/gestione-documenti.md
+gestione-bolle-clienti-view: vendite/gestione-documenti.md
+gestione-bolle-fornitori-view: vendite/gestione-documenti.md
+gestione-buoni-consegna-view: vendite/gestione-documenti.md
+gestione-ricevute-fiscali-view: vendite/gestione-documenti.md
+gestione-autofatture-clienti-view: vendite/gestione-documenti.md
+gestione-autofatture-fornitori-view: vendite/gestione-documenti.md
+gestione-ordini-clienti-view: vendite/gestione-documenti.md
+gestione-preventivi-view: vendite/gestione-documenti.md
+gestione-resi-clienti-view: vendite/gestione-documenti.md
+gestione-consegne-terzi-view: vendite/gestione-documenti.md
+duplicazione-fatture-view: vendite/gestione-documenti.md#duplicazione-fatture
+cancellazione-ordini-evasi: vendite/gestione-documenti.md#cancellazione-ordini-evasi
+
+# Emissioni
+emissione-fatture-ddt: vendite/emissione-fatture.md
+emissione-fatture-bolle: vendite/emissione-fatture.md
+emissione-pro-forma: vendite/emissione-fatture.md
+fatture-pro-forma-da-ordini: vendite/emissione-fatture.md
+emissione-buoni: vendite/emissione-fatture.md
+emissione-consegne-terzi: vendite/emissione-fatture.md
+emissione-note-credito-resi: vendite/emissione-fatture.md#emettere-le-note-di-credito-dai-resi
+fatturazione-da-ordini: vendite/emissione-fatture.md#fatturare-da-ordini
+
+# Fatture ricorrenti
+fatture-ricorrenti-view: vendite/fatture-ricorrenti.md
+emissione-fatture-ricorrenti: vendite/fatture-ricorrenti.md#emissione-fatture-ricorrenti
+
+# Fatture elettroniche
+invio-massivo-fatture-view: vendite/invio-massivo-fatture.md
+cruscotto-fatture-view: vendite/cruscotto-fatture.md
+
+# Contabilizzazione e controllo
+contabilizza-fatture: vendite/contabilizza.md
+contabilizza-ricevute: vendite/contabilizza.md
+contabilizza-autofatture: vendite/contabilizza.md
+contabilizza-pro-forma: vendite/contabilizza.md
+controllo-fatture-mov-contabili: vendite/contabilizza.md#controllo-fatture-mov-contabili
+controllo-pro-forma-mov-contabili: vendite/contabilizza.md#controllo-fatture-mov-contabili
+
+# Riepiloghi e statistiche
+stampa-fatture: vendite/riepiloghi-documenti.md#stampa-fatture
+riepilogo-documenti: vendite/riepiloghi-documenti.md#riepilogo-documenti
+stampa-riepilogo-pro-forma: vendite/riepiloghi-documenti.md#pro-forma
+statistiche-pro-forma: vendite/riepiloghi-documenti.md#pro-forma
+stampe-ordini-clienti: vendite/riepiloghi-documenti.md#stampe-ordini-clienti
+stampa-riepilogo-bolle: vendite/riepiloghi-documenti.md#altri-riepiloghi
+stampa-riepilogo-buoni: vendite/riepiloghi-documenti.md#altri-riepiloghi
+stampa-riepilogo-ricevute: vendite/riepiloghi-documenti.md#altri-riepiloghi
+stampa-riepilogo-autofatture: vendite/riepiloghi-documenti.md#altri-riepiloghi
+stampa-riepilogo-integrazioni: vendite/riepiloghi-documenti.md#altri-riepiloghi
+stampa-riepilogo-preventivi: vendite/riepiloghi-documenti.md#altri-riepiloghi
+stampa-riepilogo-resi: vendite/riepiloghi-documenti.md#altri-riepiloghi
+stampa-riepilogo-consegne-terzi: vendite/riepiloghi-documenti.md#altri-riepiloghi
+
+# Ricezione, trasfert e concessionari
+ricezione-fatture-view: vendite/ricezione-documenti.md
+ricezione-ddt: vendite/ricezione-documenti.md
+valorizza-doc-trasfert: vendite/trasfert-e-concessionari.md
+riepiloghi-competenze: vendite/trasfert-e-concessionari.md#riepiloghi-competenze-doc-trasfert-e-conc
+
+# Scheda del documento: gestione-fatture-edit
+gestione-fatture-edit: vendite/documento.md
+gestione-fatture-edit.fattura: vendite/documento.md#fattura
+gestione-fatture-edit.fattura-accompagnatoria: vendite/documento.md#fattura-accompagnatoria
+gestione-fatture-edit.ddt: vendite/documento.md#ddt
+gestione-fatture-edit.bolla: vendite/documento.md#bolla
+gestione-fatture-edit.buono: vendite/documento.md#buono
+gestione-fatture-edit.pro-forma: vendite/documento.md#pro-forma
+gestione-fatture-edit.ricevuta: vendite/documento.md#ricevuta
+gestione-fatture-edit.preventivo: vendite/documento.md#preventivo
+gestione-fatture-edit.ordine: vendite/documento.md#ordine
+gestione-fatture-edit.offerta-fornitore: vendite/documento.md#offerta-fornitore
+gestione-fatture-edit.richiesta-offerta: vendite/documento.md#richiesta-offerta
+gestione-fatture-edit.ordine-ricorrente: vendite/documento.md#ordine-ricorrente
+gestione-fatture-edit.autofattura: vendite/documento.md#autofattura
+gestione-fatture-edit.reso: vendite/documento.md#reso
+gestione-fatture-edit.ddt-conto-terzi: vendite/documento.md#ddt-conto-terzi
+
+# Scheda del documento: ordini-documenti-edit
+ordini-documenti-edit: vendite/documento.md
+ordini-documenti-edit.fattura: vendite/documento.md#fattura
+ordini-documenti-edit.fattura-accompagnatoria: vendite/documento.md#fattura-accompagnatoria
+ordini-documenti-edit.ddt: vendite/documento.md#ddt
+ordini-documenti-edit.bolla: vendite/documento.md#bolla
+ordini-documenti-edit.buono: vendite/documento.md#buono
+ordini-documenti-edit.pro-forma: vendite/documento.md#pro-forma
+ordini-documenti-edit.ricevuta: vendite/documento.md#ricevuta
+ordini-documenti-edit.preventivo: vendite/documento.md#preventivo
+ordini-documenti-edit.ordine: vendite/documento.md#ordine
+ordini-documenti-edit.offerta-fornitore: vendite/documento.md#offerta-fornitore
+ordini-documenti-edit.richiesta-offerta: vendite/documento.md#richiesta-offerta
+ordini-documenti-edit.ordine-ricorrente: vendite/documento.md#ordine-ricorrente
+ordini-documenti-edit.autofattura: vendite/documento.md#autofattura
+ordini-documenti-edit.reso: vendite/documento.md#reso
+ordini-documenti-edit.ddt-conto-terzi: vendite/documento.md#ddt-conto-terzi

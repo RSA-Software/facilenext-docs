@@ -1,0 +1,622 @@
++ 
+  - Dashboard | dashboard | views/Dashboard.vue
+  - Dashboard Statistiche | dashboard-statistiche | views/DashboardStatistiche.vue
+  - Dashboard Noleggi | dashboard-noleggi | views/DashboardNoleggi.vue
+  - Dashboard Default [DEVMODE] | dashboard-default | views/DashboardDefault.vue
+  - Energy Monitor [DEVMODE] | energy-monitor | views/EnergyMonitor.vue
+  - Dashboard Rentri [RENTRI] | dashboard-rentri | views/DashboardRentri.vue
+  - Layout builder [DEVMODE] | builder | views/LayoutBuilder.vue
++ Menu
+  - Il mio Profilo [RENTRI] | utenti-profile-view | views/utenti/UtentiProfileView.vue
+  + Rentri [RENTRI]
+    + Registri Carico / Scarico [RENTRI]
+      - Gestione Movimenti [RENTRI] | registro-movimenti-view | views/rentri/RegistroMovimenti/RegistroMovimentiView.vue
+      - Movimenti Acquisiti Rentri [RENTRI] | movimenti-acquisiti-rentri | views/rentri/MovimentiAcquisitiRentri/MovimentiAcquisitiRentri.vue
+      - Invio Massivo Rentri [RENTRI] | invio-massivo-rentri-view | views/rentri/InvioMassivoRentri/InvioMassivoRentriView.vue
+      - Stampa Movimenti [RENTRI] | stampa-movimenti | views/rentri/StampaMovimenti/StampaMovimenti.vue
+      - Conservazione Registro Cronologico [RENTRI] | scarica-registro-cronologico | views/rentri/ScaricaRegistroCronologico/ScaricaRegistroCronologico.vue
+    + Fir Cartaceo [RENTRI]
+      - Gestione FIR Emessi [RENTRI] | fir-view | views/rentri/Fir/FirView.vue
+      - Gestione FIR Ricevuti [RENTRI] | fir-ricevuti-view | views/rentri/FirRicevuti/FirRicevutiView.vue
+      - Copie Caricate [RENTRI] | copia-caricate-cartaceo | views/rentri/CopiaCartaceo/CopiaCaricateCartaceo.vue
+      - Copie Disponibili [RENTRI] | copia-disponibili-cartaceo | views/rentri/CopiaCartaceo/CopiaDisponibiliCartaceo.vue
+    + Fir Digitale [RENTRI]
+      - Gestione FIR Digitale [RENTRI] | fir-digitale-view | views/rentri/FirDigitale/FirDigitaleView.vue
+      - Trasmissione xFIR [RENTRI] | trasmissione-fir | views/rentri/TrasmissioneFir/TrasmissioneFir.vue
+      - Copie Caricate [RENTRI] | copia-caricate-digitale | views/rentri/Copia/CopiaCaricateDigitale.vue
+      - Copie Disponibili [RENTRI] | copia-disponibili-digitale | views/rentri/Copia/CopiaDisponibiliDigitale.vue
+    + Tabelle Rentri [RENTRI]
+      - Registri [RENTRI] | registri-view | views/rentri/Registri/RegistriView.vue
+      - Unità Locali [RENTRI] | unita-locali-view | views/rentri/UnitaLocali/UnitaLocaliView.vue
+      - Attività [RENTRI] | attivita | views/rentri/Attivita/AttivitaView.vue
+      - Blocchi [RENTRI] | blocchi-view | views/rentri/Blocchi/BlocchiView.vue
+      - Caratteristiche di Pericolo [RENTRI] | caratteristiche-pericolo | views/rentri/CaratteristichePericolo/CaratteristichePericoloView.vue
+      - Causali Operazioni [RENTRI] | causali-operazioni | views/rentri/CausaliOperazioni/CausaliOperazioniView.vue
+      - Causali Movimenti [RENTRI] | causali-movimenti | views/rentri/CausaliMovimenti/CausaliMovimentiView.vue
+      - Causali di Respingimento [RENTRI] | causali-respingimento | views/rentri/CausaliRespingimento/CausaliRespingimentoView.vue
+      - Classi ADR [RENTRI] | classi-adr | views/rentri/ClassiAdr/ClassiAdrView.vue
+      - Classificazione RAEE [RENTRI] | classificazione-raee | views/rentri/ClassificazioneRaee/ClassificazioneRaeeView.vue
+      - Codici EER [RENTRI] | codici-eer | views/rentri/CodiciEer/CodiciEerView.vue
+      - Materiali [RENTRI] | materiali | views/rentri/Materiali/MaterialiView.vue
+      - Operazioni di Recupero [RENTRI] | operazioni-recupero | views/rentri/OperazioniRecupero/OperazioniRecuperoView.vue
+      - Provenienza [RENTRI] | provenienza | views/rentri/Provenienza/ProvenienzaView.vue
+      - Stato Fisico [RENTRI] | stato-fisico | views/rentri/StatoFisico/StatoFisicoView.vue
+      - Tipi Respingimento [RENTRI] | tipi-respingimento | views/rentri/TipiRespingimento/TipiRespingimentoView.vue
+      - Tipi Trasporti Transfrontalieri [RENTRI] | tipi-trasporto | views/rentri/TipiTrasporto/TipiTrasportoView.vue
+      - Tipologia Autorizzazioni [RENTRI] | tipologia-autorizzazioni | views/rentri/TipologiaAutorizzazioni/TipologiaAutorizzazioniView.vue
+  + Archivi [FACILE]
+    + Clienti [FACILE]
+      - Gestione Clienti [FACILE] | clienti-view | views/archivi/clienti/ClientiView.vue
+      - Stampa Clienti [FACILE] | stampa-clienti | views/archivi/clienti/StampaClienti.vue
+      - Liste di Mailing [FACILE] | mailing-list | views/archivi/clienti/MailingList.vue
+      -  [FACILE] | ?undefined | 
+      - Associazione Gruppi [FACILE] | associazione-gruppi | views/archivi/clienti/AssociazioneGruppi.vue
+      -  [FACILE] | ?undefined | 
+      - Agganci Trasf. Documenti [FACILE] | agganci-documenti | views/archivi/clienti/AgganciDocumenti.vue
+      - Stampa Agganci Trasf. Documenti [FACILE] | stampa-agganci-documenti | views/archivi/clienti/StampaAgganciDocumenti.vue
+      -  [FACILE] | ?undefined | 
+      - Gestione Compleanni [FACILE] | compleanni | views/archivi/clienti/Compleanni.vue
+      - Azzeramento Bollini [FACILE] | azzeramento-bollini | views/archivi/clienti/AzzeramentoBollini.vue
+      - Ricalcolo Bollini [FACILE] | ricalcolo-bollini | views/archivi/clienti/RicalcoloBollini.vue
+      -  [FACILE] | ?undefined | 
+      - Stampa Scheda Clienti [FACILE] | stampa-scheda-clienti-archivi | views/archivi/clienti/StampaSchedaClienti.vue
+      - Stampa Saldi [FACILE] | stampa-saldi | views/archivi/clienti/StampaSaldi.vue
+      - Elenco Iva Clienti [FACILE] | elenco-iva-clienti | views/primaNota/StampeContabili.vue
+      - Stampa Condizioni Contrattuali [FACILE] | stampa-condizioni-contrattuali | views/archivi/clienti/StampaCondizioniContrattuali.vue
+      - Stampa Buoni Sconto [FACILE] | stampa-buoni-sconto | views/archivi/clienti/StampaBuoniSconto.vue
+    + Fornitori [FACILE]
+      - Gestione Fornitori [FACILE] | fornitori-view | views/archivi/fornitori/FornitoriView.vue
+      - Stampa Fornitori [FACILE] | stampa-fornitori | views/archivi/fornitori/StampaFornitori.vue
+      -  [FACILE] | ?undefined | 
+      - Tabella Sconti Fornitori [FACILE] | sconti-fornitori-view | views/archivi/fornitori/sconti-fornitori/ScontiFornitoriView.vue
+      - Gruppi Fornitori [FACILE] | gruppi-fornitori-view | views/archivi/fornitori/gruppi-fornitori/GruppiFornitoriView.vue
+      -  [FACILE] | ?undefined | 
+      - Stampa Scheda Fornitori [FACILE] | stampa-scheda-fornitori-archivi | views/primaNota/StampaSchedaFornitori.vue
+      - Stampa Saldi [FACILE] | stampa-saldi-fornitori | views/archivi/fornitori/StampaSaldiFornitori.vue
+      - Elenco Iva Fornitori [FACILE] | elenco-iva-fornitori | views/primaNota/StampeContabili.vue
+    + Articoli [FACILE]
+      - Gestione Articoli [FACILE] | articoli-view | views/archivi/articoli/ArticoliView.vue
+      - Modifica da Griglia [FACILE] | articoli-modifica-griglia | views/archivi/articoli/ModificaGriglia.vue
+      - Impostazioni Dati Web [FACILE] | articoli-impostazioni-dati-web | views/archivi/articoli/ImpostazioniDatiWeb.vue
+      -  [FACILE] | ?undefined | 
+      - Calcolo Scorta Ottimale [FACILE] | articoli-calcolo-scorta-ottimale | views/archivi/articoli/CalcoloScortaOttimale.vue
+      - Distribuzione Automatica Scorte e Riordino [FACILE] | articoli-distribuzione-riordino | views/archivi/articoli/DistribuzioneRiordino.vue
+      - Tassonomie [FACILE] | tassonomie-view | views/archivi/tassonomie/TassonomieView.vue
+      - Caricamento Prezzi [FACILE] | articoli-caricamento-prezzi | views/archivi/articoli/CaricamentoPrezzi.vue
+      - Aggiornamento Ubicazione [FACILE] | articoli-aggiornamento-ubicazione | views/archivi/articoli/AggiornamentoUbicazione.vue
+      - Assortimento Depositi [FACILE] | articoli-assortimento-depositi | views/archivi/articoli/AssortimentoDepositi.vue
+      - Chiusura Lotti [FACILE] | articoli-chiusura-lotti | views/archivi/articoli/ChiusuraLotti.vue
+      - Cancellazione Articoli [FACILE] | articoli-cancellazione | views/archivi/articoli/CancellazioneArticoli.vue
+      -  [FACILE] | ?undefined | 
+      - Gestione Panieri [FACILE] | articoli-gestione-panieri | views/archivi/articoli/GestionePanieri.vue
+      -  [FACILE] | ?undefined | 
+      - Esportazioni su Excel [FACILE] | articoli-esportazioni-excel | views/archivi/articoli/EsportazioniExcel.vue
+      - Stampe [FACILE] | stampa-articoli | views/archivi/articoli/StampaArticoli.vue
+    + Listini Vendita [FACILE]
+      - Gestione Listini [FACILE] | gestione-listini-view | views/archivi/listini-vendita/gestione-listini/GestioneListiniView.vue
+      - Varia Listini [FACILE] | variazione-listini-view | views/archivi/listini-vendita/VariazioneListiniView.vue
+      - Varia Sconti [FACILE] | varia-sconti-view | views/archivi/listini-vendita/VariaScontiView.vue
+      - Varia Provvigioni [FACILE] | variazione-provvigioni-view | views/archivi/listini-vendita/VariazioneProvvigioniView.vue
+      - Conferma Listini [FACILE] | conferma-listini-view | views/archivi/listini-vendita/ConfermaListiniView.vue
+      - Confronto Differenze Listini [FACILE] | confronta-listini-view | views/archivi/listini-vendita/ConfrontaListiniView.vue
+      - Analisi Listino da Vendite/Esistenza [FACILE] | analisi-listino-view | views/archivi/listini-vendita/AnalisiListinoView.vue
+      - Stampa Listino [FACILE] | stampa-listino-view | views/archivi/articoli/StampaArticoli.vue
+      -  [FACILE] | ?undefined | 
+      - Variazioni Listini [FACILE] | variazioni-listini-view | views/archivi/listini-vendita/VariazioniListiniView.vue
+      - Stampa Variazioni Listini [FACILE] | stampa-variazioni-listini-view | views/archivi/articoli/StampaArticoli.vue
+      - Apporta Variazioni [FACILE] | apporta-variazioni-view | views/archivi/listini-vendita/ApportaVariazioniView.vue
+      -  [FACILE] | ?undefined | 
+      - Copia Listini [FACILE] | copia-listini-view | views/archivi/listini-vendita/CopiaListiniView.vue
+      - Copia Listino da Altra Ditta [FACILE] | copia-listino-altra-ditta-view | views/archivi/listini-vendita/CopiaListiniView.vue
+      - Cancella Variazioni Listini [FACILE] | cancella-variazioni-listini-view | views/archivi/listini-vendita/CancellaVariazioniListiniView.vue
+      -  [FACILE] | ?undefined | 
+      - Importazione Listino [FACILE] | importazione-listino-view | views/archivi/listini-vendita/ImportazioneListinoView.vue
+      -  [FACILE] | ?undefined | 
+      - Tabella Listini [FACILE] | listini-vendita-view | views/archivi/listini-vendita/gestione-listini-vendita/ListiniVenditaView.vue
+      - Stampa Tabella [FACILE] | stampa-tabella-listini | views/archivi/listini-vendita/StampaTabellaListini.vue
+    + Listini Fornitori [FACILE]
+      - Gestione [FACILE] | gestione-listini-fornitore-view | views/archivi/listini-fornitori/GestioneListiniFornitoreView.vue
+      - Analisi Fornitore [FACILE] | analisi-fornitore-view | views/archivi/listini-fornitori/AnalisiFornitoreView.vue
+    + Agenti - Capi Area [FACILE]
+      - Agenti [FACILE] | agenti-view | views/archivi/agenti/AgentiView.vue
+      - Capi Area [FACILE] | capi-area-view | views/archivi/capi-area/CapiAreaView.vue
+      - Provvigioni per sconto [FACILE] | provvigioni-sconto-view | views/archivi/agenti/provvigioni-sconto/ProvvScontiView.vue
+      -  [FACILE] | ?undefined | 
+      - Giri Agenti [FACILE] | giri-agenti-view | views/archivi/agenti/giri-agenti/GiriAgentiView.vue
+      - Associazione Giri [FACILE] | associazione-giri | views/archivi/agenti/AssociazioneGiri.vue
+      - Stampa Giro Agente [FACILE] | stampa-giro-agente | views/archivi/agenti/StampaGiroAgente.vue
+      - Stampa Etichette Giri Agenti [FACILE] | etichette-giri | views/archivi/agenti/EtichetteGiri.vue
+    - Rubrica [FACILE] | rubrica-view | views/archivi/rubrica/RubricaView.vue
+    - Buoni Pasto / Celiachia [FACILE] | buoni-pasto-view | views/archivi/buoni-pasto/BuoniPastoView.vue
+    -  [FACILE] | ?undefined | 
+    - Banche [FACILE] | banche-view | views/archivi/banche/BancheView.vue
+    - Pagamenti [FACILE] | pagamenti-view | views/archivi/pagamenti/PagamentiView.vue
+    - Categorie Economiche [FACILE] | categorie-economiche-view | views/archivi/categorie-economiche/CategorieEconomicheView.vue
+    - Aliquote Iva [FACILE] | aliquote-iva-view | views/archivi/aliquote-iva/AliquoteIvaView.vue
+    - Trasportatori [FACILE] | trasportatori-view | views/archivi/trasportatori/TrasportatoriView.vue
+    - Zone [FACILE] | zone-view | views/archivi/zone/ZoneView.vue
+    - Comuni [FACILE] | comuni-view | views/archivi/comuni/ComuniView.vue
+    - Nazioni [FACILE] | nazioni-view | views/archivi/nazioni/NazioniView.vue
+    + Magazzino [FACILE]
+      - Causali Magazzino [FACILE] | causali-magazzino-view | views/archivi/magazzino/causali-magazzino/CausaliMagazzinoView.vue
+      - Depositi [FACILE] | depositi-view | views/archivi/magazzino/depositi/DepositiView.vue
+      - Categorie Merceologiche [FACILE] | categorie-merceologiche-view | views/archivi/magazzino/categorie-merceologiche/CategorieMerceologicheView.vue
+      - Famiglie [FACILE] | famiglie-view | views/archivi/magazzino/famiglie/FamiglieView.vue
+      - Unità di Misura [FACILE] | misure-view | views/archivi/magazzino/misure/MisureView.vue
+      - Stagioni [FACILE] | stagioni-view | views/archivi/magazzino/stagioni/StagioniView.vue
+      - Marchi [FACILE] | marchi-view | views/archivi/magazzino/marchi/MarchiView.vue
+      - Reparti [FACILE] | reparti-view | views/archivi/magazzino/reparti/RepartiView.vue
+      -  [FACILE] | ?undefined | 
+      - Colori Fornitore [FACILE] | colori-fornitore-view | views/archivi/magazzino/colori-fornitore/ColoriFornitoreView.vue
+      - Tipi di Tomaia [FACILE] | tipi-tomaia-view | views/archivi/magazzino/tipi-tomaia/TipiTomaiaView.vue
+      - Tipi di Tessuto [FACILE] | tipi-tessuto-view | views/archivi/magazzino/tipi-tessuto/TipiTessutoView.vue
+      - Settori [FACILE] | settori-view | views/archivi/magazzino/settori/SettoriView.vue
+      - Tipi di Fondo [FACILE] | tipi-fondo-view | views/archivi/magazzino/tipi-fondo/TipiFondoView.vue
+      - Colori Interni [FACILE] | colori-interni-view | views/archivi/magazzino/colori-interni/ColoriInterniView.vue
+      - Gruppi Taglie [FACILE,app:TAGLIECOL] | gruppi-taglie-view | views/archivi/magazzino/gruppi-taglie/GruppiTaglieView.vue
+      - Gruppi Calibri [FACILE] | gruppi-calibri-view | views/archivi/magazzino/gruppi-calibri/GruppiCalibriView.vue
+      - Gruppi Articoli [FACILE] | gruppi-articoli-view | views/archivi/magazzino/gruppi-articoli/GruppiArticoliView.vue
+      - Sottogruppi [FACILE] | sottogruppi-view | views/archivi/magazzino/sottogruppi/SottogruppiView.vue
+      - Banconi [FACILE] | banconi-view | views/archivi/magazzino/banconi/BanconiView.vue
+      - Categorie Fiscali [FACILE] | categorie-fiscali-view | views/archivi/magazzino/categorie-fiscali/CategorieFiscaliView.vue
+      - Autori [FACILE] | autori-view | views/archivi/magazzino/autori/AutoriView.vue
+      - Case Editrici [FACILE] | case-editrici-view | views/archivi/magazzino/case-editrici/CaseEditriciView.vue
+      - Periodi [FACILE] | periodi-view | views/archivi/magazzino/periodi/PeriodiView.vue
+      - Tipi Contenitori [FACILE] | tipi-contenitori-view | views/archivi/magazzino/tipi-contenitori/TipiContenitoriView.vue
+      - Tipi Involucro [FACILE] | tipi-involucro-view | views/archivi/magazzino/tipi-involucro/TipiInvolucroView.vue
+      - Materiali [FACILE] | materiali-view | views/archivi/magazzino/materiali/MaterialiView.vue
+      - Vuoti [FACILE,app:BOLLICINE] | vuoti-view | views/archivi/magazzino/vuoti/VuotiView.vue
+    + Contabilità [FACILE]
+      - Causali Contabili [FACILE] | causali-contabili-view | views/archivi/contabilita/causali-contabili/CausaliContabiliView.vue
+      - Mastri [FACILE] | mastri-view | views/archivi/contabilita/mastri/MastriView.vue
+      - Conti [FACILE] | conti-view | views/archivi/contabilita/conti/ContiView.vue
+      - Sottoconti [FACILE] | sottoconti-view | views/archivi/contabilita/sottoconti/SottocontiView.vue
+      -  [FACILE] | ?undefined | 
+      - Sezioni [FACILE] | sezioni-view | views/archivi/contabilita/sezioni/SezioniView.vue
+      - Centri di Costo/Ricavo [FACILE] | centri-costo-view | views/archivi/contabilita/centri-costo/CentriCostoView.vue
+      - Conti di Riclassificazione [FACILE] | conti-riclassificazione-view | views/archivi/contabilita/conti-riclassificazione/ContiRiclassificazioneView.vue
+      - Riclassificazione [FACILE] | riclassificazione-view | views/archivi/contabilita/riclassificazione/RiclassificazioneView.vue
+      -  [FACILE] | ?undefined | 
+      - Stampa Schede Conti [FACILE] | stampa-schede-conti-archivi | views/archivi/contabilita/StampaSchedeConti.vue
+      - Stampa Piano dei Conti [FACILE] | stampa-piano-conti | views/archivi/contabilita/StampaPianoConti.vue
+      - Stampa Piano dei Conti con Totali [FACILE] | stampa-piano-conti-totali | views/archivi/contabilita/StampaPianoContiTot.vue
+    - Commesse di contabilità analitica [FACILE] | commesse-view | views/archivi/commesse/CommesseView.vue
+    + Banchi Conservatori [FACILE]
+      - Anagrafica Banchi [FACILE] | banchi-conservatori-view | views/archivi/banchi-conservatori/BanchiView.vue
+      - Marche Banchi [FACILE] | marche-banchi-view | views/archivi/banchi-conservatori/marche/MarcheBanchiView.vue
+      - Categorie Banchi [FACILE] | categorie-banchi-view | views/archivi/banchi-conservatori/categorie/CategorieBanchiView.vue
+      - Modelli Banchi [FACILE] | modelli-banchi-view | views/archivi/banchi-conservatori/modelli/ModelliBanchiView.vue
+    + Altre Tabelle [FACILE]
+      - Note Particolari [FACILE] | descrizioni-view | views/archivi/altre-tabelle/descrizioni/DescrizioniView.vue
+      - Aspetto Esteriore Merci [FACILE] | aspetto-esteriore-merci-view | views/archivi/altre-tabelle/aspetto-esteriore-merci/AspettoEsterioreMerciView.vue
+      - Causali Trasporto Merci [FACILE] | causali-trasporto-view | views/archivi/altre-tabelle/causali-trasporto/CausaliTrasportoView.vue
+      - Causali Cessazione Rapporto [FACILE] | causali-cessazione-rapporto-view | views/archivi/altre-tabelle/causali-cessazione-rapporto/CausaliCessazioneRapportoView.vue
+      - Origini Merci [FACILE] | origini-merci-view | views/archivi/altre-tabelle/origini-merci/OriginiMerciView.vue
+      - Canali di Vendita [FACILE] | canali-vendita-view | views/archivi/altre-tabelle/canali-vendita/CanaliVenditaView.vue
+      - Operatori [FACILE] | operatori-view | views/archivi/altre-tabelle/operatori/OperatoriView.vue
+      - Uffici Provinciali IVA [FACILE] | uffici-iva-view | views/archivi/uffiva/UfficiIvaView.vue
+      - Tipi di Attività [FACILE] | tipi-attivita-view | views/archivi/altre-tabelle/tipi-attivita/TipiAttivitaView.vue
+      - Gruppi Aziende [FACILE] | gruppi-aziende-view | views/archivi/altre-tabelle/gruppi-aziende/GruppiAziendeView.vue
+      - Nature Giuridiche [FACILE] | nature-giuridiche-view | views/archivi/altre-tabelle/nature-giuridiche/NatureGiuridicheView.vue
+      - Categorie Rubrica [FACILE] | categorie-rubrica-view | views/archivi/altre-tabelle/categorie-rubrica/CategorieRubricaView.vue
+      - Mezzi di Trasporto [FACILE] | mezzi-trasporto-view | views/archivi/altre-tabelle/mezzi-trasporto/MezziTrasportoView.vue
+      - Autisti [FACILE] | autisti-view | views/archivi/altre-tabelle/autisti/AutistiView.vue
+    - Ditte [FACILE] | ditte-view | views/archivi/ditte/DitteView.vue
+    + Tabelle CRM [FACILECRM]
+      - Tipi Prodotti [FACILECRM] | tipi-prodotti-view | views/archivi/tabelle-crm/tipi-prodotti/TipiProdottiView.vue
+      - Modelli [FACILECRM] | modelli-view | views/archivi/tabelle-crm/modelli/ModelliView.vue
+  + Contabilità [FACILE]
+    - Gestione Prima Nota [FACILE] | gestione-prima-nota-view | views/primaNota/gestionePrimaNota/GestionePrimaNotaView.vue
+    - Fatture Elettroniche Passive [FACILE] | fatture-elettroniche-passive | views/primaNota/fattureElettroniche/FattureElettronichePassive.vue
+    - Fatture Elettroniche Attive [FACILE] | fatture-elettroniche-attive | views/primaNota/fattureElettroniche/FattureElettronicheAttive.vue
+    -  [FACILE] | ?undefined | 
+    - Scheda Cliente [FACILE] | scheda-cliente-view | views/primaNota/schedaCliente/SchedaClienteView.vue
+    - Scheda Fornitore [FACILE] | scheda-fornitore-view | views/primaNota/schedaFornitore/SchedaFornitoreView.vue
+    - Scheda Conto [FACILE] | scheda-conto-view | views/primaNota/schedaConto/SchedaContoView.vue
+    -  [FACILE] | ?undefined | 
+    - Stampa Scheda Clienti [FACILE] | stampa-scheda-clienti | views/primaNota/StampaSchedaClienti.vue
+    - Stampa Scheda Fornitori [FACILE] | stampa-scheda-fornitori | views/primaNota/StampaSchedaFornitori.vue
+    - Stampa Scheda Conti [FACILE] | stampa-scheda-conti | views/primaNota/StampaSchedeConti.vue
+    - Saldi Compensazione Clienti/Fornitori [FACILE] | saldi-compensazione-view | views/primaNota/saldiCompensazione/SaldiCompensazioneView.vue
+    - Statistica Vendite [FACILE] | statistiche-vendita | views/primaNota/StatisticheVendita.vue
+    - Statistica Acquisti [FACILE] | statistiche-acquisti | views/primaNota/StatisticheAcquisti.vue
+    - Statistica Acquisti su Conto [FACILE] | statistiche-acquisti-conto | views/primaNota/StatisticheAcquistiConto.vue
+    - Squadrature Movimenti [FACILE] | squadrature-movimenti | views/primaNota/SquadratureMovimenti.vue
+    - Stampa Rapporti [FACILE] | stampa-rapporti-contabili | views/primaNota/StampaRapportiContabili.vue
+    -  [FACILE] | ?undefined | 
+    - Ventilazione Corrispettivi [FACILE] | ventilazione-corrispettivi-periodica | views/primaNota/VentilazioneCorrispettiviPeriodica.vue
+    - Liquidazione IVA [FACILE] | liquidazione-iva-periodica | views/primaNota/LiquidazioneIvaPeriodica.vue
+    - Elenco Clienti e Fornitori [FACILE] | elenco-clienti-fornitori | views/primaNota/ElencoClientiFornitori.vue
+    + Comunicazione Operaz. [FACILE]
+      - Comunicazione Trimestrale Operaz. IVA [FACILE] | comunicazione-trimestrale-iva | views/primaNota/comunicazioneIva/ComunicazioneTrimestraleIva.vue
+      -  [FACILE] | ?undefined | 
+      - Spesometro [FACILE] | spesometro | views/primaNota/comunicazioneIva/Spesometro.vue
+      - Gestione Aggregazioni [FACILE] | gestione-aggregazioni | views/primaNota/aggregazioni/AggregazioniView.vue
+      - Dettagli Corrispettivi [FACILE] | dettagli-corrispettivi | views/primaNota/corrispettivi/DettagliCorrispettiviView.vue
+      - Operazioni Speciali [FACILE] | operazioni-speciali | views/primaNota/speciali/SpecialiView.vue
+      - Cointestatari Fatture [FACILE] | cointestatari-fatture | views/primaNota/cointestatari/CointestatariView.vue
+    -  [FACILE] | ?undefined | 
+    - Rinumerazione Protocolli [FACILE] | rinumerazione-protocolli | views/primaNota/RinumerazioneProtocolli.vue
+    - Stampe Contabili [FACILE] | stampe-contabili | views/primaNota/StampeContabili.vue
+    -  [FACILE] | ?undefined | 
+    - Esportazione Movimenti [FACILE] | esportazione-movimenti | views/primaNota/EsportazioneMovimenti.vue
+  + Vendite [FACILE]
+    - Vendite al Banco [FACILE] | vendite-al-banco-view | views/vendite/vendite-al-banco/VenditeAlBancoView.vue
+    - Pos TouchScreen [FACILE] | pos-touchscreen-view | views/vendite/pos/PosTouchscreenView.vue
+    -  [FACILE] | ?undefined | 
+    + Fatture [FACILE]
+      - Gestione Fatture [FACILE] | gestione-fatture-view | views/vendite/fatture/gestione-fatture/GestioneFattureView.vue
+      - Fatture Ricorrenti [FACILE] | fatture-ricorrenti-view | views/vendite/fatture/fattureRicorrenti/FattureRicorrentiView.vue
+      - Emissione Fatture Ricorrenti [FACILE] | emissione-fatture-ricorrenti | views/vendite/fatture/fattureRicorrenti/EmissioneFattureRicorrenti.vue
+      - Emissione Fatture Ricorrenti [RSAOFFICE,app:RSAOFFICE] | emissione-fatture-licenze | views/office/EmissioneFattureLicenze.vue
+      - Stampa Fatture [FACILE] | stampa-fatture | views/vendite/fatture/StampaFatture.vue
+      - Duplicazione Fatture [FACILE] | duplicazione-fatture-view | views/vendite/fatture/DuplicazioneFatture/DuplicazioneFattureView.vue
+      -  [FACILE] | ?undefined | 
+      - Invio Massivo Fatture Elettroniche [FACILE] | invio-massivo-fatture-view | views/vendite/fatture/invioMassivoFatture/InvioMassivoFattureView.vue
+      - Cruscotto Fatture Elettroniche [FACILE] | cruscotto-fatture-view | views/vendite/fatture/cruscottoFatture/CruscottoFattureView.vue
+      -  [FACILE] | ?undefined | 
+      - Contabilizza Fatture [FACILE] | contabilizza-fatture | views/vendite/fatture/ContabilizzaFatture.vue
+      - Controllo Fatture / Mov. Contabili [FACILE] | controllo-fatture-mov-contabili | views/vendite/fatture/ControlloFattureMovContabili.vue
+      - Ricezione Fatture [FACILE] | ricezione-fatture-view | views/vendite/fatture/ricezioneFatture/RicezioneFattureView.vue
+    + Doc. di Trasporto [FACILE]
+      - Gestione DDT Clienti [FACILE] | gestione-ddt-clienti-view | views/vendite/doctrasporto/GestioneDdtClientiView.vue
+      - Gestione DDT Fornitori [FACILE] | gestione-ddt-fornitori-view | views/vendite/doctrasporto/GestioneDdtFornitoriView.vue
+      - Riepilogo Documenti [FACILE] | riepilogo-documenti | views/vendite/doctrasporto/RiepilogoDocumenti.vue
+      -  [FACILE] | ?undefined | 
+      - Emissione Fatture [FACILE] | emissione-fatture-ddt | views/vendite/emissione/EmissioneFatture.vue
+      - Valorizza Doc. Trasfert e Conc. [FACILE] | valorizza-doc-trasfert | views/vendite/doctrasporto/ValorizzaDocTrasfert.vue
+      - Riepiloghi Competenze Doc. Trasfert e Conc. [FACILE] | riepiloghi-competenze | views/vendite/doctrasporto/RiepiloghiCompetenze.vue
+      - Ricezione D.D.T. [FACILE] | ricezione-ddt | views/vendite/doctrasporto/ricezioneDdt/RicezioneDdtView.vue
+    + Fatture Pro Forma [FACILE]
+      - Gestione Fatt. Pro Forma [FACILE] | gestione-fatture-pro-forma-view | views/vendite/fattureproforma/GestioneFattureProFormaView.vue
+      - Stampa Riepilogo [FACILE] | stampa-riepilogo-pro-forma | views/vendite/fattureproforma/StampaRiepilogoProForma.vue
+      - Statistiche [FACILE] | statistiche-pro-forma | views/vendite/fattureproforma/StatisticheProForma.vue
+      -  [FACILE] | ?undefined | 
+      - Emissione Fatture [FACILE] | emissione-pro-forma | views/vendite/emissione/EmissioneFatture.vue
+      - Pro Forma da Ordini [FACILE] | fatture-pro-forma-da-ordini | views/vendite/emissione/EmissioneFatture.vue
+      - Contabilizza Pro Forma [FACILE] | contabilizza-pro-forma | views/vendite/fatture/ContabilizzaFatture.vue
+      - Controllo Pro Forma ↔ Mov. Contabili [FACILE] | controllo-pro-forma-mov-contabili | views/vendite/fatture/ControlloFattureMovContabili.vue
+    + Bolle di Accompagnamento [FACILE]
+      - Gestione Bolle Clienti [FACILE] | gestione-bolle-clienti-view | views/vendite/bolleaccompagnamento/GestioneBolleClientiView.vue
+      - Gestione Bolle Fornitori [FACILE] | gestione-bolle-fornitori-view | views/vendite/bolleaccompagnamento/GestioneBolleFornitoriView.vue
+      - Stampa Riepilogo [FACILE] | stampa-riepilogo-bolle | views/vendite/bolleaccompagnamento/StampaRiepilogoBolle.vue
+      -  [FACILE] | ?undefined | 
+      - Emissione Fatture [FACILE] | emissione-fatture-bolle | views/vendite/emissione/EmissioneFatture.vue
+    + Buoni di Consegna [FACILE]
+      - Gestione Buoni di Consegna [FACILE] | gestione-buoni-consegna-view | views/vendite/buoniconsegna/GestioneBuoniConsegnaView.vue
+      - Stampa Riepilogo [FACILE] | stampa-riepilogo-buoni | views/vendite/buoniconsegna/StampaRiepilogoBuoni.vue
+      - Emissione Fatture e DDT [FACILE] | emissione-buoni | views/vendite/emissione/EmissioneFatture.vue
+    + Ricevute Fiscali [FACILE]
+      - Gestione Ricevute Fiscali [FACILE] | gestione-ricevute-fiscali-view | views/vendite/ricevutefiscali/GestioneRicevuteFiscaliView.vue
+      - Stampa Riepilogo [FACILE] | stampa-riepilogo-ricevute | views/vendite/ricevutefiscali/StampaRiepilogoRicevute.vue
+      - Contabilizza [FACILE] | contabilizza-ricevute | views/vendite/fatture/ContabilizzaFatture.vue
+    + Autofatture - Integrazioni [FACILE]
+      - Gestione Autofatture - Clienti [FACILE] | gestione-autofatture-clienti-view | views/vendite/autofatture/GestioneAutofattureClientiView.vue
+      - Gestione Autofatture - Fornitori [FACILE] | gestione-autofatture-fornitori-view | views/vendite/autofatture/GestioneAutofattureFornitoriView.vue
+      - Riepilogo Autofatture [FACILE] | stampa-riepilogo-autofatture | views/vendite/autofatture/StampaRiepilogoAutofatture.vue
+      - Riepilogo Integrazioni [FACILE] | stampa-riepilogo-integrazioni | views/vendite/autofatture/StampaRiepilogoAutofatture.vue
+      - Contabilizza [FACILE] | contabilizza-autofatture | views/vendite/fatture/ContabilizzaFatture.vue
+    + Ordini Clienti [FACILE]
+      - Gestione Ordini Clienti [FACILE] | gestione-ordini-clienti-view | views/vendite/ordiniclienti/GestioneOrdiniClientiView.vue
+      - Fatturazione da Ordini [FACILE] | fatturazione-da-ordini | views/vendite/emissione/EmissioneFatture.vue
+      - Cancellazione Ordini Evasi [FACILE] | cancellazione-ordini-evasi | views/vendite/ordiniclienti/CancellazioneOrdiniEvasi.vue
+      - Stampe [FACILE] | stampe-ordini-clienti | views/vendite/ordiniclienti/StampeOrdiniClienti.vue
+    + Preventivi [FACILE]
+      - Gestione Preventivi [FACILE] | gestione-preventivi-view | views/vendite/preventivi/GestionePreventiviView.vue
+      - Stampa Riepilogo [FACILE] | stampa-riepilogo-preventivi | views/vendite/preventivi/StampaRiepilogoPreventivi.vue
+    + Resi da Clienti [FACILE]
+      - Gestione Resi da Clienti [FACILE] | gestione-resi-clienti-view | views/vendite/resiclienti/GestioneResiClientiView.vue
+      - Stampa Riepilogo [FACILE] | stampa-riepilogo-resi | views/vendite/resiclienti/StampaRiepilogoResi.vue
+      - Emissione Note di Credito [FACILE] | emissione-note-credito-resi | views/vendite/emissione/EmissioneFatture.vue
+    + Doc. di Trasporto Consegne Terzi [FACILE]
+      - Gestione D.D.T. Consegne Terzi [FACILE] | gestione-consegne-terzi-view | views/vendite/consegneterzi/GestioneConsegneTerziView.vue
+      - Stampa Riepilogo [FACILE] | stampa-riepilogo-consegne-terzi | views/vendite/consegneterzi/StampaRiepilogoConsegneTerzi.vue
+      - Emissioni [FACILE] | emissione-consegne-terzi | views/vendite/emissione/EmissioneFatture.vue
+    - Documenti Accompagnatori Semplificati [FACILE,app:ENERGY] | gestione-das-view | views/vendite/das/GestioneDasView.vue
+    + Scontrini [FACILE]
+      - Gestione Scontrini [FACILE] | scontrini-view | views/vendite/scontrini/ScontriniView.vue
+      -  [FACILE] | ?undefined | 
+      - Stampe Scontrini [FACILE] | stampe-scontrini | views/vendite/scontrini/StampeScontrini.vue
+      - Controllo Conferimento [FACILE] | controllo-conferimento | views/vendite/scontrini/ControlloConferimento.vue
+    -  [FACILE] | ?undefined | 
+    - Promozioni Sellout [FACILE] | promozioni-sellout-view | views/vendite/promozioni/PromozioniSellOutView.vue
+    -  [FACILE] | ?undefined | 
+    + Provvigioni Agenti - Capi Area [FACILE]
+      - Gestione Provvigioni [FACILE] | provvigioni-view | views/vendite/provvigioni/gestioneProvvigioni/ProvvigioniView.vue
+      - Stampe Provvigioni [FACILE] | stampe-provvigioni | views/vendite/provvigioni/StampeProvvigioni.vue
+      - Procedure Provvigioni [FACILE] | procedure-provvigioni | views/vendite/provvigioni/ProcedureProvvigioni.vue
+    -  [FACILE] | ?undefined | 
+    - Analisi Commessa [FACILE] | analisi-commessa-view | views/vendite/analisiCommessa/AnalisiCommessaView.vue
+    -  [FACILE] | ?undefined | 
+    - Liste di Prelievo [FACILE] | liste-prelievo-view | views/vendite/listePrelievo/ListePrelievoView.vue
+    - Stampe Vendite [FACILE] | stampe-vendite-view | views/vendite/stampeVendite/StampeVenditeView.vue
+    -  [FACILE] | ?undefined | 
+    + Gestione Farmaceutica [FACILE]
+      - Dato Vendita Fornitori [FACILE] | dato-vendita-fornitori | views/vendite/farmaceutica/DatoVendita.vue
+      -  [FACILE] | ?undefined | 
+      - Flusso MOV [FACILE] | flusso-mov | views/vendite/farmaceutica/FlussoMov.vue
+      - Registro Trasmissioni MOV [FACILE] | registro-mov | views/vendite/farmaceutica/RegistroMov.vue
+  + Ordini [FACILE]
+    + Ordini Clienti [FACILE]
+      - Gestione Ordini Clienti [FACILE] | ordini-clienti-view | views/vendite/ordiniclienti/GestioneOrdiniClientiView.vue
+      - Ordini in Lavorazione [FACILE] | ordini-in-lavorazione | views/ordini/ordiniClienti/OrdiniInLavorazione.vue
+      - Fatturazione da Ordini [FACILE] | fatturazione-da-ordini-ordini | views/vendite/emissione/EmissioneFatture.vue
+      - Cancellazione Ordini Evasi [FACILE] | cancellazione-ordini-evasi-ordini | views/vendite/ordiniclienti/CancellazioneOrdiniEvasi.vue
+      - Rissortimento Punti Vendita da Vendite [FACILE] | riassortimento-da-vendite | views/ordini/ordiniClienti/RiassortimentoDaVendite.vue
+      - Carica Ordini da Files [FACILE] | carica-ordini-da-files | views/ordini/ordiniClienti/CaricaOrdiniDaFiles.vue
+      - Stampe [FACILE] | stampe-ordini-clienti-ordini | views/vendite/ordiniclienti/StampeOrdiniClienti.vue
+      - Invio Ordini al Server [FACILE] | invio-ordini-server | views/ordini/ordiniClienti/InvioOrdiniServer.vue
+      - Ricezione Ordini [FACILE] | ricezione-ordini | views/ordini/ordiniClienti/RicezioneOrdini.vue
+    + Ordini Fornitori [FACILE]
+      - Gestione Ordini Fornitori [FACILE] | gestione-ordini-fornitori | views/ordini/ordiniFornitori/GestioneOrdiniFornitoriView.vue
+      - Ordini in Ricezione [FACILE] | ordini-in-ricezione | views/ordini/ordiniFornitori/OrdiniInRicezione.vue
+      - Cancellazione Ordini Ricevuti [FACILE] | cancellazione-ordini-ricevuti | views/ordini/ordiniFornitori/CancellazioneOrdiniRicevuti.vue
+      - Stampe [FACILE] | stampe-ordini-fornitori | views/ordini/ordiniFornitori/StampeOrdiniFornitori.vue
+    - Stampa Situazione Articoli [FACILE] | stampa-situazione-articoli | views/archivi/articoli/StampaArticoli.vue
+    - Generazione Ordini a Fornitori [FACILE] | generazione-ordini-fornitori | views/ordini/GenerazioneOrdiniFornitori.vue
+    + Ordini Ricorrenti [FACILE]
+      - Gestione Ordini Ricorrenti [FACILE] | gestione-ordini-ricorrenti | views/ordini/ordiniRicorrenti/GestioneOrdiniRicorrentiView.vue
+      - Genera Ordini Giro [FACILE] | genera-ordini-giro | views/ordini/ordiniRicorrenti/GeneraOrdiniGiro.vue
+    + Richieste Offerta [FACILE]
+      - Gestione Richieste Offerta [FACILE] | gestione-richieste-offerta | views/ordini/richiesteOfferta/GestioneRichiesteOffertaView.vue
+      - Genera Ordine a Fornitore [FACILE] | ?/ordini/richieste-offerta/genera-ordine-fornitore | 
+      - Stampa Riepilogo [FACILE] | stampa-riepilogo-richieste-offerta | views/ordini/richiesteOfferta/StampaRiepilogoRichiesteOfferta.vue
+  + Magazzino [FACILE]
+    -  [FACILE] | ?undefined | 
+    - Carico Merci [FACILE] | carico-merci-view | views/magazzino/Carico/CaricoMerciView.vue
+    - Carico Ordini [FACILE] | carico-ordini-view | views/magazzino/CaricoOrdini/CaricoOrdiniView.vue
+    - Controllo Merci in Entrata [FACILE] | controllo-merci-entrata | views/magazzino/ControlloMerci/ControlloMerciEntrata.vue
+    - Stampa Riepilogo Carichi [FACILE] | stampa-riepilogo-carichi | views/magazzino/StampaRiepilogoCarichi/StampaRiepilogoCarichiView.vue
+    -  [FACILE] | ?undefined | 
+    + Anomalie Carichi Merci su Punti Vendita [FACILE]
+      - Gestione [FACILE] | gestione-anomalie-carichi | views/magazzino/anomalie/GestioneAnomalieCarichiView.vue
+      - Riepilogo [FACILE] | stampa-riepilogo-anomalie | views/magazzino/anomalie/StampaRiepilogoAnomalie.vue
+      - Contabilizza [FACILE] | contabilizza-anomalie | views/vendite/fatture/ContabilizzaFatture.vue
+    + Anomalie Documenti Interni [FACILE]
+      - Gestione [FACILE] | gestione-anomalie-interne | views/magazzino/anomalie/GestioneAnomalieInterneView.vue
+      - Riepilogo [FACILE] | stampa-riepilogo-anomalie-interne | views/magazzino/anomalie/StampaRiepilogoAnomalie.vue
+    -  [FACILE] | ?undefined | 
+    + Banchi Conservatori [FACILE]
+      - Consegna in Comodato Gratuito [FACILE] | banchi-mov-comodato | views/magazzino/banchi/MovimentazioneBanchi.vue
+      - Consegna in Conto Vendita [FACILE] | banchi-mov-conto-vendita | views/magazzino/banchi/MovimentazioneBanchi.vue
+      - Consegna per Riparazione [FACILE] | banchi-mov-riparazione | views/magazzino/banchi/MovimentazioneBanchi.vue
+      -  [FACILE] | ?undefined | 
+      - Ritiro Comodato / Riparazione [FACILE] | banchi-mov-ritiro | views/magazzino/banchi/MovimentazioneBanchi.vue
+      -  [FACILE] | ?undefined | 
+      - Rottamazione [FACILE] | banchi-mov-rottamazione | views/magazzino/banchi/MovimentazioneBanchi.vue
+      -  [FACILE] | ?undefined | 
+      - Modifica Movimenti [FACILE] | gestione-movimenti-banchi | views/magazzino/banchi/GestioneMovimentiBanchi.vue
+      - Stampa Movimenti [FACILE] | stampa-movimenti-banchi | views/magazzino/banchi/StampaMovimentiBanchi.vue
+    -  [FACILE] | ?undefined | 
+    - Promozioni Sellin (Acquisto) [FACILE] | promozioni-sellin-view | views/magazzino/promozioni/PromozioniSellInView.vue
+    -  [FACILE] | ?undefined | 
+    - Movimenti di Magazzino [FACILE] | movimenti-view | views/magazzino/Movimenti/MovimentiView.vue
+    - Importa Movimenti da Excel [FACILE] | importa-movimenti-excel | views/magazzino/ImportaMovimenti/ImportaMovimentiView.vue
+    -  [FACILE] | ?undefined | 
+    + Produzione [FACILE]
+      - Avanzamento Produzione [FACILE] | produzione-view | views/magazzino/Produzione/ProduzioneView.vue
+      - Fabbisogno di Produzione [FACILE] | fabbisogno-produzione | views/magazzino/Produzione/FabbisognoProduzione.vue
+      - Distinta di Produzione [FACILE] | distinta-view | views/magazzino/Produzione/DistintaView.vue
+      - Stampa Elenco Distinte [FACILE] | stampa-elenco-distinte | views/magazzino/Produzione/StampaElencoDistinte.vue
+      - Aggiornamento Costi [FACILE] | aggiornamento-costi-distinte | views/magazzino/Produzione/AggiornamentoCostiDistinte.vue
+    -  [FACILE] | ?undefined | 
+    - Stampa Magazzino Cliente [FACILE] | stampa-magazzino-cliente | views/magazzino/stampaMagazzinoCliente/StampaMagazzinoCliente.vue
+    - Stampa Magazzino Fornitore [FACILE] | stampa-magazzino-fornitore | views/magazzino/stampaMagazzinoFornitore/StampaMagazzinoFornitore.vue
+    -  [FACILE] | ?undefined | 
+    - Interrogazione Articolo [FACILE] | interrogazione-articolo | views/magazzino/InterrogazioneArticolo.vue
+    - Stampe di Magazzino [FACILE] | stampe-magazzino | views/magazzino/stampeMagazzino/StampeMagazzino.vue
+    - Stampa Registro Sostanze Zuccherine [FACILE] | stampa-registro-sostanze-zuccherine | views/magazzino/StampaRegistroSostanzeZuccherine.vue
+  + Analisi Dati [FACILE]
+    - Analisi Vendite [FACILE] | analisi-vendite | views/analisiDati/AnalisiVenditeView.vue
+    - Venduto [FACILE] | venduto | views/analisiDati/VendutoView.vue
+    - Venduto Cliente [FACILE] | venduto-cliente | views/analisiDati/VendutoClientiView.vue
+    - Venduto Agenti [FACILE] | venduto-agenti | views/analisiDati/VendutoAgentiView.vue
+    - Grafici Pluriennali [FACILE] | grafici-pluriennali | views/analisiDati/GraficiPluriennaliView.vue
+  + Scadenze [FACILE]
+    + Scadenziario Clienti [FACILE]
+      - Scadenziario Clienti [FACILE] | scadenze-clienti-view | views/scadenze/scadenzeClienti/ScadenzeClientiView.vue
+      - Calcolo e Invio Estratti Conto [FACILE] | inviio-scadenze-clienti-view | views/scadenze/scadenzeClienti/InvioScadenzeClienti.vue
+      - Distinte Incasso [FACILE] | distinte-incasso | views/scadenze/scadenzeClienti/DistinteIncassoView.vue
+      - Stampe [FACILE] | stampe-scadenziario-clienti | views/scadenze/scadenzeClienti/StampeScadenziarioClienti.vue
+      - Controllo Scadenze ↔ Schede Contabili [FACILE] | controllo-schede-contabili-clienti | views/scadenze/ControlloSchedeContabili.vue
+      - Ricezione Distinte Incasso dal Server FTP [FACILE] | ricezione-distinte-incasso | views/scadenze/scadenzeClienti/RicezioneDistinteView.vue
+      - Acquisizione Incassi Agente [FACILE] | acquisizione-incassi-agente | views/scadenze/scadenzeClienti/AcquisizioneIncassiAgente.vue
+    + Scadenziario Fornitori [FACILE]
+      - Gestione Scadenze [FACILE] | scadenze-fornitori-view | views/scadenze/scadenzeClienti/ScadenzeClientiView.vue
+      - Distinte Pagamento [FACILE] | distinte-pagamento | views/scadenze/scadenzeClienti/DistinteIncassoView.vue
+      - Stampe [FACILE] | stampe-scadenziario-fornitori | views/scadenze/scadenzeFornitori/StampeScadenziarioFornitori.vue
+      - Controllo Scadenze ↔ Schede Contabili [FACILE] | controllo-schede-contabili-fornitori | views/scadenze/ControlloSchedeContabili.vue
+    - Totali Scadenze Periodo [FACILE] | totali-scadenze-periodo | views/scadenze/scadenzeClienti/TotaliScadenzePeriodo.vue
+    - Cruscotto Scadenze [FACILE] | cruscotto-scadenze | views/scadenze/scadenzeClienti/CruscottoScadenze.vue
+  + Inventario [FACILE]
+    - Letture Inventario [FACILE] | letture-inventario | views/inventario/LettureInventario.vue
+    - Acquisizione ed Esportazione [FACILE] | acquisizione-esportazione-inventario | views/inventario/AcquisizioneEsportazioneInventario.vue
+    - Stampe Letture [FACILE] | stampe-letture-inventario | views/inventario/StampeLettureInventario.vue
+    - Stampe Articoli [FACILE] | stampe-articoli-inventario | views/inventario/StampeArticoliInventario.vue
+    - Chiusura Inventario [FACILE] | chiusura-inventario | views/inventario/ChiusuraInventario.vue
+    - Azzeramenti [FACILE] | azzeramenti-inventario | views/inventario/AzzeramentiInventario.vue
+  + Casse e Bilance [FACILE]
+    + Casse [FACILE]
+      - SysPC [FACILE] | casse-syspc | views/casse/CasseSysPC.vue
+      - Casse DITRON & Compatibili [FACILE] | casse-ditron | views/casse/CasseDitron.vue
+      - Brainpos 8 [FACILE] | casse-brainpos | views/casse/CasseBrainpos.vue
+      - Aladino EPOS [FACILE] | casse-aladino | views/casse/CasseAladino.vue
+      - Custom Retail [FACILE] | casse-custom-retail | views/casse/CasseCustomRetail.vue
+    -  [FACILE] | ?undefined | 
+    + Bilance [FACILE]
+      - Bilance ZENITH [FACILE] | bilance-zenith | views/casse/bilance/BilanceZenith.vue
+      - Bilance OMEGA [FACILE] | bilance-omega | views/casse/bilance/BilanceOmega.vue
+      - Bilance MACCHI Driver BENCHCOMM [FACILE] | bilance-macchi | views/casse/bilance/BilanceMacchi.vue
+      - Bilance BIZERBA [FACILE] | bilance-bizerba | views/casse/bilance/BilanceBizerba.vue
+      - Bilance ELGA [FACILE] | bilance-elga | views/casse/bilance/BilanceElga.vue
+      - Bilance DIBAL [FACILE] | bilance-dibal | views/casse/bilance/BilanceDibal.vue
+      - Bilance HELMAC [FACILE] | bilance-helmac | views/casse/bilance/BilanceHelmac.vue
+      - Bilance METTLER TOLEDO - WINSHOP [FACILE] | bilance-winshop | views/casse/bilance/BilanceWinshop.vue
+      - Stampe Bilance [FACILE] | stampe-bilance | views/casse/bilance/StampeBilance.vue
+    -  [FACILE] | ?undefined | 
+    - Gestione e Stampa Frontalini [FACILE] | stampaFrontalini | views/casse/StampaFrontalini.vue
+    -  [FACILE] | ?undefined | 
+    - Stampa Scarti da Ricezione [FACILE] | stampa-scarti-ricezione | views/casse/StampaScartiRicezione.vue
+    - Flag Variazioni Articoli [FACILE] | flag-variazioni-articoli | views/casse/FlagVariazioniArticoli.vue
+  + Trasferimenti [FACILE]
+    - Generazione Dati (Punti Vendita, Mobile, Agenti) [FACILE] | generazione-dati | views/trasferimenti/GenerazioneDati.vue
+    -  [FACILE] | ?undefined | 
+    - Flag Variazioni Articoli [FACILE] | flag-variazioni-articoli-trasferimenti | views/trasferimenti/FlagVariazioniArticoliTrasferimenti.vue
+    -  [FACILE] | ?undefined | 
+    - DDT [FACILE] | esportazione-ddt | views/trasferimenti/EsportazioneDocumenti.vue
+    - Fatture [FACILE] | esportazione-fatture | views/trasferimenti/EsportazioneDocumenti.vue
+    - Sellout [FACILE] | esportazione-sellout | views/trasferimenti/EsportazioneDocumenti.vue
+    -  [FACILE] | ?undefined | 
+    - Movimentazione Banchi [FACILE] | esportazione-movimentazione-banchi | views/trasferimenti/EsportazioneDocumenti.vue
+    - Inventario Banchi [FACILE] | esportazione-inventario-banchi | views/trasferimenti/EsportazioneDocumenti.vue
+    - Anagrafica Clienti [FACILE] | esportazione-anagrafica-clienti | views/trasferimenti/EsportazioneDocumenti.vue
+    - Anagrafica Articoli [FACILE] | esportazione-anagrafica-articoli | views/trasferimenti/EsportazioneDocumenti.vue
+    - Premi di Fine Anno [FACILE] | esportazione-premi-fine-anno | views/trasferimenti/EsportazioneDocumenti.vue
+    - Dati (DWH, Consorzi, ...) [FACILE] | esportazione-dati | views/trasferimenti/EsportazioneDocumenti.vue
+    - Invio Dati 730 Precompilati [FACILE] | trasmissione730 | views/trasferimenti/Trasmissione730.vue
+    -  [FACILE] | ?undefined | 
+    - Ricezione Dati [FACILE] | ricezione-dati | views/trasferimenti/RicezioneDati.vue
+  + Utility [FACILE]
+    - Stampa Etichette [FACILE] | stampa-etichette | views/utility/StampaEtichette.vue
+    - Impostazioni [FACILE] | impostazioni | views/utility/Impostazioni.vue
+    - Impostazioni WhatsApp [FACILE] | impostazioni-whatsapp | views/whatsapp/ImpostazioniWhatsApp.vue
+    - Chiusura Esercizio [FACILE] | chiusura-esercizio | views/utility/ChiusuraEsercizio.vue
+    - Ricalcolo [FACILE] | ricalcolo | views/utility/Ricalcolo.vue
+    - Storico Movimenti [FACILE] | storico-movimenti | views/utility/StoricoMovimenti.vue
+    - Rinumerazione Scontrini [FACILE] | rinumerazione-scontrini | views/utility/RinumerazioneScontrini.vue
+  - Informazioni su Facile [FACILE] | informazioniFacile | views/file/InformazioniFacile.vue
+  + Office [RSAOFFICE,app:RSAOFFICE]
+    - Licenze [RSAOFFICE,app:RSAOFFICE] | licenze-view | views/office/LicenzeView.vue
+    - Stampa Canoni Assistenza [RSAOFFICE,app:RSAOFFICE] | stampa-canoni-assistenza | views/office/StampaCanoniAssistenza.vue
+    - Emissione Fatture [RSAOFFICE,app:RSAOFFICE] | emissione-fatture-licenze | views/office/EmissioneFattureLicenze.vue
+    - Richiesta offline [RSAOFFICE,app:RSAOFFICE] | richiesta-offline | views/office/RichiestaOffline.vue
+    - Rimozione offline [RSAOFFICE,app:RSAOFFICE] | rimozione-offline | views/office/RimozioneOffline.vue
+    - Licenze Demo [RSAOFFICE,app:RSAOFFICE] | demo-licenze | views/office/DemoLicenze.vue
+    - Genera seriali mancanti [RSAOFFICE,app:RSAOFFICE] | seriali-mancanti | views/office/SerialiMancanti.vue
+    -  [RSAOFFICE,app:RSAOFFICE] | ?undefined | 
+    - Prodotti licenze [RSAOFFICE,app:RSAOFFICE] | prodotti-licenze-view | views/office/ProdottiLicenzeView.vue
+    -  [RSAOFFICE,app:RSAOFFICE] | ?undefined | 
+    - Situazione Crediti Fatture FE [RSAOFFICE,app:RSAOFFICE] | situazione-crediti-fe | views/office/SituazioneCreditiFe.vue
+    - Acquisizione Consumi FE da Digithera [RSAOFFICE,app:RSAOFFICE] | consumi-digithera | views/office/AcquisizioneConsumiDigithera.vue
+  + Utenti [FACILE]
+    - Gestione Utenti [FACILE] | utenti-view | views/utenti/UtentiView.vue
+    - Gruppi Utenti [FACILE] | gruppi-utenti-view | views/utenti/GruppiUtentiView.vue
+    - Permessi [FACILE] | permessi-view | views/utenti/PermessiView.vue
++ Componenti Base [DEVMODE]
+  + Pages [DEVMODE]
+    + Profile [DEVMODE]
+      - Overview [DEVMODE] | ?/crafted/pages/profile/overview | 
+      - Projects [DEVMODE] | ?/crafted/pages/profile/projects | 
+      - Campaigns [DEVMODE] | ?/crafted/pages/profile/campaigns | 
+      - Documents [DEVMODE] | ?/crafted/pages/profile/documents | 
+      - Connections [DEVMODE] | ?/crafted/pages/profile/connections | 
+      - Activity [DEVMODE] | ?/crafted/pages/profile/activity | 
+    + Wizards [DEVMODE]
+      - Horizontal [DEVMODE] | horizontal-wizard | views/crafted/pages/wizards/Horizontal.vue
+      - Vertical [DEVMODE] | vertical-wizard | views/crafted/pages/wizards/Vertical.vue
+  + Account [DEVMODE]
+    - Overview [DEVMODE] | ?/crafted/account/overview | 
+    - Settings [DEVMODE] | ?/crafted/account/settings | 
+  + Authentication [DEVMODE]
+    + Basic Flow [DEVMODE]
+      - Sign-in [DEVMODE] | sign-in | views/crafted/authentication/basic-flow/SignIn.vue
+      - Sign-up [DEVMODE] | sign-up | views/crafted/authentication/basic-flow/SignUp.vue
+      - Password Reset [DEVMODE] | password-reset | views/crafted/authentication/basic-flow/PasswordReset.vue
+    - Multi-steps Sign up [DEVMODE] | multi-step-sign-up | views/crafted/authentication/MultiStepSignUp.vue
+    - Error 404 [DEVMODE] | 404 | views/crafted/authentication/Error404.vue
+    - Error 500 [DEVMODE] | 500 | views/crafted/authentication/Error500.vue
+  + Modals [DEVMODE]
+    + General [DEVMODE]
+      - Invite Friends [DEVMODE] | modals-general-invite-friends | views/crafted/modals/general/InviteFriends.vue
+      - View Users [DEVMODE] | modals-general-view-user | views/crafted/modals/general/ViewUsers.vue
+      - Upgrade Plan [DEVMODE] | modals-general-upgrade-plan | views/crafted/modals/general/UpgradePlan.vue
+      - Share & Earn [DEVMODE] | modals-general-share-and-earn | views/crafted/modals/general/ShareAndEarn.vue
+    + Forms [DEVMODE]
+      - New Target [DEVMODE] | modals-forms-new-target | views/crafted/modals/forms/NewTarget.vue
+      - New Card [DEVMODE] | modals-forms-new-card | views/crafted/modals/forms/NewCard.vue
+      - New Address [DEVMODE] | modals-forms-new-address | views/crafted/modals/forms/NewAddress.vue
+      - Create API Key [DEVMODE] | modals-forms-create-api-key | views/crafted/modals/forms/CreateApiKey.vue
+    + Wizards [DEVMODE]
+      - Two Factor Auth [DEVMODE] | modals-wizards-two-factor-auth | views/crafted/modals/wizards/TwoFactorAuth.vue
+      - Create App [DEVMODE] | modals-wizards-create-app | views/crafted/modals/wizards/CreateApp.vue
+      - Create Account [DEVMODE] | modals-wizards-create-account | views/crafted/modals/wizards/CreateAccount.vue
+  + Widgets [DEVMODE]
+    - Lists [DEVMODE] | widgets-list | views/crafted/widgets/Lists.vue
+    - Statistics [DEVMODE] | widgets-statistics | views/crafted/widgets/Statistics.vue
+    - Charts [DEVMODE] | widgets-charts | views/crafted/widgets/Charts.vue
+    - Mixed [DEVMODE] | widgets-mixed | views/crafted/widgets/Mixed.vue
+    - Tables [DEVMODE] | widgets-tables | views/crafted/widgets/Tables.vue
+    - Feeds [DEVMODE] | widgets-feeds | views/crafted/widgets/Feeds.vue
++ Apps [DEVMODE]
+  + Customers [DEVMODE]
+    - Getting Started [DEVMODE] | apps-customers-getting-started | views/apps/customers/GettingStarted.vue
+    - Customers Listing [DEVMODE] | apps-customers-listing | views/apps/customers/CustomersListing.vue
+    - Customers Details [DEVMODE] | apps-customers-details | views/apps/customers/CustomerDetails.vue
+  + Subscriptions [DEVMODE]
+    - Getting Started [DEVMODE] | apps-subscriptions-getting-started | views/apps/subscriptions/GettingStarted.vue
+    - Subscription List [DEVMODE] | apps-subscriptions-subscription-list | views/apps/subscriptions/SubscriptionList.vue
+    - Add Subscription [DEVMODE] | apps-subscriptions-add-subscription | views/apps/subscriptions/AddSubscription.vue
+    - View Subscription [DEVMODE] | apps-subscriptions-view-subscription | views/apps/subscriptions/ViewSubscription.vue
+  - Calendar [DEVMODE] | apps-calendar | views/apps/Calendar.vue
+  + Chat [DEVMODE]
+    - Private Chat [DEVMODE] | apps-private-chat | views/apps/chat/Chat.vue
+    - Group Chat [DEVMODE] | apps-group-chat | views/apps/chat/Chat.vue
+    - Drawer Chat [DEVMODE] | apps-drawer-chat | views/apps/chat/DrawerChat.vue
+
+== rotte fuori dal menu
+- /dashboard-commessa | dashboard-commessa | views/DashboardCommessa.vue
+- /archivi/clienti-edit/:name/:id | clienti-edit | views/archivi/clienti/ClientiEdit.vue
+- /archivi/commesse-edit/:name/:id | commesse-edit | views/archivi/commesse/CommesseEdit.vue
+- /archivi/fornitori-edit/:name/:id | fornitori-edit | views/archivi/fornitori/FornitoriEdit.vue
+- /archivi/articoli/articoli-edit/:name/:id | articoli-edit | views/archivi/articoli/ArticoliEdit.vue
+- /archivi/articoli/fuori-assortimento | fuori-assortimento-view | views/archivi/articoli/FuoriAssortimentoView.vue
+- /archivi/agenti-capi-area/agenti-scheda/:name/:id | agenti-scheda | views/archivi/agenti/AgentiScheda.vue
+- /office/licenze-scheda/:name/:id | licenze-scheda | views/office/LicenzeScheda.vue
+- /office/prodotti-licenze-scheda/:name/:id | prodotti-licenze-scheda | views/office/ProdottiLicenzeScheda.vue
+- /archivi/ditte-edit/:name/:id/:anno | ditte-edit | views/archivi/ditte/DitteEdit.vue
+- /archivi/listini-fornitori/listini | listini-fornitori-view | views/archivi/listini-fornitori/gestione-listini-fornitori/ListiniFornitoriView.vue
+- /archivi/magazzino/caumaga-edit/:name/:id | causali-magazzino-edit | views/archivi/magazzino/causali-magazzino/CausaliMagazzinoEdit.vue
+- /prima-nota/pnota-edit/:name | gestione-prima-nota-edit | views/primaNota/gestionePrimaNota/GestionePrimaNotaEdit.vue
+- /vendite/scontrini-edit/:name/:anno/:id | scontrini-edit | views/vendite/scontrini/ScontriniEdit.vue
+- /vendite/scontrini-articoli | scontrini-articoli-view | views/vendite/scontriniArticoli/ScontriniArticoliView.vue
+- /vendite/promozioni-sellout-edit/:name/:prt_codice | promozione-sellout-edit | views/vendite/promozioni/PromozioneSellOutEdit.vue
+- /vendite/documenti-edit/:name/:fat_anno/:fat_n_doc/:fat_tipo/:rel? | gestione-fatture-edit | views/vendite/fatture/gestione-fatture/GestioneFattureEdit.vue
+- /ordini/documenti-edit/:name/:fat_anno/:fat_n_doc/:fat_tipo/:rel? | ordini-documenti-edit | views/vendite/fatture/gestione-fatture/GestioneFattureEdit.vue
+- /ordini/richieste-offerta/genera-ordine-fornitore/:anno?/:numero?/:registro? | genera-ordine-fornitore | views/ordini/richiesteOfferta/GeneraOrdineFornitore.vue
+- /magazzino/ricezioni-ordini-fornitori | ricezioni-ordini-fornitori | views/magazzino/RicezioniOrdiniFornitoriView.vue
+- /magazzino/risorse-da-consegnare | risorse-da-consegnare | views/magazzino/RisorseDaConsegnareView.vue
+- /magazzino/caricomerci-edit/:name/:tes_anno/:tes_num/:tes_registro | carico-merci-edit | views/magazzino/Carico/CaricoMerciEdit.vue
+- /magazzino/verifica-carichi | verifica-carichi | views/magazzino/ControlloMerci/VerificaCarichi.vue
+- /magazzino/promozioni-sellin-edit/:name/:pah_codice | promozione-sellin-edit | views/magazzino/promozioni/PromozioneSellInEdit.vue
+- /magazzino/produzione-edit/:name/:codice | produzione-edit | views/magazzino/Produzione/ProduzioneEdit.vue
+- /magazzino/produzione/distinta-edit/:name/:master | distinta-edit | views/magazzino/Produzione/DistintaEdit.vue
+- /magazzino/movimenti-edit/:name/:serial/:anno | movimenti-edit | views/magazzino/Movimenti/MovimentiEdit.vue
+- /scadenze/scadenze-clienti/distinta-incasso/:name/:dsp_codice | distinta-incasso-edit | views/scadenze/scadenzeClienti/DistintaIncassoEdit.vue
+- /scadenze/scadenze-clienti/incasso-fattura/:name/:fat_anno/:fat_tipo/:fat_n_doc | distinta-incasso-fattura | views/scadenze/scadenzeClienti/DistintaIncassoEdit.vue
+- /scadenze/scadenze-clienti/:name/:sca_relaz/:sca_num | scadenze-clienti-edit | views/scadenze/scadenzeClienti/ScadenzeClientiEdit.vue
+- /scadenze/scadenze-fornitori/distinta-pagamento/:name/:dsp_codice | distinta-pagamento-edit | views/scadenze/scadenzeClienti/DistintaIncassoEdit.vue
+- /scadenze/scadenze-fornitori/:name/:sca_relaz/:sca_num | scadenze-fornitori-edit | views/scadenze/scadenzeClienti/ScadenzeClientiEdit.vue
+- /chat | chat | views/chat/ChatPagina.vue
+- /file/supporto-online | fileSupportoOnline | views/file/SupportoOnline.vue
+- /file/email | fileEmail | views/file/Email.vue
+- /file/sms | fileSms | views/file/Sms.vue
+- /rentri/rentri/registri/movimenti-edit/:codice/:anno/:registro | registro-movimenti-edit | views/rentri/RegistroMovimenti/RegistroMovimentiEdit.vue
+- /rentri/fir/fir-cartaceo-edit/:name | fir-edit | views/rentri/Fir/FirEdit.vue
+- /rentri/fir/fir-ricevuti-edit/:name | fir-ricevuti-edit | views/rentri/FirRicevuti/FirRicevutiEdit.vue
+- /rentri/fir/fir-digitale-edit/:name/:numero_fir/:blocco | fir-digitale-edit | views/rentri/FirDigitale/FirDigitaleEdit.vue
+- /rentri/anagrafiche/registri-edit/:name/:serial | registri-edit | views/rentri/Registri/RegistriEdit.vue
+- /rentri/rentri/anagrafiche/unita-locali-edit/:name/:serial | unita-locali-edit | views/rentri/UnitaLocali/UnitaLocaliEdit.vue
+- /rentri/blocchi-edit/:name/:serial | blocchi-edit | views/rentri/Blocchi/BlocchiEdit.vue
+- /utenti/utenti-edit/:name/:id | utenti-edit | views/utenti/UtentiEdit.vue
+- /crafted/pages/profile | profile | components/page-layouts/Profile.vue
+- overview | account-overview | views/crafted/account/Overview.vue
+- projects | profile-projects | views/crafted/pages/profile/Projects.vue
+- campaigns | profile-campaigns | views/crafted/pages/profile/Campaigns.vue
+- documents | profile-documents | views/crafted/pages/profile/Documents.vue
+- connections | profile-connections | views/crafted/pages/profile/Connections.vue
+- activity | profile-activity | views/crafted/pages/profile/Activity.vue
+- /crafted/account | account | views/crafted/account/Account.vue
+- settings | account-settings | views/crafted/account/Settings.vue
+- /token-id/:token | reimposta-password | views/crafted/authentication/basic-flow/ReimpostaPassword.vue
+- /totp-enroll | totp-enroll | views/crafted/authentication/basic-flow/TotpEnroll.vue
+- /totp-verify | totp-verify | views/crafted/authentication/basic-flow/TotpVerify.vue

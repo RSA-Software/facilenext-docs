@@ -1,0 +1,5 @@
+sign-in: introduzione/accesso.md
+password-reset: introduzione/accesso.md#password-dimenticata
+reimposta-password: introduzione/accesso.md#password-dimenticata
+totp-enroll: introduzione/accesso.md#la-prima-volta
+totp-verify: introduzione/accesso.md#le-volte-dopo

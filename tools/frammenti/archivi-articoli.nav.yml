@@ -1,0 +1,36 @@
+- Articoli:
+    - Articoli: archivi/articoli.md
+    - Scheda dell'articolo: archivi/articolo-scheda.md
+    - Prezzi e fornitori dell'articolo: archivi/articolo-prezzi.md
+    - Magazzino, documenti e contenuti dell'articolo: archivi/articolo-linguette.md
+    - Modifica da Griglia: archivi/articoli-modifica-griglia.md
+    - Impostazioni Dati Web: archivi/articoli-dati-web.md
+    - Calcolo Scorta Ottimale: archivi/articoli-scorta-ottimale.md
+    - Distribuzione Automatica Scorte e Riordino: archivi/articoli-distribuzione-riordino.md
+    - Tassonomie: archivi/tassonomie.md
+    - Caricamento Prezzi: archivi/articoli-caricamento-prezzi.md
+    - Aggiornamento Ubicazione: archivi/articoli-ubicazione.md
+    - Fuori Assortimento con Ubicazione: archivi/articoli-fuori-assortimento.md
+    - Assortimento Depositi: archivi/articoli-assortimento.md
+    - Chiusura Lotti: archivi/articoli-chiusura-lotti.md
+    - Cancellazione Articoli: archivi/articoli-cancellazione.md
+    - Gestione Panieri: archivi/panieri.md
+    - Esportazioni su Excel: archivi/articoli-esportazioni-excel.md
+    - Stampe Articoli: archivi/articoli-stampe.md
+- Listini Vendita:
+    - Gestione Listini: archivi/listini-vendita.md
+    - Varia Listini: archivi/varia-listini.md
+    - Varia Sconti: archivi/varia-sconti.md
+    - Varia Provvigioni: archivi/varia-provvigioni.md
+    - Conferma Listini: archivi/conferma-listini.md
+    - Confronto Differenze Listini: archivi/confronto-listini.md
+    - Analisi Listino da Vendite/Esistenza: archivi/analisi-listino.md
+    - Variazioni Listini: archivi/variazioni-listini.md
+    - Apporta Variazioni: archivi/apporta-variazioni.md
+    - Copia Listini: archivi/copia-listini.md
+    - Cancella Variazioni Listini: archivi/cancella-variazioni.md
+    - Importazione Listino: archivi/importazione-listino.md
+    - Tabella Listini: archivi/tabella-listini.md
+- Listini Fornitori:
+    - Gestione: archivi/listini-fornitori.md
+    - Analisi Fornitore: archivi/analisi-fornitore.md

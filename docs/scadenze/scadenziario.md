@@ -1,0 +1,99 @@
+---
+title: "Scadenziario Clienti e Fornitori"
+description: "Le scadenze da incassare e da pagare: cercarle, incassarle, pagarle e correggerle."
+percorso: "Scadenze ▸ Scadenziario Clienti ▸ Scadenziario Clienti; Scadenze ▸ Scadenziario Fornitori ▸ Gestione Scadenze"
+pagina: ScadenzeClientiView.vue
+---
+
+# Scadenziario Clienti e Fornitori
+
+Elenca le scadenze dei clienti o dei fornitori e permette di incassarle o pagarle. La schermata è la stessa per i due casi.
+
+!!! info "In sintesi"
+
+    - **Dove si trova:** Scadenze ▸ Scadenziario Clienti ▸ Scadenziario Clienti, oppure Scadenze ▸ Scadenziario Fornitori ▸ Gestione Scadenze.
+    - **Quando si usa:** per seguire incassi e pagamenti.
+
+---
+
+## A cosa serve
+
+Una scadenza è una rata da incassare o da pagare entro una data. Per esempio, il lunedì apri lo scadenziario dei fornitori, vedi che cosa scade nella settimana e registri i pagamenti fatti.
+
+## Prima di cominciare
+
+- Le scadenze nascono di norma dalle fatture e dalla [prima nota](../contabilita/prima-nota.md), secondo il [pagamento](../archivi/pagamenti.md) scelto; puoi anche inserirle a mano.
+- Nella [ditta](../archivi/ditte.md) devono essere impostate le causali contabili degli incassi e dei pagamenti.
+
+## La schermata
+
+<!-- SCHERMATA: scadenze/scadenziario -->
+
+In alto i comandi, la ricerca e i filtri; al centro la griglia; in fondo la legenda, il numero di scadenze e il **Totale** di tutte quelle filtrate.
+
+All'apertura vedi solo le scadenze ancora aperte dei prossimi sette giorni. Per vedere gli arretrati cambia **Data Iniziale**.
+
+## Campi e indicatori
+
+| Elemento | Descrizione |
+|---|---|
+| **Data Iniziale**, **Data Finale** | Periodo di scadenza. |
+| **Stato** | TUTTE, DA INCASSARE, INCASSATE; per i fornitori TUTTE, NON PAGATE, PAGATE. |
+| **Sezione** | Bloccata se il tuo utente è legato a una sezione. |
+| **Cliente** / **Fornitore**, **Destinazione**, **Agente** | Restringono l'elenco. |
+| **Numero**, **Data**, **Importo** | La scadenza. |
+| **Numero Doc.**, **Data Doc.**, **Sez.**, **Descrizione** | Il documento di origine. |
+| Importo in rosso | Importo negativo, per esempio una nota di credito. |
+| Riga barrata | Scadenza già incassata o pagata. |
+
+## Pulsanti e comandi
+
+| Comando | Effetto |
+|---|---|
+| **Nuova** | Inserisce una [scadenza](scadenza.md). |
+| **Modifica** (o doppio clic) | Apre la scadenza. |
+| **Incassa** / **Paga** | Registra l'incasso o il pagamento; su una scadenza già chiusa lo annulla. |
+| **Bollettino** | Stampa il bollettino di conto corrente; solo per i clienti. |
+| **Elimina** | Cancella la scadenza; solo per gli amministratori. |
+
+## Come si fa
+
+### Incassare o pagare una scadenza
+
+1. Clicca la scadenza.
+2. Premi **Incassa** (o **Paga**): si apre la finestra **Incasso Scadenza** (o **Pagamento Scadenza**).
+3. Controlla la **Data Incasso** (o **Data Pagamento**), che propone la data della scadenza.
+4. Conferma: compare *Incasso registrato.* (o *Pagamento registrato.*) e viene scritto anche il movimento di prima nota.
+
+Per incassare più scadenze insieme, o solo una parte, usa le [distinte](distinte.md).
+
+### Annullare un incasso o un pagamento
+
+1. Scegli lo stato **INCASSATE** (o **PAGATE**) e clicca la scadenza.
+2. Premi **Incassa** (o **Paga**).
+3. Premi **Procedi**: la scadenza torna aperta.
+
+!!! warning
+
+    Il movimento di prima nota già registrato non viene cancellato: se serve, eliminalo da [Gestione Prima Nota](../contabilita/prima-nota.md).
+
+## Controlli e messaggi
+
+| Messaggio | Causa | Cosa fare |
+|---|---|---|
+| *E' necessario selezionare una riga!* | Nessuna scadenza scelta. | Clicca la riga. |
+| *&lt;cosa manca&gt; Completare la scadenza dalla scheda.* | La scadenza è incompleta. | Aprila con **Modifica** e completala. |
+| *La data dell'incasso non appartiene all'esercizio in uso.* (o *del pagamento*) | Data di un altro anno. | Cambia la data. |
+| *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Il movimento di Prima Nota già registrato non viene cancellato: va tolto a mano se serve.* | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
+| *Causale Contabile Incassi non Impostata o non Valida.* / *Causale Contabile Pagamenti non Impostata o non Valida.* | Manca la causale nella ditta. | Impostala nella [ditta](../archivi/ditte.md). |
+| *Vuoi eliminare la scadenza n. &lt;numero&gt;?* | Conferma di cancellazione. | Conferma solo se sei sicuro. |
+
+## Note
+
+Nessuna nota.
+
+## Vedi anche
+
+- [Scheda della scadenza](scadenza.md)
+- [Distinte Incasso e Distinte Pagamento](distinte.md)
+- [Stampe dello scadenziario](stampe-scadenziario.md)

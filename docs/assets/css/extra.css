@@ -1,0 +1,156 @@
+/* ---------------------------------------------------------------------------
+   Manuale Facile Next — personalizzazioni grafiche
+   --------------------------------------------------------------------------- */
+
+/* Screenshot delle maschere: bordo leggero e angoli arrotondati, così le
+   catture con sfondo chiaro non si confondono con la pagina. */
+.md-typeset img[src*="/img/"] {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Etichetta per i campi obbligatori: usare {: .obbligatorio } */
+.md-typeset .obbligatorio {
+  color: var(--md-accent-fg-color);
+  font-weight: 600;
+}
+
+/* Percorso di menu, es. Menu > Anagrafiche > Clienti */
+.md-typeset kbd.percorso {
+  font-family: var(--md-text-font);
+}
+
+/* Collegamento permanente ai titoli: al posto del segno di paragrafo che
+   genera toc (permalink: true) si mostra l'icona a catena del tema. Il
+   carattere resta nel link ma e' reso trasparente; l'icona prende il colore
+   (currentColor) che il tema gia' assegna al link, a riposo e al passaggio. */
+.md-typeset .headerlink {
+  -webkit-text-fill-color: transparent;
+  width: 0.75em;
+  height: 0.75em;
+  overflow: hidden;
+  vertical-align: middle;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10.59 13.41c.41.39.41 1.03 0 1.42-.39.39-1.03.39-1.42 0a5.003 5.003 0 0 1 0-7.07l3.54-3.54a5.003 5.003 0 0 1 7.07 0 5.003 5.003 0 0 1 0 7.07l-1.49 1.49c.01-.82-.12-1.64-.4-2.42l.47-.48a2.98 2.98 0 0 0 0-4.24 2.98 2.98 0 0 0-4.24 0l-3.53 3.53a2.98 2.98 0 0 0 0 4.24m2.82-4.24c.39-.39 1.03-.39 1.42 0a5.003 5.003 0 0 1 0 7.07l-3.54 3.54a5.003 5.003 0 0 1-7.07 0 5.003 5.003 0 0 1 0-7.07l1.49-1.49c-.01.82.12 1.64.4 2.43l-.47.47a2.98 2.98 0 0 0 0 4.24 2.98 2.98 0 0 0 4.24 0l3.53-3.53a2.98 2.98 0 0 0 0-4.24.973.973 0 0 1 0-1.42'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M10.59 13.41c.41.39.41 1.03 0 1.42-.39.39-1.03.39-1.42 0a5.003 5.003 0 0 1 0-7.07l3.54-3.54a5.003 5.003 0 0 1 7.07 0 5.003 5.003 0 0 1 0 7.07l-1.49 1.49c.01-.82-.12-1.64-.4-2.42l.47-.48a2.98 2.98 0 0 0 0-4.24 2.98 2.98 0 0 0-4.24 0l-3.53 3.53a2.98 2.98 0 0 0 0 4.24m2.82-4.24c.39-.39 1.03-.39 1.42 0a5.003 5.003 0 0 1 0 7.07l-3.54 3.54a5.003 5.003 0 0 1-7.07 0 5.003 5.003 0 0 1 0-7.07l1.49-1.49c-.01.82.12 1.64.4 2.43l-.47.47a2.98 2.98 0 0 0 0 4.24 2.98 2.98 0 0 0 4.24 0l3.53-3.53a2.98 2.98 0 0 0 0-4.24.973.973 0 0 1 0-1.42'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ---------------------------------------------------------------------------
+   Colori di Facile Next: il blu del programma.
+   --------------------------------------------------------------------------- */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #3E5F94;
+  --md-primary-fg-color--light: #7F9CCB;
+  --md-primary-fg-color--dark: #2C4670;
+  --md-accent-fg-color: #2C4670;
+}
+[data-md-color-scheme="slate"] {
+  --md-typeset-a-color: #8cb8f2;
+  --md-primary-fg-color: #3E5F94;
+  --md-primary-fg-color--light: #7F9CCB;
+  --md-primary-fg-color--dark: #2C4670;
+  --md-accent-fg-color: #7F9CCB;
+}
+
+/* ---------------------------------------------------------------------------
+   Home. Il percorso di una vendita e' una fila di fogli da cliccare. Le misure
+   seguono la larghezza disponibile, anche nel pannello stretto della guida (F1).
+   --------------------------------------------------------------------------- */
+.fn-home {
+  --fn-notte: #14233f;
+  --fn-carta: var(--md-default-bg-color);
+  --fn-bordo: rgba(62, 95, 148, 0.2);
+  container-type: inline-size;
+}
+[data-md-color-scheme="slate"] .fn-home {
+  --fn-carta: rgba(255, 255, 255, 0.04);
+  --fn-bordo: rgba(255, 255, 255, 0.13);
+}
+.fn-home .headerlink { display: none; }
+.md-typeset .fn-home h2 { margin: 2.6rem 0 1rem; font-weight: 700; letter-spacing: -0.02em; }
+.md-typeset .fn-home h3 { margin: 0 0 0.5rem; font-weight: 700; line-height: 1.3; }
+
+.fn-eroe {
+  padding: 2.6rem 2.6rem 0;
+  border-radius: 1rem;
+  overflow: hidden;
+  color: #fff;
+  background: radial-gradient(46rem 22rem at 88% -10%, #2f73b8 0%, rgba(47, 115, 184, 0) 70%), linear-gradient(160deg, #1d3560, var(--fn-notte) 65%);
+}
+.md-typeset .fn-eroe h1 { margin: 0 0 0.6rem; color: #fff; font-size: 2.5rem; font-weight: 800; line-height: 1.08; letter-spacing: -0.035em; }
+.fn-eroe > p { max-width: 30rem; margin: 0; font-size: 0.88rem; line-height: 1.55; color: #d9e4f5; }
+.fn-cerca {
+  display: flex; align-items: center; gap: 0.5rem; max-width: 26rem; margin: 1.3rem 0 2.4rem; padding: 0.7rem 0.95rem;
+  border-radius: 0.6rem; background: #fff; color: #44506a; font-size: 0.76rem; cursor: pointer; transition: box-shadow 0.15s;
+}
+.fn-cerca:hover { box-shadow: 0 0 0 3px rgba(125, 199, 255, 0.7); }
+.fn-cerca svg { width: 1.1rem; height: 1.1rem; fill: #3e5f94; }
+
+.md-typeset .fn-percorso > p { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.9rem; margin: 0; }
+.md-typeset .fn-foglio {
+  position: relative; display: block; min-height: 7.4rem; padding: 0.9rem 0.9rem 1rem; border-radius: 0.35rem 0.9rem 0 0;
+  background: repeating-linear-gradient(180deg, transparent 0 0.62rem, #e4eaf4 0.62rem 0.68rem) 0 4.3rem / 100% 2.8rem no-repeat, #fff;
+  color: #14233f; transform: translateY(0.7rem); transition: transform 0.18s;
+}
+.md-typeset .fn-foglio:hover, .md-typeset .fn-foglio:focus-visible { color: #14233f; transform: translateY(0); }
+.fn-foglio b { display: block; font-size: 0.95rem; letter-spacing: -0.01em; }
+.fn-foglio span { display: block; font-size: 0.66rem; line-height: 1.35; color: #55627c; }
+.fn-foglio:not(:last-child)::after {
+  content: ""; position: absolute; z-index: 1; top: 1.05rem; right: -0.8rem; width: 0.7rem; height: 0.7rem;
+  border-top: 3px solid #7dc7ff; border-right: 3px solid #7dc7ff; transform: rotate(45deg) scale(0.75);
+}
+.md-typeset .fn-saldato { background: #7dc7ff; }
+.fn-saldato span { color: #1d3560; }
+
+.md-typeset .fn-passi ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.2rem; margin: 0; padding: 0; list-style: none; counter-reset: passo; }
+[dir="ltr"] .md-typeset .fn-passi ol li { margin: 0; padding-top: 0.8rem; border-top: 3px solid var(--md-primary-fg-color--light); font-size: 0.74rem; counter-increment: passo; }
+.md-typeset .fn-passi li strong { display: block; margin-bottom: 0.2rem; font-size: 0.88rem; }
+.fn-passi li strong::before { content: counter(passo) ". "; }
+
+.fn-lavori { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.fn-lavoro { display: flex; flex-direction: column; padding: 1.2rem 1.3rem 1rem; border: 1px solid var(--fn-bordo); border-radius: 0.8rem; background: linear-gradient(180deg, var(--fn-velo), transparent 5.5rem), var(--fn-carta); }
+.fn-vendite { --fn-tinta: #2a62a8; --fn-velo: rgba(47, 115, 184, 0.15); }
+.fn-magazzino { --fn-tinta: #a85a00; --fn-velo: rgba(240, 150, 40, 0.16); }
+.fn-conti { --fn-tinta: #17795a; --fn-velo: rgba(40, 165, 120, 0.15); }
+.fn-archivi { --fn-tinta: #57607a; --fn-velo: rgba(100, 112, 145, 0.14); }
+[data-md-color-scheme="slate"] .fn-vendite { --fn-tinta: #8cc3f5; }
+[data-md-color-scheme="slate"] .fn-magazzino { --fn-tinta: #ffbf73; }
+[data-md-color-scheme="slate"] .fn-conti { --fn-tinta: #6fd8b0; }
+[data-md-color-scheme="slate"] .fn-archivi { --fn-tinta: #b9c2da; }
+.fn-lavoro h3 svg { fill: var(--fn-tinta); }
+.md-typeset .fn-lavoro ul { flex: 1; margin: 0 0 0.7rem; list-style: none; }
+[dir="ltr"] .md-typeset .fn-lavoro ul li { margin: 0; border-bottom: 1px solid var(--fn-bordo); }
+.md-typeset .fn-lavoro ul li a { display: block; padding: 0.42rem 0; color: var(--md-default-fg-color); }
+.md-typeset .fn-lavoro ul li a:hover { color: var(--fn-tinta); }
+.md-typeset .fn-lavoro > p { margin: 0; }
+.md-typeset .fn-altro { color: var(--fn-tinta, var(--md-typeset-a-color)); font-weight: 700; }
+.fn-altro::after { content: " \2192"; }
+
+.fn-guida { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2.4rem; margin-top: 2.8rem; }
+.md-typeset .fn-guida h2 { margin-top: 0; }
+.fn-finestra { display: grid; grid-template-columns: 1fr 9rem; grid-auto-rows: 1.15rem; gap: 0.45rem 0.9rem; padding: 1rem; border-radius: 0.8rem; background: linear-gradient(160deg, #1d3560, var(--fn-notte)); }
+.fn-finestra i { grid-column: 1; border-radius: 0.25rem; background: rgba(255, 255, 255, 0.16); }
+.fn-finestra i:first-child { background: #7f9ccb; }
+.fn-finestra div { grid-column: 2; grid-row: 1 / span 6; padding: 0.8rem; border-radius: 0.45rem; background: #fff; }
+.fn-finestra kbd { display: inline-block; margin-bottom: 0.6rem; color: #14233f; }
+.fn-finestra u { display: block; height: 0.42rem; margin-bottom: 0.42rem; border-radius: 1rem; background: #d5deec; }
+.fn-finestra u:last-child { width: 60%; }
+
+.fn-rimandi { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.8rem; margin-top: 2.4rem; }
+.md-typeset .fn-rimandi p { margin: 0; }
+.md-typeset .fn-rimandi a { display: block; height: 100%; padding: 0.8rem 1rem; border-radius: 0.6rem; background: var(--md-code-bg-color); color: var(--md-default-fg-color); font-size: 0.72rem; }
+.md-typeset .fn-rimandi a:hover { box-shadow: inset 0 0 0 1px var(--md-primary-fg-color--light); }
+
+@container (max-width: 700px) {
+  .fn-eroe { padding: 1.6rem 1.2rem 0; }
+  .md-typeset .fn-eroe h1 { font-size: 1.8rem; }
+  .md-typeset .fn-percorso > p { grid-template-columns: 1fr; gap: 0.35rem; }
+  .md-typeset .fn-foglio { min-height: 0; padding: 0.6rem 0.9rem; border-radius: 0.4rem; background: #fff; transform: none; }
+  .md-typeset .fn-foglio:last-child { margin-bottom: 1.2rem; }
+  .md-typeset .fn-saldato { background: #7dc7ff; }
+  .fn-foglio:not(:last-child)::after { display: none; }
+  .fn-lavori, .fn-guida { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset .fn-foglio { transition: none; } }

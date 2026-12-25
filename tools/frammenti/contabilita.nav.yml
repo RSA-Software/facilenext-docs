@@ -1,0 +1,26 @@
+- Contabilità:
+    - contabilita/index.md
+    - Gestione Prima Nota: contabilita/prima-nota.md
+    - Fatture Elettroniche Passive: contabilita/fatture-elettroniche-passive.md
+    - Fatture Elettroniche Attive: contabilita/fatture-elettroniche-attive.md
+    - Scheda Cliente: contabilita/scheda-cliente.md
+    - Scheda Fornitore: contabilita/scheda-fornitore.md
+    - Scheda Conto: contabilita/scheda-conto.md
+    - Stampa Scheda Clienti, Fornitori e Conti: contabilita/stampa-schede.md
+    - Saldi Compensazione Clienti/Fornitori: contabilita/saldi-compensazione.md
+    - Statistiche Vendite e Acquisti: contabilita/statistiche-contabili.md
+    - Squadrature Movimenti: contabilita/squadrature-movimenti.md
+    - Stampa Rapporti: contabilita/rapporti-contabili.md
+    - Ventilazione Corrispettivi: contabilita/ventilazione-corrispettivi.md
+    - Liquidazione IVA: contabilita/liquidazione-iva.md
+    - Elenco Clienti e Fornitori: contabilita/elenco-clienti-fornitori.md
+    - Comunicazione Operaz.:
+        - Comunicazione Trimestrale Operaz. IVA: contabilita/comunicazione-trimestrale-iva.md
+        - Spesometro: contabilita/spesometro.md
+        - Gestione Aggregazioni: contabilita/aggregazioni.md
+        - Dettagli Corrispettivi: contabilita/dettagli-corrispettivi.md
+        - Operazioni Speciali: contabilita/operazioni-speciali.md
+        - Cointestatari Fatture: contabilita/cointestatari-fatture.md
+    - Rinumerazione Protocolli: contabilita/rinumerazione-protocolli.md
+    - Stampe Contabili: contabilita/stampe-contabili.md
+    - Esportazione Movimenti: contabilita/esportazione-movimenti.md

@@ -1,0 +1,15 @@
+vendite-al-banco-view: vendite/vendita-al-banco.md
+pos-touchscreen-view: vendite/pos-touchscreen.md
+scontrini-view: vendite/scontrini.md
+scontrini-edit: vendite/scontrini.md#scheda-dello-scontrino
+stampe-scontrini: vendite/scontrini.md#stampe-scontrini
+controllo-conferimento: vendite/scontrini.md#controllo-conferimento
+scontrini-articoli-view: vendite/scontrini.md#vedere-gli-scontrini-di-un-articolo
+promozioni-sellout-view: vendite/promozioni-sellout.md
+promozione-sellout-edit: vendite/promozioni-sellout.md#testata
+provvigioni-view: vendite/provvigioni.md
+stampe-provvigioni: vendite/provvigioni.md#stampe-provvigioni
+procedure-provvigioni: vendite/provvigioni.md#procedure-provvigioni
+analisi-commessa-view: vendite/analisi-commessa.md
+liste-prelievo-view: vendite/liste-di-prelievo.md
+stampe-vendite-view: vendite/stampe-vendite.md

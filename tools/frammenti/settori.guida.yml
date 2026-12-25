@@ -1,0 +1,8 @@
+dato-vendita-fornitori: settori/farmaceutica.md#dato-vendita-fornitori
+flusso-mov: settori/farmaceutica.md#flusso-mov
+registro-mov: settori/farmaceutica.md#registro-trasmissioni-mov
+gestione-das-view: settori/energy.md
+gruppi-taglie-view: settori/taglie.md
+vuoti-view: settori/vuoti.md
+tipi-prodotti-view: settori/crm.md#tipi-prodotti
+modelli-view: settori/crm.md#modelli

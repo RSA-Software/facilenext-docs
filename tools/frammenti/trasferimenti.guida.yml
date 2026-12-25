@@ -1,0 +1,13 @@
+generazione-dati: trasferimenti/generazione-dati.md
+flag-variazioni-articoli-trasferimenti: casse/flag-variazioni-articoli.md
+esportazione-ddt: trasferimenti/esportazione-documenti.md#ddt
+esportazione-fatture: trasferimenti/esportazione-documenti.md#fatture
+esportazione-sellout: trasferimenti/esportazione-documenti.md#sellout
+esportazione-movimentazione-banchi: trasferimenti/esportazione-documenti.md#movimentazione-banchi
+esportazione-inventario-banchi: trasferimenti/esportazione-documenti.md#inventario-banchi
+esportazione-anagrafica-clienti: trasferimenti/esportazione-documenti.md#anagrafica-clienti
+esportazione-anagrafica-articoli: trasferimenti/esportazione-documenti.md#anagrafica-articoli
+esportazione-premi-fine-anno: trasferimenti/esportazione-documenti.md#premi-di-fine-anno
+esportazione-dati: trasferimenti/esportazione-documenti.md#dati-dwh-consorzi
+trasmissione730: trasferimenti/invio-dati-730.md
+ricezione-dati: trasferimenti/ricezione-dati.md

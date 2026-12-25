@@ -1,0 +1,346 @@
+site_name: Manuale Facile Next
+site_description: Manuale utente di Facile Next — schermata per schermata
+site_author: R.S.A. S.a.s. di Capizzi, Furnari & C.
+site_url: https://rsa-software.github.io/facilenext-docs/   # <-- sostituire con il dominio definitivo
+copyright: © R.S.A. S.a.s. — Tutti i diritti riservati
+
+docs_dir: docs
+site_dir: site
+
+# ---------------------------------------------------------------------------
+# Tema
+# ---------------------------------------------------------------------------
+theme:
+  name: material
+  language: it
+  logo: assets/img/logo.svg
+  favicon: assets/img/favicon.ico
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passa al tema scuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Passa al tema chiaro
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs           # le parti del menu come schede in alto
+    - navigation.top
+    - navigation.indexes        # index.md come pagina della sezione
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tooltips
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/guida.js
+
+# Guida contestuale (F1): i rimandi guida/<codice>/ che il programma apre, da guida.yml.
+hooks:
+  - tools/hooks/guida.py
+  - tools/hooks/dati_personali.py
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://www.rsasoftware.it
+      name: rsasoftware.it
+
+# ---------------------------------------------------------------------------
+# Plugin
+# ---------------------------------------------------------------------------
+plugins:
+  - search:
+      lang: it
+      separator: '[\s\-\.]+'
+
+# ---------------------------------------------------------------------------
+# Estensioni Markdown
+# ---------------------------------------------------------------------------
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: Collegamento a questa sezione
+      title: In questa pagina
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.keys
+  - pymdownx.snippets:
+      check_paths: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# ---------------------------------------------------------------------------
+# Struttura del manuale: ricalca il menu di sinistra del programma, voce per
+# voce. Le schede che si aprono da un elenco stanno sotto l'elenco.
+# ---------------------------------------------------------------------------
+nav:
+- Home: index.md
+- Primi passi:
+  - introduzione/index.md
+  - Accesso al programma: introduzione/accesso.md
+  - La finestra di lavoro: introduzione/finestra-di-lavoro.md
+  - Prima configurazione: introduzione/prima-configurazione.md
+  - Convenzioni del manuale: introduzione/convenzioni.md
+- Come si fa:
+  - come-si-fa/index.md
+  - Registrare il primo cliente: come-si-fa/primo-cliente.md
+  - Registrare il primo articolo: come-si-fa/primo-articolo.md
+  - Caricare la merce: come-si-fa/caricare-la-merce.md
+  - Emettere la prima fattura: come-si-fa/prima-fattura.md
+  - Incassare una fattura: come-si-fa/incassare-una-fattura.md
+  - Dall'ordine alla fattura: come-si-fa/dall-ordine-alla-fattura.md
+- Archivi:
+  - archivi/index.md
+  - Clienti:
+    - Gestione Clienti: archivi/clienti.md
+    - Le altre linguette del cliente: archivi/cliente-linguette.md
+    - Stampe clienti: archivi/stampe-clienti.md
+    - Liste di Mailing: archivi/liste-di-mailing.md
+    - Associazione Gruppi: archivi/associazione-gruppi.md
+    - Agganci Trasf. Documenti: archivi/agganci-documenti.md
+    - Gestione Compleanni: archivi/compleanni.md
+    - Bollini: archivi/bollini.md
+  - Fornitori:
+    - Gestione Fornitori: archivi/fornitori.md
+    - Stampe fornitori: archivi/stampe-fornitori.md
+    - Sconti e gruppi fornitori: archivi/sconti-e-gruppi-fornitori.md
+  - Agenti - Capi Area:
+    - Agenti: archivi/agenti.md
+    - Capi Area: archivi/capi-area.md
+    - Provvigioni per sconto: archivi/provvigioni-per-sconto.md
+    - Giri agenti: archivi/giri-agenti.md
+  - Rubrica: archivi/rubrica.md
+  - Buoni Pasto / Celiachia: archivi/buoni-pasto.md
+  - Articoli:
+    - Articoli: archivi/articoli.md
+    - Scheda dell'articolo: archivi/articolo-scheda.md
+    - Prezzi e fornitori dell'articolo: archivi/articolo-prezzi.md
+    - Magazzino, documenti e contenuti dell'articolo: archivi/articolo-linguette.md
+    - Modifica da Griglia: archivi/articoli-modifica-griglia.md
+    - Impostazioni Dati Web: archivi/articoli-dati-web.md
+    - Calcolo Scorta Ottimale: archivi/articoli-scorta-ottimale.md
+    - Distribuzione Automatica Scorte e Riordino: archivi/articoli-distribuzione-riordino.md
+    - Tassonomie: archivi/tassonomie.md
+    - Caricamento Prezzi: archivi/articoli-caricamento-prezzi.md
+    - Aggiornamento Ubicazione: archivi/articoli-ubicazione.md
+    - Fuori Assortimento con Ubicazione: archivi/articoli-fuori-assortimento.md
+    - Assortimento Depositi: archivi/articoli-assortimento.md
+    - Chiusura Lotti: archivi/articoli-chiusura-lotti.md
+    - Cancellazione Articoli: archivi/articoli-cancellazione.md
+    - Gestione Panieri: archivi/panieri.md
+    - Esportazioni su Excel: archivi/articoli-esportazioni-excel.md
+    - Stampe Articoli: archivi/articoli-stampe.md
+  - Listini Vendita:
+    - Gestione Listini: archivi/listini-vendita.md
+    - Varia Listini: archivi/varia-listini.md
+    - Varia Sconti: archivi/varia-sconti.md
+    - Varia Provvigioni: archivi/varia-provvigioni.md
+    - Conferma Listini: archivi/conferma-listini.md
+    - Confronto Differenze Listini: archivi/confronto-listini.md
+    - Analisi Listino da Vendite/Esistenza: archivi/analisi-listino.md
+    - Variazioni Listini: archivi/variazioni-listini.md
+    - Apporta Variazioni: archivi/apporta-variazioni.md
+    - Copia Listini: archivi/copia-listini.md
+    - Cancella Variazioni Listini: archivi/cancella-variazioni.md
+    - Importazione Listino: archivi/importazione-listino.md
+    - Tabella Listini: archivi/tabella-listini.md
+  - Listini Fornitori:
+    - Gestione: archivi/listini-fornitori.md
+    - Analisi Fornitore: archivi/analisi-fornitore.md
+  - Banche: archivi/banche.md
+  - Pagamenti: archivi/pagamenti.md
+  - Aliquote Iva: archivi/aliquote-iva.md
+  - Tabelle generali: archivi/tabelle-generali.md
+  - Causali Magazzino: archivi/causali-magazzino.md
+  - Depositi: archivi/depositi.md
+  - Tabelle di magazzino: archivi/tabelle-magazzino.md
+  - Causali Contabili: archivi/causali-contabili.md
+  - Piano dei conti: archivi/piano-dei-conti.md
+  - Sezioni: archivi/sezioni.md
+  - Centri di Costo/Ricavo: archivi/centri-di-costo.md
+  - Commesse di contabilità analitica: archivi/commesse.md
+  - Altre tabelle: archivi/altre-tabelle.md
+  - Ditte: archivi/ditte.md
+- Vendite:
+  - vendite/index.md
+  - Gestione dei documenti: vendite/gestione-documenti.md
+  - Scheda del documento: vendite/documento.md
+  - Emissione fatture: vendite/emissione-fatture.md
+  - Fatture ricorrenti: vendite/fatture-ricorrenti.md
+  - Invio massivo fatture elettroniche: vendite/invio-massivo-fatture.md
+  - Cruscotto fatture elettroniche: vendite/cruscotto-fatture.md
+  - Contabilizza e controllo: vendite/contabilizza.md
+  - Riepiloghi e statistiche: vendite/riepiloghi-documenti.md
+  - Ricezione fatture e DDT: vendite/ricezione-documenti.md
+  - Trasfert e concessionari: vendite/trasfert-e-concessionari.md
+  - Vendite al Banco: vendite/vendita-al-banco.md
+  - Pos TouchScreen: vendite/pos-touchscreen.md
+  - Scontrini: vendite/scontrini.md
+  - Promozioni Sellout: vendite/promozioni-sellout.md
+  - Provvigioni Agenti - Capi Area: vendite/provvigioni.md
+  - Analisi Commessa: vendite/analisi-commessa.md
+  - Liste di Prelievo: vendite/liste-di-prelievo.md
+  - Stampe Vendite: vendite/stampe-vendite.md
+- Ordini:
+  - ordini/index.md
+  - Ordini Clienti: ordini/ordini-clienti.md
+  - Ordini Fornitori: ordini/ordini-fornitori.md
+  - Generazione Ordini: ordini/generazione-ordini.md
+  - Ordini Ricorrenti: ordini/ordini-ricorrenti.md
+  - Richieste Offerta: ordini/richieste-offerta.md
+- Magazzino:
+  - magazzino/index.md
+  - Carico Merci: magazzino/carico-merci.md
+  - Carico da Ordini: magazzino/carico-ordini.md
+  - Controllo Merci in Entrata: magazzino/controllo-merci.md
+  - Stampa Riepilogo Carichi: magazzino/riepilogo-carichi.md
+  - Anomalie: magazzino/anomalie.md
+  - Banchi Conservatori: magazzino/banchi-conservatori.md
+  - Promozioni Sellin: magazzino/promozioni-sellin.md
+  - Movimenti di Magazzino: magazzino/movimenti.md
+  - Importa Movimenti da Excel: magazzino/importa-movimenti.md
+  - Produzione:
+    - Avanzamento Produzione: magazzino/produzione.md
+    - Fabbisogno di Produzione: magazzino/fabbisogno-produzione.md
+    - Distinte di Produzione: magazzino/distinte.md
+  - Stampa Magazzino Cliente: magazzino/stampe-magazzino-clienti.md
+  - Stampa Magazzino Fornitore: magazzino/stampe-magazzino-fornitori.md
+  - Interrogazione Articolo: magazzino/interrogazione-articolo.md
+  - Stampe di Magazzino: magazzino/stampe-magazzino.md
+  - Stampa Registro Sostanze Zuccherine: magazzino/registro-zuccheri.md
+  - Ricezioni e Risorse da Consegnare: magazzino/ricezioni-e-consegne.md
+- Contabilità:
+  - contabilita/index.md
+  - Gestione Prima Nota: contabilita/prima-nota.md
+  - Fatture Elettroniche Passive: contabilita/fatture-elettroniche-passive.md
+  - Fatture Elettroniche Attive: contabilita/fatture-elettroniche-attive.md
+  - Scheda Cliente: contabilita/scheda-cliente.md
+  - Scheda Fornitore: contabilita/scheda-fornitore.md
+  - Scheda Conto: contabilita/scheda-conto.md
+  - Stampa Scheda Clienti, Fornitori e Conti: contabilita/stampa-schede.md
+  - Saldi Compensazione Clienti/Fornitori: contabilita/saldi-compensazione.md
+  - Statistiche Vendite e Acquisti: contabilita/statistiche-contabili.md
+  - Squadrature Movimenti: contabilita/squadrature-movimenti.md
+  - Stampa Rapporti: contabilita/rapporti-contabili.md
+  - Ventilazione Corrispettivi: contabilita/ventilazione-corrispettivi.md
+  - Liquidazione IVA: contabilita/liquidazione-iva.md
+  - Elenco Clienti e Fornitori: contabilita/elenco-clienti-fornitori.md
+  - Comunicazione Operaz.:
+    - Comunicazione Trimestrale Operaz. IVA: contabilita/comunicazione-trimestrale-iva.md
+    - Spesometro: contabilita/spesometro.md
+    - Gestione Aggregazioni: contabilita/aggregazioni.md
+    - Dettagli Corrispettivi: contabilita/dettagli-corrispettivi.md
+    - Operazioni Speciali: contabilita/operazioni-speciali.md
+    - Cointestatari Fatture: contabilita/cointestatari-fatture.md
+  - Rinumerazione Protocolli: contabilita/rinumerazione-protocolli.md
+  - Stampe Contabili: contabilita/stampe-contabili.md
+  - Esportazione Movimenti: contabilita/esportazione-movimenti.md
+- Scadenze:
+  - scadenze/index.md
+  - Scadenziario Clienti e Fornitori: scadenze/scadenziario.md
+  - Scheda della scadenza: scadenze/scadenza.md
+  - Calcolo e Invio Estratti Conto: scadenze/estratti-conto.md
+  - Distinte Incasso e Pagamento: scadenze/distinte.md
+  - Stampe dello scadenziario: scadenze/stampe-scadenziario.md
+  - Controllo Scadenze ↔ Schede Contabili: scadenze/controllo-scadenze.md
+  - Incassi degli agenti: scadenze/incassi-agente.md
+  - Totali Scadenze Periodo: scadenze/totali-scadenze-periodo.md
+  - Cruscotto Scadenze: scadenze/cruscotto-scadenze.md
+- Inventario:
+  - inventario/index.md
+  - Letture Inventario: inventario/letture.md
+  - Acquisizione ed Esportazione: inventario/acquisizione.md
+  - Stampe Letture e Articoli: inventario/stampe.md
+  - Chiusura Inventario: inventario/chiusura.md
+  - Azzeramenti: inventario/azzeramenti.md
+- Analisi dati:
+  - analisi-dati/index.md
+  - Dashboard: analisi-dati/home.md
+  - Dashboard Statistiche: analisi-dati/dashboard-statistiche.md
+  - Dashboard Noleggi: analisi-dati/dashboard-noleggi.md
+  - Analisi Vendite: analisi-dati/analisi-vendite.md
+  - Venduto: analisi-dati/venduto.md
+  - Venduto Cliente: analisi-dati/venduto-cliente.md
+  - Venduto Agenti: analisi-dati/venduto-agenti.md
+  - Grafici Pluriennali: analisi-dati/grafici-pluriennali.md
+- Casse e bilance:
+  - casse/index.md
+  - Casse: casse/casse.md
+  - Bilance: casse/bilance.md
+  - Stampe Bilance: casse/stampe-bilance.md
+  - Gestione e Stampa Frontalini: casse/frontalini.md
+  - Stampa Scarti da Ricezione: casse/stampa-scarti-ricezione.md
+  - Flag Variazioni Articoli: casse/flag-variazioni-articoli.md
+- Trasferimenti:
+  - trasferimenti/index.md
+  - Generazione Dati: trasferimenti/generazione-dati.md
+  - Esportazione Documenti: trasferimenti/esportazione-documenti.md
+  - Invio Dati 730 Precompilati: trasferimenti/invio-dati-730.md
+  - Ricezione Dati: trasferimenti/ricezione-dati.md
+- Utility:
+  - utility/index.md
+  - Stampa Etichette: utility/stampa-etichette.md
+  - Impostazioni: utility/impostazioni.md
+  - Impostazioni WhatsApp: utility/whatsapp.md
+  - Chiusura Esercizio: utility/chiusura-esercizio.md
+  - Ricalcolo: utility/ricalcolo.md
+  - Storico Movimenti: utility/storico-movimenti.md
+  - Rinumerazione Scontrini: utility/rinumerazione-scontrini.md
+  - Email e SMS: utility/email-e-sms.md
+  - Chat: utility/chat.md
+  - Elaborazioni e avvisi: utility/elaborazioni-e-avvisi.md
+  - Informazioni su Facile: utility/informazioni-su-facile.md
+- Utenti:
+  - utenti/index.md
+  - Gestione Utenti: utenti/utenti.md
+  - Gruppi Utenti: utenti/gruppi-utenti.md
+  - Permessi: utenti/permessi.md
+  - Il mio profilo: utenti/il-mio-profilo.md
+- RENTRI:
+  - rentri/index.md
+  - Registri Carico / Scarico:
+    - Gestione Movimenti: rentri/registro-movimenti.md
+    - Invio Massivo Rentri: rentri/invio-massivo.md
+    - Conservazione Registro Cronologico: rentri/conservazione-registro.md
+  - Fir Cartaceo:
+    - Gestione FIR Emessi: rentri/fir-emessi.md
+    - Gestione FIR Ricevuti: rentri/fir-ricevuti.md
+    - Copie Caricate e Disponibili: rentri/copie-fir-cartaceo.md
+  - Fir Digitale: rentri/fir-digitale.md
+  - Tabelle Rentri: rentri/anagrafiche.md
+- Moduli di settore:
+  - settori/index.md
+  - Gestione Farmaceutica: settori/farmaceutica.md
+  - Documenti Accompagnatori Semplificati: settori/energy.md
+  - Gruppi Taglie: settori/taglie.md
+  - Vuoti: settori/vuoti.md
+  - Tabelle CRM: settori/crm.md
+- Appendici:
+  - Messaggi a video: appendici/messaggi.md
+  - Glossario: appendici/glossario.md

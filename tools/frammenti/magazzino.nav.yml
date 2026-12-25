@@ -1,0 +1,20 @@
+- magazzino/index.md
+- Carico Merci: magazzino/carico-merci.md
+- Carico da Ordini: magazzino/carico-ordini.md
+- Controllo Merci in Entrata: magazzino/controllo-merci.md
+- Stampa Riepilogo Carichi: magazzino/riepilogo-carichi.md
+- Anomalie: magazzino/anomalie.md
+- Banchi Conservatori: magazzino/banchi-conservatori.md
+- Promozioni Sellin: magazzino/promozioni-sellin.md
+- Movimenti di Magazzino: magazzino/movimenti.md
+- Importa Movimenti da Excel: magazzino/importa-movimenti.md
+- Produzione:
+    - Avanzamento Produzione: magazzino/produzione.md
+    - Fabbisogno di Produzione: magazzino/fabbisogno-produzione.md
+    - Distinte di Produzione: magazzino/distinte.md
+- Stampa Magazzino Cliente: magazzino/stampe-magazzino-clienti.md
+- Stampa Magazzino Fornitore: magazzino/stampe-magazzino-fornitori.md
+- Interrogazione Articolo: magazzino/interrogazione-articolo.md
+- Stampe di Magazzino: magazzino/stampe-magazzino.md
+- Stampa Registro Sostanze Zuccherine: magazzino/registro-zuccheri.md
+- Ricezioni e Risorse da Consegnare: magazzino/ricezioni-e-consegne.md

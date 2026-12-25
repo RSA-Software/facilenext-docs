@@ -1,0 +1,6 @@
+letture-inventario: inventario/letture.md
+acquisizione-esportazione-inventario: inventario/acquisizione.md
+stampe-letture-inventario: inventario/stampe.md#stampe-letture
+stampe-articoli-inventario: inventario/stampe.md#stampe-articoli
+chiusura-inventario: inventario/chiusura.md
+azzeramenti-inventario: inventario/azzeramenti.md
