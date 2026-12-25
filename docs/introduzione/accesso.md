@@ -82,7 +82,7 @@ resti fermo a lungo, 5 minuti prima della fine compare **Sessione in scadenza**,
 Alla scadenza torni alla pagina di accesso con il messaggio *La sessione è scaduta. Accedi di nuovo per continuare.*
 Dopo l'accesso si riapre la pagina in cui eri.
 
-<!-- DA VERIFICARE: quanto dura la sessione nelle installazioni dei clienti? La durata è un'impostazione del servizio. -->
+Quanto tempo può passare senza usare il programma lo stabilisce l'assistenza.
 
 !!! warning "Salva prima di allontanarti"
     Quando la sessione scade, le modifiche non ancora salvate si perdono.

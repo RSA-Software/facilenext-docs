@@ -236,7 +236,7 @@ Nelle ultime tre gli ordini salvati e annullati restano fuori; **Includi Ordini 
 
 ## Note
 
-**Ricezione Ordini da Facile Mobile** compare nella schermata di ricezione ma non è ancora disponibile: per far arrivare in archivio gli ordini e gli incassi raccolti con Facile Mobile chiedi all'assistenza.
+Per far arrivare in archivio gli ordini e gli incassi raccolti con Facile Mobile chiedi all'assistenza.
 
 ## Vedi anche
 

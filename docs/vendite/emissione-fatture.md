@@ -91,9 +91,11 @@ A fine mese ROSSI SRL ha ricevuto otto DDT. Cerchi i documenti del mese, li lasc
 
 ### Fatturare da ordini
 
-L'elenco propone gli ordini stampati e non ancora consegnati. La merce esce dal magazzino con la fattura, l'ordine passa a EVASO e l'impegno si libera.
+L'elenco propone gli ordini stampati e quelli già consegnati in parte; la colonna **Stato** li distingue (STAMPATO o PARZ. EVASO). La merce esce dal magazzino con la fattura, l'ordine passa a EVASO e l'impegno si libera.
 
-Gli ordini già consegnati in parte (PARZ. EVASO) non compaiono: preleva il resto dalla [Vendita al banco](vendita-al-banco.md) ed emetti da lì la fattura.
+Di un ordine PARZ. EVASO si fattura solo il resto. Esempio: ordine di 10 sedie, 4 già vendute al banco. La fattura ne riporta 6, con colli e sconto a valore ridotti in proporzione; le righe già consegnate per intero non compaiono.
+
+Il resto si fattura solo se l'ordine ha la spunta **Frazionabile** (vedi [Scheda del documento](documento.md)). Gli altri restano fuori, e un avviso sotto l'elenco ne riporta i numeri.
 
 ### Trasformare una sola pro forma
 
@@ -134,6 +136,10 @@ Il concessionario ha consegnato merce ai tuoi clienti per conto tuo: gliela rico
 | *Codice IVA esente non impostato o non valido nei parametri della Ditta: impossibile continuare.* | Manca il codice IVA esente. | Completa la [ditta](../archivi/ditte.md). |
 | *Emesse &lt;numero&gt; fatture da &lt;numero&gt; documenti.* | Esito. | Leggi le eventuali segnalazioni. |
 | *Documento N. &lt;numero&gt;: in uso da un altro posto di lavoro.* | Documento aperto da un collega. | Fallo chiudere e ripeti. |
+| *Ordini evasi in parte e non frazionabili, esclusi dall'elenco: &lt;numeri&gt;* | Il cliente non accetta consegne parziali: il resto di quegli ordini non è più atteso. | Se la merce va comunque consegnata, registra un ordine nuovo. |
+| *Documento N. &lt;numero&gt;: evaso in parte e non frazionabile, il resto non si fattura.* | L'ordine è cambiato dopo la ricerca. | Come sopra. |
+| *Documento N. &lt;numero&gt;: non e' piu' da emettere, lo stato e' cambiato.* | Un collega l'ha già fatturato o annullato. | Premi di nuovo **Cerca Documenti**. |
+| *Documento N. &lt;numero&gt;: non resta niente da fatturare.* | Tutte le righe dell'ordine sono già state consegnate. | Apri l'ordine e controlla le righe. |
 | *Fattura N. &lt;numero&gt;: emessa ma non contabilizzata (&lt;motivo&gt;)* | La registrazione contabile non è riuscita. | Correggi e usa [Contabilizza](contabilizza.md). |
 | *Indicare il cliente concessionario.* | Nota di credito senza concessionario. | Indicalo in **Cliente**. |
 | *I documenti del periodo usano piu' di quattro codici IVA diversi: la nota di credito non puo' essere composta.* | Troppe aliquote insieme. | Riduci il periodo. |

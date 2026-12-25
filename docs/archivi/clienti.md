@@ -110,7 +110,7 @@ Nei campi collegati a una tabella scrivi il codice, oppure premi la lente, la ba
 | **Cliente Precedente** | Il cliente che questo ha sostituito, per esempio perché ha cambiato partita IVA. |
 | **Cod. Aggancio**, **Password** | Codice e password che identificano il cliente negli scambi con altri programmi. |
 | **Aggancio Fornitore** | Il codice con cui la stessa azienda è registrata fra i [fornitori](fornitori.md). |
-| **Stoccaggio**, **Trasporto**, **Altre Spese** | Le spese applicate al cliente. |
+| **Stoccaggio**, **Trasporto**, **Altre Spese** | Importi fissi, non percentuali, aggiunti da soli quando emetti un DDT dalla Vendita al Banco: **Trasporto** va in **Trasp. Imballo**, gli altri due in **Varie**. |
 | **Lavorazione** | Per le oreficerie: il costo di lavorazione che si somma alla quotazione del metallo per ottenere il prezzo. |
 | **Provv. Normale**, **Provv. Transf.**, **Provv. C.S. Vend.**, **Provv. C.S. Trasf.** | Provvigioni legate al cliente. L'agente le usa se nella sua scheda **Provvigioni da** vale *Cliente*. |
 | **Scaglione** | Quale delle 15 percentuali dell'agente si applica, se nella sua scheda **Provvigioni da** vale *Scaglione cliente*. |
@@ -124,8 +124,6 @@ Nei campi collegati a una tabella scrivi il codice, oppure premi la lente, la ba
 | **Blocca Emissione Bollini** | Il cliente non raccoglie bollini. |
 
 Se nella ditta è attiva la gestione farmaceutica compare anche il riquadro **Gestione Farmaceutica**, con **Tipo Destinatario**, **Cod. Ministeriale**, **Tipo Committente**, **Cod. Committente**, **Tipo Intestatario** e **Cod. Intestatario**.
-
-<!-- DA VERIFICARE: Stoccaggio, Trasporto e Altre Spese sul cliente sono percentuali o importi, e in quali documenti si applicano? -->
 
 ### Linguette Note e Allegati
 
@@ -171,7 +169,7 @@ Se nella ditta è attiva la gestione farmaceutica compare anche il riquadro **Ge
 5. Scegli **Pagamento**, **List. Vendita** e, se li usi, **Agente** e **Banca**.
 6. Premi **Salva**. Compare *I dati sono stati correttamente salvati!* e nel menu laterale si aggiungono le altre linguette.
 
-Il programma non avvisa se la partita IVA o il codice fiscale appartengono già a un altro cliente: prima di inserirne uno nuovo cercalo nell'elenco.
+Se la partita IVA o il codice fiscale sono già di un altro cliente, prima di salvare il programma mostra chi è e chiede conferma. Premi **Annulla** se è un doppione, **Salva** se vuoi davvero una seconda scheda, per esempio per un'altra sede.
 
 ### Inserire un cliente dal codice QR
 
@@ -222,6 +220,7 @@ Per riaverlo sul computer premi il pulsante **Scarica** sulla riga del file.
 | *Manca il codice del cliente: scrivi un numero maggiore di zero.* | Il **Codice** è vuoto o zero. | Scrivi un codice. |
 | *Manca la ragione sociale (o il cognome) del cliente.* | **Rag. Sociale 1 / Cognome** è vuoto. | Compila il campo. |
 | *La Ragione Sociale 1 non può essere vuota* | Come sopra, premendo **Salva** da un'altra linguetta. | Compila **Rag. Sociale 1 / Cognome** in **Generale**. |
+| *La partita IVA è già di &lt;codice&gt; - &lt;nome&gt;. Salvare lo stesso?* (anche *Il codice fiscale è*, *La partita IVA e il codice fiscale sono*) | Un altro cliente ha gli stessi dati. | **Annulla** e usa la scheda esistente, oppure **Salva** se ne servono due. |
 | *In archivio esiste già un record con lo stesso codice.* | Hai scritto un codice già usato. | Scegline un altro. |
 | *Il codice &lt;numero&gt; non si può usare: per questa ditta i codici vanno da &lt;numero&gt; a &lt;numero&gt;.* | Nella ditta è impostato un intervallo per i codici dei clienti. | Scrivi un codice compreso nell'intervallo, o lascia quello proposto. |
 | *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un altro utente ha usato il codice proposto. | Prendi nota del codice nuovo. |

@@ -61,7 +61,6 @@ Nei raggruppamenti di **Stampa** trovi: DATA SCADENZA, CLIENTE, CLIENTE + AGENTE
 | **Stampa Estratto Conto per Documento** | Scadenze e pagamenti per documento | Periodo, fornitore, sezione |
 | **Stampe Esposizione Verso Fornitori** | Debiti, compresi i documenti di trasporto da fatturare | Data di riferimento, zona, categoria, sezione, ordinamento |
 | **Stampa Effetti Passivi** | Effetti non pagati | Periodo, fornitore, tipo |
-| **Stampa Assegni** | Non disponibile (vedi Note) | Importo, data, trasferibile, All'Ordine |
 
 La spunta **Escludi** accanto a un campo rovescia il filtro: entra tutto tranne quello scelto. Se il tuo utente è legato a una sezione, le stampe restano su quella.
 
@@ -137,12 +136,6 @@ Viene registrato il movimento di Prima Nota e chiuse le scadenze della distinta.
 | *Selezioni prima una distinta.* | Nessun assegno scelto. | Clicca la riga. |
 | *La data d'incasso dell'assegno non può essere uguale o antecedente a quella della distinta di incasso!* | Data errata. | Indica una data successiva. |
 | *La data d'incasso deve appartenere all'esercizio &lt;anno&gt;.* | Data fuori esercizio. | Correggila. |
-| *Indichi l'importo dell'assegno.* / *Indichi la data dell'assegno.* / *Indichi a chi va l'assegno (All'Ordine).* | Dati dell'assegno mancanti. | Compilali. |
-| *Formato assegno non definito!* | La stampa assegni non è disponibile. | Compila l'assegno a mano. |
-
-## Note
-
-**Stampa Assegni** controlla i dati ma non stampa: il modulo dell'assegno non è definito.
 
 ## Vedi anche
 

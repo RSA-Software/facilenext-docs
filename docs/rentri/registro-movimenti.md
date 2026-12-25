@@ -72,7 +72,7 @@ Voce di menu a parte. Scegli le date, il **Tipo Registro** (**TUTTI**, **INVIATI
 | Elemento | Descrizione |
 |---|---|
 | **Registro**, **Anno**, **Codice**, **Data Registr.** | L'anno della data deve coincidere con l'anno del registro |
-| **Stoccaggio Istant.** | <!-- DA VERIFICARE: che cosa comporta «Stoccaggio Istant.» sul movimento trasmesso? --> Da spuntare per lo stoccaggio istantaneo |
+| **Stoccaggio Istant.** | La data in cui è stata calcolata la giacenza del rifiuto nell'impianto, cioè i carichi meno gli scarichi. Va al portale con il movimento. La compila solo l'impianto di trattamento: produttori, trasportatori e intermediari la lasciano vuota |
 | **Cau. Operazioni** | La causale dell'operazione: decide quali campi e quali parti della scheda servono |
 | **Ret. Anno**, **Ret. Progressivo Rentri** | Il movimento che questo rettifica |
 | **Aggiungi Riferimento** | Collega lo scarico ai carichi da cui proviene, con **Riferim. Anno** e **Numero Progressivo Rentri** |
@@ -94,7 +94,7 @@ Dopo il primo salvataggio compaiono anche **Caratteristiche Pericolo**, **Classi
 | **DT**, **NP**, **T\***, **RE** | Carico |
 | **I**, **aT**, **M** | Scarico. **aT** è lo scarico a terzi, **I** quello interno, **M** produce materiali |
 | **T\*aT** | Carico e scarico insieme |
-| **TR** | <!-- DA VERIFICARE: la causale TR è uno scarico o un carico e scarico insieme? L'elenco mostra entrambi i segni. --> Richiede i dati del formulario |
+| **TR** | Scarico registrato dall'intermediario, con i dati del formulario |
 
 Il significato completo è nella tabella [Causali Operazioni](anagrafiche.md).
 
@@ -105,7 +105,7 @@ Il significato completo è nella tabella [Causali Operazioni](anagrafiche.md).
 | **Numero FIR**, **Inizio Trasporto** | Il formulario e la partenza |
 | **Trasporto Transfrontaliero**, **Tipo Trasporto** | Per i trasporti da o verso l'estero |
 | **Fine Trasporto**, **Peso Verificato** | Arrivo e peso riscontrato |
-| **Tipi Respingimento**, **Causali Respingimento**, **Quantità**, **Misura** | Se il carico è stato respinto, in tutto o in parte. **Altro** si compila con la causale A |
+| **Tipi Respingimento**, **Causali Respingimento**, **Quantità**, **Misura** | Se il carico è stato respinto, in tutto o in parte. **Altro** è il testo inviato al portale con la causale A, al massimo 50 caratteri; se resta vuoto parte la descrizione della causale |
 
 ## Pulsanti e comandi
 
@@ -142,7 +142,7 @@ Il significato completo è nella tabella [Causali Operazioni](anagrafiche.md).
 ### Correggere un movimento respinto
 
 1. Apri la scheda del movimento con la X rossa.
-2. Correggi i dati e premi **SALVA**.
+2. Correggi i dati, anche in **Integrazioni FIR** ed **Esito**, e premi **SALVA**.
 3. Premi **INVIO** dalla scheda, oppure **Invio** dall'elenco.
 
 ### Rettificare un movimento accettato
@@ -171,7 +171,7 @@ Il significato completo è nella tabella [Causali Operazioni](anagrafiche.md).
 | *Rentri non ha ancora dato l'esito di questo movimento: riprova fra qualche minuto.* | Hai premuto **ESITO** nella scheda e il portale sta ancora elaborando | Riprova più tardi |
 | *Vuoi eliminare il movimento selezionato? L'operazione non si può annullare.* | Conferma di **Elimina** | **Elimina** cancella il movimento, **Annulla** lo lascia dov'è |
 | *Il movimento non è stato inviato!* | Hai chiesto la ricevuta di un movimento da inviare | Invialo |
-| *Nessuna ricevuta trovata* | Il portale non ha ancora la ricevuta | Riprova più tardi |
+| *Nessuna ricevuta trovata* | Per quel movimento non c'è una ricevuta | Premi **Scarica Esiti** e riprova |
 | *Il movimento non è stato accettato da Rentri!* / *La registrazione non è stata inviata correttamente a Rentri* | Si rettificano e si annullano solo i movimenti accettati | Scarica gli esiti; se è respinto, correggilo |
 | *Il movimento è già stato annullato!* / *Non è possibile annullare una registrazione di annullamento!* | L'annullamento non si ripete e non si annulla | Registra un movimento nuovo |
 | *Il motivo è obbligatorio* | Manca il motivo dell'annullamento | Scrivilo |

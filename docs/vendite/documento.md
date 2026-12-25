@@ -71,7 +71,7 @@ Su un documento nuovo alcune sezioni compaiono dopo il primo salvataggio.
 | **Sezione** | La sezione dei registri IVA, cioè il registro in cui la contabilità annota il documento. |
 | **Pagamento**, **Banca**, **Agente** | Proposti dalla scheda del cliente. |
 | **Causale Magazzino**, **Causale Contabile** | Decidono i movimenti di magazzino e la registrazione contabile. |
-| **Commessa**, **Cen. Costo/Ricavo** | Il lavoro e il centro a cui attribuire il documento. |
+| **Commessa**, **Cen. Costo/Ricavo** | Il lavoro e il centro a cui attribuire il documento. Con **Conferma** passano ai movimenti di magazzino, se la causale di magazzino li gestisce; quelli indicati sulla riga hanno la precedenza. |
 | **Raggruppa**, **Pagato**, **Frazionabile**, **Ric. Fiscale**, **Stampa Totali** | È la stessa casella, con un nome diverso secondo il documento: **Raggruppa** su DDT, bolle, consegne terzi e resi, **Pagato** sui buoni di consegna, **Frazionabile** sugli ordini, **Ric. Fiscale** sulle fatture, **Stampa Totali** sui preventivi. |
 
 Quando scegli il cliente il programma propone pagamento, banca, agente e listino. Se la ditta controlla le scadenze sui documenti e il cliente ha rate scadute, si apre la finestra **Scaduto del cliente**.

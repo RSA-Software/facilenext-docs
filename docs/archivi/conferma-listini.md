@@ -37,12 +37,14 @@ In alto il listino e i totali. Con l'imbuto si apre la ricerca dei documenti. So
 
 | Elemento | Descrizione |
 |---|---|
-| **Listino** | Il listino da aggiornare. Obbligatorio. |
+| **Listino** | Il listino da aggiornare: prezzi e margini delle righe sono i suoi. Obbligatorio. |
 | **Totale acquisto**, **Totale vendita**, **Margine** | I valori della merce nei documenti scelti. |
 | **Filtra prezzo acquisto** | **TUTTI**, **IN AUMENTO**, **IN DIMINUZIONE** o **NON VARIATI**. |
 | **Stato** | Dei documenti: **TUTTI**, **DA CONFERMARE** o **GIÀ CONFERMATI**. |
 | **Tipo** | **TUTTI**, **CARICHI** o **ORDINI A FORNITORE**. |
-| **Nuovo Prezzo List. 1** | Il prezzo da scrivere. È l'unica colonna modificabile. |
+| **Nuovo Prezzo** | Il prezzo da scrivere. È l'unica colonna modificabile. |
+| **Prezzo Vendita** | Il prezzo di oggi sul listino scelto; zero se l'articolo non ce l'ha. |
+| **2° Listino**, **Diff. 2° List.** | Il prezzo del listino 2 e la distanza da quello scelto. |
 | **Venduto 30gg** | Quanto ne hai venduto nell'ultimo mese. |
 | **Prezzo con Vecchio Margine** | Il prezzo che manterrebbe il margine di prima. |
 | **% Nuovo Margine**, **% Margine Corrente** | Il margine con il prezzo nuovo e con quello di oggi. |
@@ -72,7 +74,7 @@ Colori: testo rosso per gli articoli fuori assortimento, grigio per quelli esclu
 2. Apri il filtro, indica le date e premi **Cerca documenti**.
 3. Spunta i documenti e premi **Carica**.
 4. In **Filtra prezzo acquisto** scegli **IN AUMENTO**.
-5. Clicca due volte **Nuovo Prezzo List. 1** e scrivi il prezzo.
+5. Clicca due volte **Nuovo Prezzo** e scrivi il prezzo.
 6. Premi **Salva** e conferma: un messaggio dice quanti prezzi e documenti sono stati aggiornati.
 
 ## Controlli e messaggi
@@ -84,6 +86,7 @@ Colori: testo rosso per gli articoli fuori assortimento, grigio per quelli esclu
 | *Nessun documento nel periodo indicato.* | Il periodo o lo stato escludono tutto. | Allarga le date. |
 | *Sono stati spuntati sia carichi sia ordini: si guardano solo i carichi, gli ordini vengono ignorati.* | Hai spuntato documenti dei due tipi. | Per gli ordini ripeti l'operazione da soli. |
 | *I documenti scelti non hanno righe articolo.* | I documenti sono vuoti. | Scegline altri. |
+| *Le righe mostrate sono del listino &lt;numero&gt;: rimetta quel listino, oppure prema Carica per leggere i prezzi del nuovo.* | Hai cambiato **Listino** dopo **Carica**. | Premi **Carica**: i prezzi scritti e non salvati si perdono. |
 | *Nessun prezzo è stato cambiato: non c'è niente da scrivere.* | Non hai cambiato prezzi. | Se vanno bene così, esci: il documento resta da confermare. |
 
 ## Note
@@ -92,7 +95,8 @@ Colori: testo rosso per gli articoli fuori assortimento, grigio per quelli esclu
 
     Sui prezzi cambiati **Salva** mette a zero i sette sconti: il prezzo che scrivi è quello finale.
 
-- Usa questa schermata per il listino 1: prezzi e margini delle righe sono sempre quelli del listino 1, anche se ne scegli un altro, e **Salva** li confronta con quelli. Solo il totale di vendita dei documenti segue il listino scelto.
+- Il listino delle righe è scritto accanto ad **Articoli**. Se cambi **Listino**, premi di nuovo **Carica**.
+- Se un articolo non ha ancora un prezzo sul listino scelto, scrivendo **Nuovo Prezzo** lo crei.
 - Se spunti insieme carichi e ordini, valgono solo i carichi.
 - Il prezzo di un articolo si propaga agli altri dello stesso gruppo mix.
 - Per i prezzi cambiati si preparano i [frontalini](../casse/frontalini.md), cioè i cartellini da scaffale.

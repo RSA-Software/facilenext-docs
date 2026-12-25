@@ -12,17 +12,19 @@ Raccoglie i documenti emessi e ricevuti di un periodo, segnala quelli con dati f
 !!! info "In sintesi"
 
     - **Dove si trova:** Contabilità ▸ Comunicazione Operaz. ▸ Spesometro.
-    - **Quando si usa:** per controllare i dati fiscali dei documenti e preparare il file, se la tua ditta è tenuta a trasmetterlo.
+    - **Quando si usa:** solo per gli anni precedenti al 2019, per controllare i dati fiscali dei documenti e preparare il file.
 
 ---
 
-<!-- DA VERIFICARE: per quali anni la comunicazione dei dati fattura va ancora trasmessa? Il programma non pone un limite finale. -->
+!!! warning "Solo per gli anni fino al 2018"
+
+    La comunicazione dei dati delle fatture è stata abolita dal 2019. Questa schermata serve solo per gli anni precedenti; il programma non blocca gli anni successivi.
 
 ## A cosa serve
 
 Per esempio, scegli il primo trimestre: l'elenco mostra tutte le fatture emesse e ricevute, con in rosso quelle di un cliente senza partita IVA. Correggi l'anagrafica, ricalcoli e generi il file.
 
-Il programma prepara il file ma non lo invia. Chiedi al consulente se questa comunicazione ti riguarda.
+Il programma prepara il file ma non lo invia.
 
 ## Prima di cominciare
 

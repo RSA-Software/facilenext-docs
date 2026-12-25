@@ -47,7 +47,7 @@ Il **CRM** è la parte del programma che segue i clienti e le macchine installat
 | **Cod. Produttore** | Il codice del modello secondo il fabbricante |
 | **Marchio**, **Tipo Prodotto** | Si cercano con la lente, la barra spaziatrice o il doppio clic |
 | **N. Decreto**, **Del** | Numero e data del decreto di omologazione, cioè dell'autorizzazione all'uso del modello |
-| **Max Azzeramento** | <!-- DA VERIFICARE: che cosa indica «Max Azzeramento» di un modello? Forse il numero massimo di azzeramenti fiscali? --> Un limite numerico del modello, nel riquadro **Omologazione** |
+| **Max Azzeramento** | Il numero massimo di azzeramenti previsto per il modello, nel riquadro **Omologazione** |
 
 ## Come si fa
 

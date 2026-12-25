@@ -129,9 +129,9 @@ Serve quando il cliente restituisce gli scontrini per riscuotere i punti: leggen
 
 ### Vedere gli scontrini di un articolo
 
-La schermata **Scontrini Articoli** elenca gli scontrini in cui compare un articolo: indichi **Articolo**, **Data Iniziale** e **Data Finale**. Il doppio clic su una riga apre il movimento. Non ha una voce di menu.
-
-<!-- DA VERIFICARE: da dove si apre oggi la schermata Scontrini Articoli, che non ha voce di menu né un collegamento dalle altre schermate? -->
+1. Apri la scheda dell'[articolo](../archivi/articoli.md).
+2. Scegli **Documenti** e poi **Scontrini**.
+3. Indica **Data Inizio** e **Data Fine**: l'elenco mostra gli scontrini in cui compare l'articolo.
 
 ## Controlli e messaggi
 

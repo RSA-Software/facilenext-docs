@@ -39,10 +39,6 @@ In alto i due listini, poi i filtri sugli articoli; nel titolo, quanti articoli 
 | **A Listino** | Il listino su cui scrivere. |
 | **Codice**, **Gruppo**, **Sottogruppo**, **Classificazione** | Senza filtri si copiano tutti gli articoli. |
 
-### Copia Listino da Altra Ditta
-
-La voce **Archivi ▸ Listini Vendita ▸ Copia Listino da Altra Ditta** apre la stessa schermata, ma **non è disponibile**: **Copia listino** risponde *Operazione non necessaria per archivi con gestione comune!* e non copia niente.
-
 ## Pulsanti e comandi
 
 | Comando | Effetto |

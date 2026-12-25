@@ -159,6 +159,7 @@ Se nella ditta è attiva la gestione farmaceutica compaiono **Tipo Destinatario*
 | *Manca il codice del fornitore: scrivi un numero maggiore di zero.* | Il **Codice** è vuoto o zero. | Scrivi un codice. |
 | *Manca la ragione sociale (o il cognome) del fornitore.* | **Rag. Sociale 1 / Cognome** è vuoto. | Compila il campo. |
 | *La Ragione Sociale 1 non può essere vuota* | Come sopra, salvando un fornitore nuovo da un'altra linguetta. | Compila **Rag. Sociale 1 / Cognome** in **Generale**. |
+| *La partita IVA è già di &lt;codice&gt; - &lt;nome&gt;. Salvare lo stesso?* (anche *Il codice fiscale è*, *La partita IVA e il codice fiscale sono*) | Un altro fornitore ha gli stessi dati. | **Annulla** e usa la scheda esistente, oppure **Salva** se ne servono due. |
 | *In archivio esiste già un record con lo stesso codice.* | Hai scritto un codice già usato. | Scegline un altro. |
 | *Il codice &lt;numero&gt; non si può usare: per questa ditta i codici vanno da &lt;numero&gt; a &lt;numero&gt;.* | Nella ditta è impostato un intervallo per i codici dei fornitori. | Scrivi un codice compreso nell'intervallo, o lascia quello proposto. |
 | *Il codice &lt;numero&gt; non era più disponibile: i dati sono stati salvati con il codice &lt;numero&gt;.* | Mentre compilavi, un altro utente ha usato il codice proposto. | Prendi nota del codice nuovo. |
@@ -173,7 +174,7 @@ Se nella ditta è attiva la gestione farmaceutica compaiono **Tipo Destinatario*
 
 ## Note
 
-- Il programma non avvisa se la partita IVA è già di un altro fornitore: prima di inserirlo, cercalo.
+- Se la partita IVA o il codice fiscale sono già di un altro fornitore, prima di salvare il programma mostra chi è e chiede conferma.
 - Eliminando un fornitore si cancellano anche le sue destinazioni.
 
 ## Vedi anche

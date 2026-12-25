@@ -33,7 +33,7 @@ Esempio: vendi una vite in dieci misure. Crei la prima, con aliquota, conto e li
 
 L'elenco occupa tutta la finestra. Clicca due volte una riga per aprire la [scheda dell'articolo](articolo-scheda.md).
 
-La ricerca lavora su codice, descrizione e codice del fornitore.
+La ricerca lavora su codice, descrizione e codice del fornitore. Gli articoli in grigio sono segnati come eliminati.
 
 ## Campi e indicatori
 
@@ -64,7 +64,7 @@ I comandi comuni a tutti gli elenchi sono descritti in [Finestra di lavoro](../i
 |---|---|
 | **Duplica** | Crea un articolo nuovo copiando quello selezionato. |
 | **Stampa** | Apre le [stampe degli articoli](articoli-stampe.md). |
-| **Elimina** | Cancella l'articolo selezionato in modo definitivo. |
+| **Elimina** | Segna l'articolo selezionato come eliminato; se lo è già, lo cancella del tutto. |
 
 ## Come si fa
 
@@ -84,12 +84,22 @@ I comandi comuni a tutti gli elenchi sono descritti in [Finestra di lavoro](../i
 
 Si copiano anagrafica e listini. Date, prezzi e sconti d'acquisto ripartono da zero.
 
+### Eliminare un articolo
+
+1. Clicca l'articolo, premi **Elimina** e conferma: la riga diventa grigia.
+2. Per cancellarlo del tutto, selezionalo di nuovo, premi **Elimina** e conferma: la riga sparisce dall'elenco.
+
+Per recuperare un articolo in grigio usa **Ripristino Record Eliminato** nella sua [scheda](articolo-scheda.md).
+
 ## Controlli e messaggi
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
-| *Vuoi eliminare il record selezionato? L'operazione non si può annullare.* | Hai premuto **Elimina**. | Conferma solo se l'articolo non serve più. |
-| *Non è possibile eliminare il record.* | L'articolo è usato in movimenti o documenti. | Aprilo e segnalo **Non più Ordinabile** o **Fuori Assortimento**. |
+| *Vuoi eliminare l'articolo? Resta in elenco, in grigio, e puoi recuperarlo dalla sua scheda.* | Hai premuto **Elimina** su un articolo attivo. | Conferma: potrai recuperarlo. |
+| *L'articolo è già eliminato: vuoi cancellarlo definitivamente? L'operazione non si può annullare.* | Hai premuto **Elimina** su un articolo in grigio. | Conferma solo se non serve più. |
+| *L'articolo è già stato eliminato: premi di nuovo Elimina per cancellarlo definitivamente.* | Un collega lo ha eliminato mentre rispondevi. | Se vuoi cancellarlo del tutto, ripeti **Elimina**. |
+| *L'articolo è stato recuperato: non è più segnato come eliminato e non è stato cancellato.* | Un collega lo ha recuperato mentre rispondevi. | Chiedigli se serve ancora. |
+| *Non è possibile eliminare il record.* | L'articolo in grigio è usato in movimenti o documenti. | Lascialo segnato come eliminato. |
 | *Il tuo profilo non può inserire articoli.* | Ti manca il permesso. | Chiedi all'amministratore: vedi [Permessi](../utenti/permessi.md). |
 | *Seleziona nella griglia l'articolo da duplicare.* | Nessuna riga è selezionata. | Clicca una riga e riprova. |
 | *Scrivi il codice del nuovo articolo.* | Il codice è vuoto. | Scrivilo. |
@@ -101,9 +111,9 @@ Si copiano anagrafica e listini. Date, prezzi e sconti d'acquisto ripartono da z
 
 ## Note
 
-!!! warning "Eliminare dall'elenco è definitivo"
+!!! warning "Il secondo Elimina è definitivo"
 
-    **Elimina** nell'elenco cancella subito l'articolo. **Elimina** nella [scheda](articolo-scheda.md), invece, la prima volta lo segna soltanto come eliminato e puoi recuperarlo.
+    Su un articolo in grigio **Elimina** lo cancella dall'archivio e non si torna indietro. Vale lo stesso nella [scheda](articolo-scheda.md).
 
 Nel codice di un articolo non puoi usare `/ . ? _ % *` né la barra rovesciata.
 

@@ -7,7 +7,7 @@ pagina: ScontiFornitoriView.vue
 
 # Sconti e gruppi fornitori
 
-Due piccole tabelle di classificazione, da compilare una volta e usare poi con i fornitori.
+Due piccole tabelle di classificazione per i fornitori.
 
 !!! info "In sintesi"
 
@@ -28,7 +28,7 @@ L'elenco dei **nomi** degli sconti che i fornitori concedono: *premio di fine an
 | **Descrizione** | Il nome, obbligatorio, fino a 30 caratteri. |
 | **Metodo** | Normale, Primario o Secondario: è una classificazione. |
 
-<!-- DA VERIFICARE: in quale schermata di Facile Next si richiama la Tabella Sconti Fornitori? Nel programma web non risulta usata altrove. -->
+Per ora la tabella si può solo compilare: nessun'altra schermata di Facile Next la richiama.
 
 ## Gruppi Fornitori
 

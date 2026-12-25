@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-25 — **1280 messaggi**.
+Aggiornato al 2026-12-25 — **1292 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -171,8 +171,11 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Deve essere selezionata una Nota di variazione!* | Contabilità: [Gestione Aggregazioni](../contabilita/aggregazioni.md) | **Separa** con nessuna o più righe. | Seleziona una sola riga. |
 | *Devi selezionare un solo ordine!* | Ordini: [Ordini clienti](../ordini/ordini-clienti.md) | Il comando lavora su un ordine alla volta. | Lascia una sola spunta. |
 | *Devono essere indicate i riferimenti alle operazioni di carico (Anno e Progressivo Rentri)* | RENTRI: [Gestione Movimenti](../rentri/registro-movimenti.md) | Scarico senza carico di provenienza | Usa **Aggiungi Riferimento** |
+| *Documento N. &lt;numero&gt;: evaso in parte e non frazionabile, il resto non si fattura.* | Vendite: [Emissione fatture](../vendite/emissione-fatture.md) | L'ordine è cambiato dopo la ricerca. | Come sopra. |
 | *Documento N. &lt;numero&gt;: in uso da un altro posto di lavoro.* | Vendite: [Emissione fatture](../vendite/emissione-fatture.md) | Documento aperto da un collega. | Fallo chiudere e ripeti. |
 | *Documento N. &lt;numero&gt;: &lt;motivo&gt;* | Vendite: [Contabilizza e controllo](../vendite/contabilizza.md) | Documento saltato. | Correggilo e ripeti. |
+| *Documento N. &lt;numero&gt;: non e' piu' da emettere, lo stato e' cambiato.* | Vendite: [Emissione fatture](../vendite/emissione-fatture.md) | Un collega l'ha già fatturato o annullato. | Premi di nuovo **Cerca Documenti**. |
+| *Documento N. &lt;numero&gt;: non resta niente da fatturare.* | Vendite: [Emissione fatture](../vendite/emissione-fatture.md) | Tutte le righe dell'ordine sono già state consegnate. | Apri l'ordine e controlla le righe. |
 | *E' gia' stato registrato un documento con lo stesso numero il &lt;data&gt;. Vuoi continuare?* | Contabilità: [Gestione Prima Nota](../contabilita/prima-nota.md) | Possibile registrazione doppia. | Controlla in elenco prima di continuare. |
 | *Elaborazione già in corso, lanciata da &lt;utente&gt;.* | Utility: [Elaborazioni e avvisi](../utility/elaborazioni-e-avvisi.md) | Lo sta facendo un collega. | Aspetta che finisca. |
 | *Elaborazione già in corso, lanciata da &lt;utente&gt;.* | Utility: [Ricalcolo](../utility/ricalcolo.md) | Un collega sta già facendo lo stesso lavoro. | Aspetta che finisca. |
@@ -221,7 +224,6 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *File di Interscambio non Valido!* | Trasferimenti: [Ricezione Dati](../trasferimenti/ricezione-dati.md) | Il file non è nel tracciato atteso, o è rovinato. | Fattelo rimandare. |
 | *Fir già annullato* | RENTRI: [Gestione FIR Emessi](../rentri/fir-emessi.md) | L'annullamento è già avvenuto | Emetti un nuovo formulario |
 | *Fir non trovato!* | RENTRI: [Gestione FIR Ricevuti](../rentri/fir-ricevuti.md) | Il numero non esiste sul portale | Ricontrollalo sul formulario |
-| *Formato assegno non definito!* | Scadenze: [Stampe dello scadenziario](../scadenze/stampe-scadenziario.md) | La stampa assegni non è disponibile. | Compila l'assegno a mano. |
 | *Formato foglio non valido: manca la colonna CODICE nell'intestazione.* | Archivi: [Gestione Listini di Vendita](../archivi/listini-vendita.md) | Manca il nome della colonna. | Aggiungi l'intestazione, o parti dal modello. |
 | *Formato non valido!* | RENTRI: [Gestione FIR Ricevuti](../rentri/fir-ricevuti.md) | Il numero non rispetta la forma richiesta | Riscrivilo con gli spazi |
 | *Fornitore non trovato.* | Archivi: [Analisi Fornitore](../archivi/analisi-fornitore.md), [Gestione Listini Fornitori](../archivi/listini-fornitori.md) | Il codice non esiste. | Usa la lente. |
@@ -338,9 +340,11 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Il file XML non e' una fattura elettronica.* | Magazzino: [Controllo Merci in Entrata](../magazzino/controllo-merci.md) | File sbagliato. | Scegli il file ricevuto dal Sistema di Interscambio. |
 | *Il File XML presenta errori, non è possibile inviarlo in conservazione* | RENTRI: [Conservazione Registro Cronologico](../rentri/conservazione-registro.md) | La validazione ha trovato errori | Correggi i movimenti, elimina il file e rigeneralo |
 | *Il filtro seleziona &lt;numero&gt; articoli: l'anteprima ne mostra i primi &lt;numero&gt;. L'applicazione senza conferma manuale li scriverebbe comunque tutti.* | Archivi: [Variazione Listini di Vendita](../archivi/varia-listini.md) | Gli articoli sono più di quelli che l'elenco può mostrare. | Restringi i filtri se vuoi vederli tutti. |
+| *Il filtro seleziona più di 2000 articoli: l'anteprima mostra i primi 2000 e si scrivono solo quelli. Restringa il filtro per variare gli altri.* | Archivi: [Variazione Provvigioni](../archivi/varia-provvigioni.md) | Gli articoli sono troppi per una volta. | Lavora per gruppi più piccoli. |
 | *Il filtro seleziona più di &lt;numero&gt; articoli: sono stati caricati i primi &lt;numero&gt;, restringa la selezione.* | Archivi: [Analisi Listino da Vendite/Esistenza](../archivi/analisi-listino.md) | Il limite è 500. | Restringi la selezione. |
 | *Il filtro seleziona più di &lt;numero&gt; articoli: sono stati caricati i primi &lt;numero&gt;, restringa la selezione.* | Archivi: [Gestione Listini di Vendita](../archivi/listini-vendita.md) | Il limite è 2000. | Restringi il filtro. |
 | *Il filtro seleziona più di &lt;numero&gt; articoli: sono stati caricati i primi &lt;numero&gt;, restringa la selezione.* | Archivi: [Modifica Articoli da Griglia](../archivi/articoli-modifica-griglia.md) | Il limite è 2000. | Lavora a gruppi. |
+| *Il filtro è cambiato: premi di nuovo «Anteprima».* | Archivi: [Variazione Provvigioni](../archivi/varia-provvigioni.md) | Hai cambiato filtro o listino: l'anteprima si è svuotata. | Premi **Anteprima**. |
 | *Il fir per cui è stata richiesta la vidimazione non può essere cancellato.* | RENTRI: [Gestione FIR Emessi](../rentri/fir-emessi.md) | Il numero è già stato chiesto | Usa **ANNULLA** |
 | *Il foglio non contiene nessuna riga da importare.* | Magazzino: [Importa Movimenti da Excel](../magazzino/importa-movimenti.md) | Ci sono solo le intestazioni. | Controlla di aver usato il primo foglio. |
 | *Il foglio è vuoto.* | Archivi: [Gestione Listini di Vendita](../archivi/listini-vendita.md) | Non hai incollato niente. | Incolla righe e intestazione. |
@@ -620,7 +624,6 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Indichi la descrizione.* | Archivi: [Gestione Listini Fornitori](../archivi/listini-fornitori.md) | Manca la descrizione. | Scrivila. |
 | *Indichi l’anno.* / *Indichi il foglio iniziale.* / *Indichi quanti fogli numerare.* | Contabilità: [Stampe Contabili](../contabilita/stampe-contabili.md) | Intestazione Fogli incompleta. | Compila il campo. |
 | *Indichi la variazione da applicare.* | Archivi: [Variazione Listini di Vendita](../archivi/varia-listini.md) | La variazione è zero. | Scrivila. |
-| *Indichi l'importo dell'assegno.* / *Indichi la data dell'assegno.* / *Indichi a chi va l'assegno (All'Ordine).* | Scadenze: [Stampe dello scadenziario](../scadenze/stampe-scadenziario.md) | Dati dell'assegno mancanti. | Compilali. |
 | *Indichi una data dell'esercizio &lt;anno&gt;.* | Inventario: [Stampe Letture e Articoli](../inventario/stampe.md) | La data è di un altro anno. | Correggila. |
 | *Indichi un listino di arrivo diverso da quello di partenza.* | Archivi: [Copia Listini](../archivi/copia-listini.md) | Manca il secondo, o sono uguali. | Scegline un altro. |
 | *Indirizzo e Città non impostati.* | Archivi: [Gestione Clienti](../archivi/clienti.md) | Hai premuto **Mappa** senza un indirizzo. | Compila **Indirizzo** e **Città**. |
@@ -746,6 +749,8 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *La nuova password e' uguale a quella attuale.* | Utenti: [Il mio profilo](../utenti/il-mio-profilo.md) | Hai scelto la stessa password. | Scegline un'altra. |
 | *La nuova password non rispetta ancora tutti i requisiti.* | Utenti: [Gestione Utenti](../utenti/utenti.md) | Servono da 8 a 30 caratteri, almeno una lettera e un numero, e le due password uguali. | Correggila. |
 | *La pagina non è in un contesto sicuro: la porta seriale si può usare solo da https:// o da http://localhost.* | Casse e bilance: [Bilance](../casse/bilance.md) | L'indirizzo di Facile Next non è protetto. | Usa l'indirizzo che comincia con `https://` o chiedi all'assistenza. |
+| *La partita IVA è già di &lt;codice&gt; - &lt;nome&gt;. Salvare lo stesso?* (anche *Il codice fiscale è*, *La partita IVA e il codice fiscale sono*) | Archivi: [Gestione Clienti](../archivi/clienti.md) | Un altro cliente ha gli stessi dati. | **Annulla** e usa la scheda esistente, oppure **Salva** se ne servono due. |
+| *La partita IVA è già di &lt;codice&gt; - &lt;nome&gt;. Salvare lo stesso?* (anche *Il codice fiscale è*, *La partita IVA e il codice fiscale sono*) | Archivi: [Gestione Fornitori](../archivi/fornitori.md) | Un altro fornitore ha gli stessi dati. | **Annulla** e usa la scheda esistente, oppure **Salva** se ne servono due. |
 | *La password attuale non e' corretta.* | Utenti: [Il mio profilo](../utenti/il-mio-profilo.md) | Password attuale sbagliata. | Riscrivila. Se l'hai dimenticata, chiedi a un amministratore una password temporanea. |
 | *La percentuale di sconto deve stare fra 0 e 100.* | Archivi: [Stampe clienti](../archivi/stampe-clienti.md) | **% Sconto** vuota o fuori misura. | Correggi la percentuale. |
 | *La procedura lavora su un cliente solo: indicare il cliente.* | Vendite: [Provvigioni](../vendite/provvigioni.md) | Manca il cliente. | Indicalo. |
@@ -771,6 +776,9 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *L'articolo &lt;codice&gt; è soggetto a tracciabilità ma non ha un Codice Minsan valido.* | Moduli di settore: [Gestione Farmaceutica](../settori/farmaceutica.md) | Riga ferma | Correggi l'articolo |
 | *L'articolo non ha una distinta base: non c'e' niente da impegnare.* | Magazzino: [Avanzamento Produzione](../magazzino/produzione.md) | Manca la distinta. | Creala in [Distinte](../magazzino/distinte.md). |
 | *L'Articolo selezionato ha raggiunto il Sottoscorta !* | Vendite: [Pos TouchScreen](../vendite/pos-touchscreen.md) | L'esistenza è sotto la scorta minima. | Avviso: puoi vendere, ma va riordinato. |
+| *L'articolo è già eliminato: vuoi cancellarlo definitivamente? L'operazione non si può annullare.* | Archivi: [Articoli](../archivi/articoli.md) | Hai premuto **Elimina** su un articolo in grigio. | Conferma solo se non serve più. |
+| *L'articolo è già stato eliminato: premi di nuovo Elimina per cancellarlo definitivamente.* | Archivi: [Articoli](../archivi/articoli.md) | Un collega lo ha eliminato mentre rispondevi. | Se vuoi cancellarlo del tutto, ripeti **Elimina**. |
+| *L'articolo è stato recuperato: non è più segnato come eliminato e non è stato cancellato.* | Archivi: [Articoli](../archivi/articoli.md) | Un collega lo ha recuperato mentre rispondevi. | Chiedigli se serve ancora. |
 | *La scadenza n. &lt;n&gt; risulta gia' pagata.* / *La scadenza n. &lt;n&gt; non esiste piu'.* | Scadenze: [Distinte Incasso e Distinte Pagamento](../scadenze/distinte.md) | Qualcun altro l'ha modificata. | Riscegli il cliente. |
 | *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Il movimento di Prima Nota già registrato non viene cancellato: va tolto a mano se serve.* | Scadenze: ["Scadenziario Clienti e Fornitori"](../scadenze/scadenziario.md) | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
 | *La soglia quantita' n. &lt;numero&gt; non supera la precedente* | Vendite: [Promozioni Sellout](../vendite/promozioni-sellout.md) | Le soglie non sono in ordine crescente. | Riordinale. |
@@ -790,6 +798,7 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Le notifiche di Windows sono bloccate nel browser per questo sito.* | Utility: [Chat](../utility/chat.md) | Le hai rifiutate in passato. | Riattivale nelle impostazioni del browser. |
 | *Le opzioni per l' emissione dei documenti con IVA Esclusa e con Sconti IVA Esclusa non possono essere impostate contemporaneamente.* | Archivi: [Ditte](../archivi/ditte.md) | Sono accese entrambe. | Lasciane una. |
 | *Le righe da estrarre sono &lt;numero&gt;. Potrebbe volerci parecchio tempo.* | Archivi: [Confronto Differenze Listini](../archivi/confronto-listini.md) | Le differenze sono molte. | **Solo le prime 5000**, **Estraile tutte** o **Annulla**. |
+| *Le righe mostrate sono del listino &lt;numero&gt;: rimetta quel listino, oppure prema Carica per leggere i prezzi del nuovo.* | Archivi: [Conferma Listini](../archivi/conferma-listini.md) | Hai cambiato **Listino** dopo **Carica**. | Premi **Carica**: i prezzi scritti e non salvati si perdono. |
 | *Le righe usano più di quattro aliquote IVA diverse: un documento ne può contenere al massimo quattro. Dividi la vendita in più documenti.* | Vendite: [Vendita al banco](../vendite/vendita-al-banco.md) | Hai premuto **Documenti** con cinque o più aliquote in riga. | Emetti due documenti, oppure fai lo scontrino. |
 | *L’esercizio della data di contabilizzazione risulta chiuso. Vuoi contabilizzare lo stesso?* | Scadenze: [Stampe dello scadenziario](../scadenze/stampe-scadenziario.md) | Esercizio chiuso. | Conferma solo se sei sicuro. |
 | *Lettura dello stato non riuscita.* | Utility: [Impostazioni WhatsApp](../utility/whatsapp.md) | Il servizio non risponde. | Riprova con **Aggiorna**; se si ripete, chiama l'assistenza. |
@@ -901,7 +910,7 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Nessuna quantità di prodotto inserita !* | Magazzino: [Fabbisogno di Produzione](../magazzino/fabbisogno-produzione.md) | La colonna **Q.tà da Produrre** è vuota. | Scrivi almeno una quantità. |
 | *Nessuna regola impostata: usa «Nuova».* | Archivi: [Calcolo Scorta Ottimale](../archivi/articoli-scorta-ottimale.md) | L'elenco è vuoto. | Crea la prima regola. |
 | *Nessuna RI.BA. corrisponde ai filtri: il file non è stato generato.* | Scadenze: [Stampe dello scadenziario](../scadenze/stampe-scadenziario.md) | Nessuna ricevuta. | Controlla i filtri. |
-| *Nessuna ricevuta trovata* | RENTRI: [Gestione Movimenti](../rentri/registro-movimenti.md) | Il portale non ha ancora la ricevuta | Riprova più tardi |
+| *Nessuna ricevuta trovata* | RENTRI: [Gestione Movimenti](../rentri/registro-movimenti.md) | Per quel movimento non c'è una ricevuta | Premi **Scarica Esiti** e riprova |
 | *Nessuna ricevuta trovata* | RENTRI: [Invio Massivo Rentri](../rentri/invio-massivo.md) | La ricevuta non è disponibile | Riprova dopo aver letto l'esito |
 | *Nessuna riga con un articolo in archivio.* | Archivi: [Gestione Listini Fornitori](../archivi/listini-fornitori.md) | La spunta nasconde tutto. | Spegni **Solo Articoli esistenti in archivio**. |
 | *Nessuna riga corrisponde al testo cercato.* | Archivi: [Assortimento Depositi](../archivi/articoli-assortimento.md) | **Trova** non ha risultati. | Cambia testo. |
@@ -919,6 +928,7 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Nessun articolo da trasferire alle bilance.* | Casse e bilance: [Bilance](../casse/bilance.md) | Nessun articolo ha PLU e bancone validi. | Compila **Num. PLU** e **Bancone** nella scheda dell'articolo. |
 | *Nessun articolo del filtro ha esistenza nel deposito.* | Utility: [Stampa Etichette](../utility/stampa-etichette.md) | Nessuna giacenza positiva. | Cambia deposito o allarga il filtro. |
 | *Nessun articolo del filtro ha una riga sul listino &lt;listino&gt;: non c'è niente da variare.* | Archivi: [Variazione Sconti](../archivi/varia-sconti.md) | Gli articoli non hanno un prezzo su quel listino. | Crea prima i prezzi con [Varia Listini](../archivi/varia-listini.md). |
+| *Nessun articolo del filtro ha una riga sul listino &lt;numero&gt;: non c'è niente da variare.* | Archivi: [Variazione Provvigioni](../archivi/varia-provvigioni.md) | Il filtro è troppo stretto o gli articoli non hanno prezzo su quel listino. | Cambia filtro o listino. |
 | *Nessun articolo e' collegato a tutte le tassonomie spuntate.* | Archivi: [Tassonomie](../archivi/tassonomie.md) | Nessun articolo sta in tutte le voci. | Togli qualche spunta. |
 | *Nessun articolo ha il flag variazioni acceso.* | Casse e bilance: [Flag Variazioni Articoli](../casse/flag-variazioni-articoli.md) | Non ci sono articoli in attesa. | Nessuna azione. |
 | *Nessun articolo in griglia: usare "Seleziona articoli".* | Archivi: [Assortimento Depositi](../archivi/articoli-assortimento.md) | La tabella è vuota. | Scegli gli articoli. |
@@ -1063,7 +1073,7 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Non è possibile eliminare il record.* | Archivi: [Agenti](../archivi/agenti.md) | L'agente è assegnato a clienti, documenti, movimenti, scadenze o provvigioni. | Lascialo in archivio. |
 | *Non è possibile eliminare il record.* | Archivi: [Aliquote Iva](../archivi/aliquote-iva.md) | Il codice è già stato usato. | Lascialo in archivio. |
 | *Non è possibile eliminare il record.* | Archivi: [Altre tabelle](../archivi/altre-tabelle.md) | La voce è già usata. | Lasciala in archivio. |
-| *Non è possibile eliminare il record.* | Archivi: [Articoli](../archivi/articoli.md) | L'articolo è usato in movimenti o documenti. | Aprilo e segnalo **Non più Ordinabile** o **Fuori Assortimento**. |
+| *Non è possibile eliminare il record.* | Archivi: [Articoli](../archivi/articoli.md) | L'articolo in grigio è usato in movimenti o documenti. | Lascialo segnato come eliminato. |
 | *Non è possibile eliminare il record.* | Archivi: [Banche](../archivi/banche.md) | La banca è usata da clienti, fornitori, scadenze o documenti. | Lasciala in archivio. |
 | *Non è possibile eliminare il record.* | Archivi: [Buoni Pasto / Celiachia](../archivi/buoni-pasto.md) | Ci sono scontrini pagati con i buoni di questo gestore. | Lascialo in archivio. |
 | *Non è possibile eliminare il record.* | Archivi: [Capi Area](../archivi/capi-area.md) | Il capo area è collegato ad agenti o a provvigioni. | Lascialo in archivio, oppure togli prima il collegamento dagli agenti. |
@@ -1114,6 +1124,7 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Operazione non consentita per lo stato dell'Ordine!* | Ordini: [Ordini clienti](../ordini/ordini-clienti.md) | Si scompone solo un ordine **SALVATO**. | Scomponilo prima di stamparlo. |
 | *Operazione non consentita su Ordine parzialmente evaso!* | Ordini: [Ordini clienti](../ordini/ordini-clienti.md) | Vuoi cambiare i prezzi di un ordine già consegnato in parte. | Correggi i prezzi sul documento. |
 | *Ordine N. &lt;numero&gt;: non risulta piu' evaso, non cancellato.* | Vendite: [Gestione dei documenti](../vendite/gestione-documenti.md) | L'ordine è cambiato nel frattempo. | Premi **Aggiorna** e controllalo. |
+| *Ordini evasi in parte e non frazionabili, esclusi dall'elenco: &lt;numeri&gt;* | Vendite: [Emissione fatture](../vendite/emissione-fatture.md) | Il cliente non accetta consegne parziali: il resto di quegli ordini non è più atteso. | Se la merce va comunque consegnata, registra un ordine nuovo. |
 | *Partita Iva/Codice fiscale della fattura non corrispondenti a quelli della ditta. Vuoi continuare?* | Magazzino: [Controllo Merci in Entrata](../magazzino/controllo-merci.md) | Il file è di un'altra azienda. | Scegli il file giusto. |
 | *Partita Iva Ditta non impostata!* / *Codice Abilitazione Invio Fatture Elettroniche non impostato!* | Vendite: [Cruscotto fatture elettroniche](../vendite/cruscotto-fatture.md) | Ditta incompleta. | Completa la [ditta](../archivi/ditte.md). |
 | *PARTITA IVA DUPLICATA CON &lt;tipo&gt; &lt;codice&gt; - RIGO &lt;numero&gt;* | Contabilità: [Elenco Clienti e Fornitori](../contabilita/elenco-clienti-fornitori.md) | Due anagrafiche con la stessa partita IVA. | Controlla quale è giusta. |
@@ -1130,6 +1141,7 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Per IPSOA e PROFIS si esporta il solo Registro Vendite.* | Contabilità: [Esportazione Movimenti](../contabilita/esportazione-movimenti.md) | Altri registri spuntati. | Lascia solo **Registro Vendite**. |
 | *Per questo Articolo deve essere indicato il Lotto!* | Vendite: [Pos TouchScreen](../vendite/pos-touchscreen.md) | L'articolo è gestito a lotti. | Indica il lotto. |
 | *Per questo Articolo non e' stato Impostato il Reparto Cassa!* | Vendite: [Pos TouchScreen](../vendite/pos-touchscreen.md) | Manca il reparto di cassa. | Completa l'articolo o la sua aliquota IVA. |
+| *Premi prima «Anteprima»: si variano solo gli articoli mostrati.* | Archivi: [Variazione Provvigioni](../archivi/varia-provvigioni.md) | Hai premuto **Applica** senza anteprima. | Premi **Anteprima**, controlla e riprova. |
 | *Primo esito = 0* | Vendite: [Promozioni Sellout](../vendite/promozioni-sellout.md) | La prima soglia non dà nessun vantaggio. | Scrivi lo sconto, o conferma se è voluto. |
 | *Problema su contabilita' analitica alla riga n. &lt;numero&gt;* | Contabilità: [Gestione Prima Nota](../contabilita/prima-nota.md) | Ripartizione su centri di costo o commesse non valida. | Riapri il dettaglio della riga. |
 | *Produttore non indicato o non valido* / *Luogo di produzione non indicato.* / *Trasportatore non indicato o non valido* / *Destinatario non indicato o non valido* | RENTRI: [Gestione Movimenti](../rentri/registro-movimenti.md) | Manca un soggetto richiesto dalla causale | Completa **Generale** |
@@ -1273,7 +1285,6 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Vuoi eliminare il formulario selezionato? L'operazione non si può annullare.* | RENTRI: [Gestione FIR Emessi](../rentri/fir-emessi.md), [Gestione FIR Ricevuti](../rentri/fir-ricevuti.md) | Conferma di **Elimina** nell'elenco | **Elimina** cancella il formulario, **Annulla** lo lascia dov'è |
 | *Vuoi eliminare il movimento &lt;anno/numero&gt; ?* | Magazzino: [Movimenti di Magazzino](../magazzino/movimenti.md) | Hai premuto **Elimina**. | Conferma: l'esistenza torna com'era. |
 | *Vuoi eliminare il movimento selezionato? L'operazione non si può annullare.* | RENTRI: [Gestione Movimenti](../rentri/registro-movimenti.md) | Conferma di **Elimina** | **Elimina** cancella il movimento, **Annulla** lo lascia dov'è |
-| *Vuoi eliminare il record selezionato? L'operazione non si può annullare.* | Archivi: [Articoli](../archivi/articoli.md) | Hai premuto **Elimina**. | Conferma solo se l'articolo non serve più. |
 | *Vuoi eliminare il record selezionato? L'operazione non si può annullare.* | Vendite: [Gestione dei documenti](../vendite/gestione-documenti.md) | Conferma dell'eliminazione. | **Elimina** o **Annulla**. |
 | *Vuoi eliminare la copia selezionata dal portale RENTRI? L'operazione non si può annullare.* | RENTRI: [Copie dei FIR cartacei](../rentri/copie-fir-cartaceo.md) | Conferma di **Elimina** in **Copie Caricate** | **Elimina** toglie la copia dal portale, **Annulla** la lascia |
 | *Vuoi eliminare la fattura &lt;numero&gt; dall'archivio?* | Contabilità: [Fatture Elettroniche Attive](../contabilita/fatture-elettroniche-attive.md), [Fatture Elettroniche Passive](../contabilita/fatture-elettroniche-passive.md) | Conferma di cancellazione. | Conferma solo se sei sicuro. |
@@ -1282,6 +1293,7 @@ Aggiornato al 2026-12-25 — **1280 messaggi**.
 | *Vuoi eliminare l'allegato selezionato?* | RENTRI: [Gestione FIR Emessi](../rentri/fir-emessi.md), [Gestione FIR Ricevuti](../rentri/fir-ricevuti.md) | Conferma di **Elimina** in **Allegati FIR** | **Elimina** toglie l'allegato, **Annulla** lo lascia |
 | *Vuoi eliminare la registrazione n. &lt;numero&gt;?* | Contabilità: [Gestione Prima Nota](../contabilita/prima-nota.md) | Conferma di cancellazione dalla scheda. | Conferma solo se sei sicuro. |
 | *Vuoi eliminare l'articolo?* | Archivi: [Scheda dell'articolo](../archivi/articolo-scheda.md) | Hai premuto **Elimina** su un articolo attivo. | Conferma: potrai recuperarlo. |
+| *Vuoi eliminare l'articolo? Resta in elenco, in grigio, e puoi recuperarlo dalla sua scheda.* | Archivi: [Articoli](../archivi/articoli.md) | Hai premuto **Elimina** su un articolo attivo. | Conferma: potrai recuperarlo. |
 | *Vuoi eliminare la scadenza n. &lt;numero&gt;?* | Scadenze: ["Scadenziario Clienti e Fornitori"](../scadenze/scadenziario.md) | Conferma di cancellazione. | Conferma solo se sei sicuro. |
 | *Vuoi eliminare "&lt;voce&gt;"?* | Archivi: [Tassonomie](../archivi/tassonomie.md) | Hai premuto **Elimina**. | Conferma: il messaggio dice quanti collegamenti si perdono. |
 | *Vuoi eliminare questa immagine?* | Archivi: [Magazzino, documenti e contenuti dell'articolo](../archivi/articolo-linguette.md) | Stai togliendo una foto. | Conferma. |

@@ -18,13 +18,12 @@ Da quest'area tieni il registro dei rifiuti, prepari i formulari che li accompag
 
 ## A cosa serve
 
-Il menu compare solo con la **licenza RENTRI**. Tre parole tornano in tutte le pagine:
+Il menu compare solo con la **licenza RENTRI**. Quattro termini tornano in tutte le pagine:
 
-- **RENTRI** è il portale pubblico che riceve i movimenti dei rifiuti e i formulari. Facile Next gli invia i dati e ne legge gli esiti.
+- **RENTRI**, Registro Elettronico Nazionale per la Tracciabilità dei Rifiuti, è il portale pubblico che riceve i movimenti dei rifiuti e i formulari. Facile Next gli invia i dati e ne legge gli esiti.
 - **Registro di carico e scarico** è l'elenco numerato dei movimenti: un **carico** quando il rifiuto entra o viene prodotto, uno **scarico** quando esce o viene lavorato. Un'azienda può avere più registri.
-- **FIR** è il formulario che accompagna il rifiuto durante il trasporto: dice chi lo produce, chi lo trasporta, chi lo riceve, che rifiuto è e quanto ne viaggia. Può essere **cartaceo** (si compila, si vidima e si stampa) o **digitale** (si compila e si firma sul portale).
-
-<!-- DA VERIFICARE: come vanno sciolte per esteso le sigle RENTRI, FIR ed EER nel manuale? Né il codice né facile-docs le riportano. -->
+- **FIR**, Formulario di Identificazione del Rifiuto, è il documento che accompagna il rifiuto durante il trasporto: dice chi lo produce, chi lo trasporta, chi lo riceve, che rifiuto è e quanto ne viaggia. Può essere **cartaceo** (si compila, si vidima e si stampa) o **digitale** (si compila e si firma sul portale).
+- **EER**, Elenco Europeo dei Rifiuti, è la classificazione da cui si prende il codice di ogni rifiuto.
 
 **Vidimare** un formulario vuol dire farsi assegnare dal portale il numero ufficiale, preso da un **blocco**, cioè da una serie di numeri intestata all'azienda.
 

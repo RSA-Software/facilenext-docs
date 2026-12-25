@@ -126,9 +126,9 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 
 ## Note
 
-!!! info "Caselle che oggi non hanno effetto"
+!!! info "Caselle che valgono solo per Facile per Windows"
 
-    Puoi accenderle e salvarle, ma Facile Next non le controlla ancora: **Disabilita Rapporti e Azzeramenti Cassa**, **Disabilita Stampe (POS)**, **Disabilita Stampa Preconti**, **Disabilita Consultazione Prezzi Acquisto**, **Abilita Sblocco Documenti** e quelle del riquadro **Widget della Dashboard**. Non contarci per limitare un utente: usa i [permessi](permessi.md).
+    Accanto si legge **solo Facile per Windows**: si salvano, ma in Facile Next non limitano nulla. Sono **Disabilita Rapporti e Azzeramenti Cassa**, **Disabilita Stampe (POS)**, **Disabilita Stampa Preconti**, **Disabilita Consultazione Prezzi Acquisto**, **Abilita Sblocco Documenti** e quelle del riquadro **Widget della Dashboard**. **Abilita Blocco Cancellazioni Dati** in Facile Next vale solo per la chiusura dei lotti. Non contarci per limitare un utente: usa i [permessi](permessi.md).
 
 - Per sicurezza la password di un altro utente non si vede e non si scrive.
 - Il riquadro **Autenticazione a due fattori** compare solo se l'installazione la prevede.

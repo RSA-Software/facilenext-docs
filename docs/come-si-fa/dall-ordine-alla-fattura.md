@@ -74,7 +74,7 @@ Fatturazione Differita**; ognuno passa allo stato **FATTURATO**.
 ## Se gli ordini da fatturare sono molti
 
 **Ordini ▸ Ordini Clienti ▸ Fatturazione da Ordini** funziona allo stesso modo, partendo dagli ordini confermati del periodo: li cerchi, li
-spunti e premi **Emetti Fatture**. Anche qui le fatture nascono già confermate e scaricano il magazzino.
+spunti e premi **Emetti Fatture**. Degli ordini già consegnati in parte entra solo il resto, se l'ordine è **Frazionabile**. Anche qui le fatture nascono già confermate e scaricano il magazzino.
 
 ## Controllo finale
 

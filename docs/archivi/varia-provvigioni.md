@@ -44,8 +44,8 @@ In alto filtri, listino e percentuale; sotto, l'anteprima con le provvigioni att
 
 | Comando | Effetto |
 |---|---|
-| **Anteprima** | Mostra gli articoli e le provvigioni di oggi. |
-| **Applica** | Scrive la nuova provvigione. |
+| **Anteprima** | Mostra gli articoli e le provvigioni di oggi, al massimo 2000. |
+| **Applica** | Scrive la nuova provvigione sugli articoli mostrati in anteprima. |
 | **Azzera** | Svuota i criteri. |
 
 ## Come si fa
@@ -54,14 +54,18 @@ In alto filtri, listino e percentuale; sotto, l'anteprima con le provvigioni att
 
 1. Scegli filtri e **Listino**.
 2. Scrivi la percentuale in **Vendite normali**.
-3. Premi **Anteprima** e guarda le provvigioni attuali.
-4. Premi **Applica** e conferma: un messaggio dice quanti articoli sono cambiati.
+3. Premi **Anteprima** e controlla gli articoli: cambieranno solo quelli.
+4. Premi **Applica** e conferma: un messaggio dice quanti listini sono stati aggiornati e l'anteprima mostra le provvigioni nuove.
 
 ## Controlli e messaggi
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *Indichi il listino su cui variare le provvigioni.* | Manca il listino. | Sceglilo. |
+| *Premi prima «Anteprima»: si variano solo gli articoli mostrati.* | Hai premuto **Applica** senza anteprima. | Premi **Anteprima**, controlla e riprova. |
+| *Il filtro è cambiato: premi di nuovo «Anteprima».* | Hai cambiato filtro o listino: l'anteprima si è svuotata. | Premi **Anteprima**. |
+| *Nessun articolo del filtro ha una riga sul listino &lt;numero&gt;: non c'è niente da variare.* | Il filtro è troppo stretto o gli articoli non hanno prezzo su quel listino. | Cambia filtro o listino. |
+| *Il filtro seleziona più di 2000 articoli: l'anteprima mostra i primi 2000 e si scrivono solo quelli. Restringa il filtro per variare gli altri.* | Gli articoli sono troppi per una volta. | Lavora per gruppi più piccoli. |
 | *Confermi la variazione delle provvigioni?* | Stai per scrivere. | Conferma. |
 | *Sugli stessi articoli le provvigioni di &lt;elenco&gt; verranno azzerate.* | Fa parte della domanda di conferma. | **Annulla** se usi quelle provvigioni. |
 

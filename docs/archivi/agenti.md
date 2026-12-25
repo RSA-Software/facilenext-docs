@@ -52,7 +52,7 @@ Esempio: a un agente riconosci percentuali diverse secondo il cliente. Scegli *S
 | **Capo Area**, **Zona** | A chi risponde e dove lavora. |
 | **Provvigioni da** | Da dove si prende la percentuale: vedi la tabella sotto. |
 | **% Agente senza tabella**, **% Capo area senza tabella** | Solo con *Tabella provvigioni*: le percentuali per gli articoli che non hanno una tabella. |
-| **Calcola maturato al saldo** | La provvigione matura solo quando il documento è incassato per intero. |
+| **Calcola maturato al saldo** | La provvigione matura solo quando sono pagate tutte le scadenze del documento. |
 | **Escludi da ricezione ordini** | Salta l'agente quando si ricevono gli ordini dalle app. |
 | **Scaglioni Provvigioni** | Quindici percentuali numerate, usate dalle due regole a scaglione. |
 
@@ -85,7 +85,14 @@ Sono valori scritti a mano: il programma non li ricalcola.
 
 I totali del periodo sono in fondo alla schermata.
 
-<!-- DA VERIFICARE: calcolo della Provvig. Maturata sui documenti con più rate (vedi difetti): completare la descrizione dopo la correzione. -->
+### Come matura la provvigione
+
+La **Provvig. Maturata** dipende da quanto il cliente ha pagato, sul totale delle scadenze del documento, pagate e da pagare.
+
+- **Senza Calcola maturato al saldo** ogni incasso matura la sua quota. Una fattura con 90,00 di provvigione e tre rate uguali ne matura 30,00 a ogni rata incassata. Se la divisione non è esatta, i centesimi si compensano fra una rata e l'altra: la somma delle quote dà sempre la provvigione intera.
+- **Con Calcola maturato al saldo** la provvigione matura tutta insieme, nel mese in cui il cliente paga l'ultima scadenza. Finché ne resta aperta una, il documento non compare.
+
+Un incasso parziale matura in proporzione all'importo pagato. Una nota di credito matura con lo stesso calcolo, in negativo. Gli scontrini già saldati maturano per intero nel mese di emissione.
 
 ## Pulsanti e comandi
 

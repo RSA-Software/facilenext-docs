@@ -72,7 +72,7 @@ Gli stati esteri, per clienti e fornitori non italiani.
 | **Codice ISO**, **Codice UNICO** | Codici numerici per le comunicazioni fiscali. |
 | **Nazione UE** | Il paese è nell'Unione europea. |
 | **Fiscalità Privilegiata** | Il paese ha un regime fiscale agevolato. |
-| **Non Attiva** | Segna la nazione come non più in uso. |
+| **Non Attiva** | Segna la nazione come non più in uso. Vale solo per Facile per Windows: in Facile Next la nazione resta negli elenchi. |
 
 Questa tabella non ha la stampa.
 

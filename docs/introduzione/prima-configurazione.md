@@ -8,9 +8,8 @@ description: Che cosa compilare, e in che ordine, prima di emettere il primo doc
 Ogni archivio si appoggia a quelli compilati prima: un cliente vuole il pagamento, un articolo vuole l'aliquota IVA e il
 conto dei ricavi, una fattura vuole tutti e due. Se segui l'ordine di questa pagina non devi tornare indietro.
 
-Una parte delle tabelle può essere già compilata: in quel caso controllala soltanto.
-
-<!-- DA VERIFICARE: quali tabelle trova già compilate un cliente nuovo (piano dei conti, causali, aliquote IVA, pagamenti)? -->
+Le tabelle di base sono già pronte: piano dei conti, causali contabili e di magazzino, aliquote IVA e pagamenti. Controllale e
+aggiungi le voci che ti servono.
 
 | Passo | Dove | Che cosa ottieni |
 | --- | --- | --- |

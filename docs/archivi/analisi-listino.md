@@ -48,10 +48,10 @@ In alto **Depositi, listino e periodo**. L'imbuto apre la selezione degli artico
 | Elemento | Descrizione |
 |---|---|
 | **Esistenza**, **Scorta Minima**, **Scorta Massima** | Si possono scrivere. |
-| **Valore** | L'esistenza al costo. |
+| **Valore** | L'esistenza per l'ultimo costo, senza IVA. |
 | **Q.tà Venduta**, **Val. Venduto**, **Margine** | Del periodo, divisi fra vendite in promozione, fuori promozione e totale. |
 | **Q.tà Ordinata Fornitore**, **Data Ult. Ordine** | Gli ordini a fornitore. |
-| **Q.tà Ult. Carico**, **Data Ult. Carico**, **Fornitore Ult. Carico** | Un carico del periodo. |
+| **Q.tà Ult. Carico**, **Data Ult. Carico**, **Fornitore Ult. Carico** | Il carico da fornitore più recente del periodo. |
 | **Assortimento** | Se il deposito tiene l'articolo. Si può cambiare. |
 | **Giorni dall'ultima Vendita** | Da quanto non si vende. |
 
@@ -119,7 +119,7 @@ Per togliere la promozione scrivi zero.
 
 - **Nuovo Prezzo** azzera i sette sconti dell'articolo. Se l'articolo è in un gruppo mix, cambia il prezzo di tutto il gruppo senza chiedere.
 - Cambiare il periodo svuota la griglia: carica di nuovo gli articoli.
-- **Data Ult. Carico** riporta il primo carico da fornitore trovato nel periodo, non il più recente.
+- **Data Ult. Carico** guarda solo il periodo scelto: se nel periodo non ci sono carichi da fornitore, resta vuota.
 
 ## Vedi anche
 

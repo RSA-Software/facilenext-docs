@@ -207,11 +207,13 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 - Se manca il **Codice** o la **Ragione Sociale 1**, **Salva** non mostra messaggi: porta il cursore sul campo.
 - Codice e anno non si cambiano dopo il primo salvataggio.
 
-!!! info "Voci che oggi non hanno effetto"
+!!! info "Voci che valgono solo per Facile per Windows"
 
-    Queste voci si possono compilare e salvare, ma nessuna funzione di Facile Next le usa ancora: **IVA per cassa** con le sue date, **Formato Codice** con **Prefisso**, **Cifre** e **Suffisso**, le sezioni **E-Commerce**, **Rivendita Tabacchi** e **Parametri Ristorazione**, **Abilita Emissione Buoni Sconto**, **Deposito CE.DI.** e, nella sezione **Bolli - Spese**, gli scaglioni delle RI.BA. e delle tratte.
+    Queste voci si compilano e si salvano, ma valgono solo per il programma Facile per Windows, che lavora sullo stesso archivio; in Facile Next non cambiano nulla e accanto si legge **solo Facile per Windows**: **IVA per cassa** con le sue date, **Formato Codice** con **Prefisso**, **Cifre** e **Suffisso**, le sezioni **E-Commerce** e **Rivendita Tabacchi**, **Abilita Emissione Buoni Sconto**, **Deposito CE.DI.** e, nella sezione **Bolli - Spese**, gli scaglioni. Nella sezione **Impostazioni Protette** sono **Documenti di Vendita con Autorizzazione**, **Invio Automatico Fatture**, **Abilita Movimentazione Ordini**, **Filtra Dati Agente**, **Forza Incassi Agente** e **Calcolo Automatico Colli da Quantità per Confezione**.
 
-<!-- DA VERIFICARE: come passa un cliente solo web a lavorare su un'altra ditta o su un altro anno? Nella schermata Ditte non c'è un comando. -->
+!!! info "Lavorare su un'altra ditta o su un altro anno"
+
+    Da questa schermata non si cambia la ditta o l'anno su cui lavora il programma: lo fa l'assistenza RSA, nella configurazione del servizio.
 
 ## Vedi anche
 
