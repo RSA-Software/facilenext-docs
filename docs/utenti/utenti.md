@@ -46,7 +46,7 @@ L'elenco mostra **Codice**, **Descrizione**, **Username** ed **Email**. La sched
 | **Gruppi Utente** | Spunta i gruppi: ogni casella si salva subito. |
 | **Impostazioni per Invio Email** | La casella di posta personale dell'utente e la **Firma Email**. |
 | **Depositi abilitati** | I depositi fra cui l'utente sceglie nel menu del proprio nome, in alto. |
-| **Firma Digitale e RENTRI** | Le credenziali per la firma e per il registro elettronico dei rifiuti. |
+| **Firma Digitale e RENTRI** | Per ora non serve compilarlo: quello che scrivi non viene salvato. |
 
 ### Le abilitazioni
 
@@ -91,7 +91,7 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 | Chiunque, sulla propria scheda | **Nome**, **Email**, password, **Impostazioni per Invio Email**, **Firma Email**, **Logo**, **Registro** e **Mostra Record**. |
 | Chi ha **Modifica** su *GESTIONE UTENTI* nei [permessi](permessi.md) | La scheda, la password e la firma degli altri, ma solo di chi **non** può più di lui. |
 
-- **Sulla propria scheda** non si cambiano le abilitazioni, **Deposito**, **Sezione**, **Operatore**, **Agente**, i **Depositi abilitati** e i dati del riquadro **Firma Digitale e RENTRI**: li cambia un amministratore.
+- **Sulla propria scheda** non si cambiano le abilitazioni, **Deposito**, **Sezione**, **Operatore**, **Agente** e i **Depositi abilitati**: li cambia un amministratore.
 - **Gli amministratori**, compreso chi ha **Privilegi Amministratore**, li modifica solo un amministratore. Vale anche per i loro gruppi.
 - **«Non può più di te»** vuol dire che hai anche tu tutti i suoi permessi e queste sue abilitazioni: **Abilita Movimentazione Cassa dopo Chiusure**, **Abilita Sblocco Documenti**, **Può inviare PEC**, **Può fissare i messaggi nella chat Tutti**, **Abilita download Stati Fatture Attive** e **Abilita download Fatture Passive**.
 - **Abilita Blocco Cancellazioni Dati** è un divieto e conta al contrario: se tu ce l'hai, modifichi solo chi ce l'ha.
@@ -144,7 +144,7 @@ Chi crea un utente può mandargli la password nei dieci minuti successivi anche 
 | *&lt;nome&gt; dovrà inquadrare un nuovo codice QR al prossimo accesso. Continuare?* | Conferma di **Azzera due fattori**. | **Azzera** o **Annulla**. |
 | *Solo un amministratore puo' azzerare il secondo fattore* / *Solo un amministratore gestisce i filtri dei dati degli utenti* | Non sei amministratore. | Chiedi a chi lo è. |
 | *Si può allegare solo un file .rtf.* | Firma in un altro formato. | Salvala in formato .rtf. |
-| *L'ID credenziali RENTRI deve essere di 9 caratteri.* | Lunghezza errata. | Correggilo o lascialo vuoto. |
+| *L'ID credenziali RENTRI deve essere di 9 caratteri.* | Hai scritto un **ID Credenziali** di lunghezza diversa. | Lascialo vuoto: il campo non viene salvato. |
 | *E' stato raggiunto il massimo numero di utenti* | La licenza non ne permette altri. | Contatta l'assistenza. |
 | *Non è possibile eliminare il record.* | Stai eliminando il primo utente, quello principale. | Non è consentito. |
 
@@ -158,6 +158,7 @@ Chi crea un utente può mandargli la password nei dieci minuti successivi anche 
 
     Accanto si legge **solo Facile per Windows**: si salvano, ma in Facile Next non limitano nulla. Sono **Disabilita Rapporti e Azzeramenti Cassa**, **Disabilita Stampe (POS)**, **Disabilita Stampa Preconti**, **Disabilita Consultazione Prezzi Acquisto**, **Abilita Sblocco Documenti** e quelle del riquadro **Widget della Dashboard**. **Abilita Blocco Cancellazioni Dati** in Facile Next vale solo per la chiusura dei lotti. Non contarci per limitare un utente: usa i [permessi](permessi.md). **Abilita Sblocco Documenti** e **Abilita Blocco Cancellazioni Dati** contano però per stabilire chi può modificare chi.
 
+- Il riquadro **Firma Digitale e RENTRI** oggi non ha effetto: né **Codice Fiscale**, né **ID Credenziali**, né i campi **Token** vengono registrati, chiunque li scriva. Per firmare i [formulari digitali](../rentri/fir-digitale.md) non servono.
 - Per sicurezza la password di un altro utente non si vede e non si scrive.
 - Il riquadro **Autenticazione a due fattori** compare solo se l'installazione la prevede.
 - Le modifiche a gruppi e permessi valgono dal prossimo accesso dell'utente.

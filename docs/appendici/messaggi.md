@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-26 — **1296 messaggi**.
+Aggiornato al 2026-12-26 — **1295 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -94,7 +94,6 @@ Aggiornato al 2026-12-26 — **1296 messaggi**.
 | *Codice Fiscale Dichiarante obbligatorio per i contribuenti diversi dalle persone fisiche!* | Contabilità: [Comunicazione Trimestrale Operaz. IVA](../contabilita/comunicazione-trimestrale-iva.md) | La ditta è una società. | Indica il codice fiscale di chi firma. |
 | *CODICE FISCALE DUPLICATO CON &lt;tipo&gt; &lt;codice&gt; - RIGO &lt;numero&gt;* | Contabilità: [Elenco Clienti e Fornitori](../contabilita/elenco-clienti-fornitori.md) | Stesso codice fiscale. | Controlla quale è giusta. |
 | *Codice Fiscale non valido!* | Vendite: [Scontrini](../vendite/scontrini.md) | Il codice è scritto male. | Correggilo. |
-| *Codice fiscale non valido* / *Host non valido* / *La lunghezza del PIN non è valida* | RENTRI: [Gestione FIR Digitale](../rentri/fir-digitale.md) | Dati di firma mancanti o sbagliati | Correggili nella scheda dell'[utente](../utenti/utenti.md) |
 | *Codice Fiscale non Valido ! Vuoi Continuare ?* | Contabilità: [Cointestatari Fatture](../contabilita/cointestatari-fatture.md) | Il codice fiscale non supera il controllo. | **Annulla** e correggilo; **Continua** solo se è giusto. |
 | *Codice Fiscale non Valido ! Vuoi Continuare ?* | Contabilità: [Dettagli Corrispettivi](../contabilita/dettagli-corrispettivi.md) | Il codice fiscale non supera il controllo. | **Correggi**; **Continua** solo se è giusto. |
 | *Codice Fiscale Società obbligatorio in presenza di Codice carica pari a 9!* | Contabilità: [Comunicazione Trimestrale Operaz. IVA](../contabilita/comunicazione-trimestrale-iva.md) | Carica 9 senza società. | Compila **Cod. Fisc. Società**. |
@@ -805,7 +804,7 @@ Aggiornato al 2026-12-26 — **1296 messaggi**.
 | *Lettura dello stato non riuscita.* | Utility: [Impostazioni WhatsApp](../utility/whatsapp.md) | Il servizio non risponde. | Riprova con **Aggiorna**; se si ripete, chiama l'assistenza. |
 | *Le ubicazioni scritte valgono per il deposito &lt;numero&gt; e non sono ancora salvate. Salvare le modifiche e poi cambiare deposito?* | Archivi: [Modifica Articoli da Griglia](../archivi/articoli-modifica-griglia.md) | Hai cambiato **Deposito** con ubicazioni ancora da salvare. | **Salva e cambia** le registra sul deposito giusto; **Annulla** torna al deposito di prima. |
 | *L'IBAN non supera il controllo del carattere di verifica: potrebbe esserci un errore di battitura. Vuoi salvare lo stesso?* | Archivi: [Banche](../archivi/banche.md) | L'IBAN contiene quasi certamente un errore. | Premi **Correggi** e confrontalo con quello della banca. **Salva** lo registra com'è. |
-| *L'ID credenziali RENTRI deve essere di 9 caratteri.* | Utenti: [Gestione Utenti](../utenti/utenti.md) | Lunghezza errata. | Correggilo o lascialo vuoto. |
+| *L'ID credenziali RENTRI deve essere di 9 caratteri.* | Utenti: [Gestione Utenti](../utenti/utenti.md) | Hai scritto un **ID Credenziali** di lunghezza diversa. | Lascialo vuoto: il campo non viene salvato. |
 | *L'importo deve avere lo stesso segno dell'imponibile della fattura.* | Archivi: [Commesse di contabilità analitica](../archivi/commesse.md) | Importo positivo su una nota di credito, o il contrario. | Usa il segno del documento. |
 | *L'importo incassato non copre il totale dello scontrino.* | Vendite: [Vendita al banco](../vendite/vendita-al-banco.md) | I pagamenti sono inferiori al totale. | Completa gli importi. |
 | *L'importo indicato è superiore al totale delle scadenze!* | Scadenze: [Distinte Incasso e Distinte Pagamento](../scadenze/distinte.md) | Avanza del denaro dopo la distribuzione. | Controlla l'importo. |
@@ -844,7 +843,7 @@ Aggiornato al 2026-12-26 — **1296 messaggi**.
 | *&lt;numero&gt; variazioni apportate, &lt;numero&gt; non sono state apportate.* | Archivi: [Apporta Variazioni](../archivi/apporta-variazioni.md) | Alcune sono state rifiutate. | Leggi il motivo in **Variazioni non apportate**. |
 | *&lt;numero&gt; variazioni di listino cancellate.* | Archivi: [Cancellazione Variazioni Listini](../archivi/cancella-variazioni.md) | L'operazione è riuscita. | Niente. |
 | *&lt;voce&gt;: indicare il conto.* / *&lt;voce&gt;: indicare il sottoconto.* | Vendite: [Contabilizza e controllo](../vendite/contabilizza.md) | Imputazione incompleta. | Completa la riga. |
-| *L'utente non ha credenziali associate.* | RENTRI: [Gestione FIR Digitale](../rentri/fir-digitale.md) | Manca **ID Credenziali** | Compilalo nella scheda dell'utente |
+| *L'utente non ha credenziali associate.* | RENTRI: [Gestione FIR Digitale](../rentri/fir-digitale.md) | In **FIRMA CON CREDENZIALI** hai premuto **Firma** senza scegliere la persona | Sceglila. Se l'elenco è vuoto, sul portale RENTRI non ci sono credenziali valide per la tua azienda |
 | *Manca Causale Magazzino* / *Manca Causale Contabile* | Vendite: [Scheda del documento](../vendite/documento.md) | Causale vuota. | Indicala in **Generale**. |
 | *Manca Codice Struttura! Deve essere omesso solo dai professionisti. Vuoi continuare?* | Trasferimenti: [Invio Dati 730 Precompilati](../trasferimenti/invio-dati-730.md) | Nella configurazione non c'è il codice della struttura. | **Continua** se sei un professionista; altrimenti **Annulla** e chiedi all'assistenza. |
 | *Manca il codice del cliente: scrivi un numero maggiore di zero.* | Archivi: [Gestione Clienti](../archivi/clienti.md) | Il **Codice** è vuoto o zero. | Scrivi un codice. |

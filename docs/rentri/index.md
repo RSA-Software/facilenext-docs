@@ -32,7 +32,7 @@ Il menu compare solo con la **licenza RENTRI**. Quattro termini tornano in tutte
 - Il collegamento al portale (certificato e dati dell'azienda) lo configura l'assistenza. Finché manca, gli invii vengono rifiutati.
 - Scarica dal portale le [tabelle RENTRI](anagrafiche.md): registri, unità locali, blocchi e codifiche.
 - In [Clienti](../archivi/clienti.md) compila la linguetta **Rentri** di produttori, trasportatori e destinatari: **Albo Gestori Ambientali**, **Numeri Autorizzazione**, **Tipo Autorizzazione**.
-- Per firmare i formulari digitali compila **Firma Digitale e RENTRI** nella scheda dell'[utente](../utenti/utenti.md).
+- Per firmare i [formulari digitali](fir-digitale.md) con le credenziali, chi firma deve averne di valide sul portale RENTRI.
 
 Il lavoro segue di solito quest'ordine:
 

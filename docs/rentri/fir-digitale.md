@@ -23,7 +23,7 @@ Il formulario passa di mano in mano: produttore, trasportatore e destinatario co
 ## Prima di cominciare
 
 - Scarica i [Blocchi](anagrafiche.md).
-- Nella scheda dell'[utente](../utenti/utenti.md), riquadro **Firma Digitale e RENTRI**, compila **Codice Fiscale**, **ID Credenziali** e i dati del token, cioè del dispositivo di firma.
+- Per firmare con le credenziali, chi firma deve averne di valide sul portale RENTRI, intestate alla tua azienda. Il programma le legge da lì: nella scheda dell'utente non c'è niente da compilare.
 - Per creare i movimenti dal formulario prepara almeno una [Causale Movimenti](anagrafiche.md).
 
 ## La schermata
@@ -98,8 +98,8 @@ I comandi compaiono solo quando lo stato li ammette.
 | **CREA**, **MODIFICA** | Emette il formulario sul portale o ne cambia i dati di partenza |
 | **SALVA DATI TRASPORTO** | Registra i dati del trasporto |
 | **ACCETTAZIONE** | Registra l'esito dell'arrivo |
-| **FIRMA** | Firma con il dispositivo collegato al computer |
-| **FIRMA CON CREDENZIALI** | Firma con le credenziali scelte, senza dispositivo |
+| **FIRMA** | Aspetta che tu firmi sul dispositivo di firma e avvisa quando il formulario risulta firmato |
+| **FIRMA CON CREDENZIALI** | Apre l'elenco delle credenziali valide sul portale: scegli la persona e premi **Firma** |
 | **CORREGGI** | Riporta il formulario allo stato precedente, prima della firma |
 | **ROLLBACK** | Annulla l'ultima firma, entro 15 minuti |
 | **TRASBORDO PARZIALE**, **TRASBORDO TOTALE** | Registra il passaggio di parte o di tutto il carico a un altro trasportatore |
@@ -119,7 +119,11 @@ I comandi compaiono solo quando lo stato li ammette.
 1. Nei filtri scegli il **Blocco** e premi **Aggiungi**.
 2. Compila il passo **Partenza** e premi **CREA**: il formulario riceve il numero.
 3. Apri il passo **Trasporto**, compila conducente e mezzo e premi **SALVA DATI TRASPORTO**.
-4. Premi **FIRMA** e segui il dispositivo, oppure premi **FIRMA CON CREDENZIALI**: compare *Documento firmato correttamente.* e lo stato avanza.
+4. Firma in uno dei due modi:
+    - premi **FIRMA** e firma sul dispositivo: compare *Documento firmato correttamente.*;
+    - premi **FIRMA CON CREDENZIALI**, scegli la persona e premi **Firma**.
+
+    Lo stato del formulario avanza.
 
 ### Accettare un carico in arrivo
 
@@ -149,8 +153,7 @@ I comandi compaiono solo quando lo stato li ammette.
 | *Il tipo accettazione è obbligatorio* / *La data e ora di arrivo sono obbligatori* | **Accettazione** incompleta | Completa i campi |
 | *In attesa di firma* | Il programma aspetta il dispositivo | Conferma sul dispositivo |
 | *Il processo di firma è fallito.* | Il dispositivo o il portale non hanno risposto | Ricontrolla il dispositivo e riprova |
-| *Codice fiscale non valido* / *Host non valido* / *La lunghezza del PIN non è valida* | Dati di firma mancanti o sbagliati | Correggili nella scheda dell'[utente](../utenti/utenti.md) |
-| *L'utente non ha credenziali associate.* | Manca **ID Credenziali** | Compilalo nella scheda dell'utente |
+| *L'utente non ha credenziali associate.* | In **FIRMA CON CREDENZIALI** hai premuto **Firma** senza scegliere la persona | Sceglila. Se l'elenco è vuoto, sul portale RENTRI non ci sono credenziali valide per la tua azienda |
 | *Tutte le righe selezionate sono già state inviate!* | In **Trasmissione xFIR** non c'è niente da inviare fra le righe spuntate | Scegli altre righe |
 | *Tutte le righe selezionate sono già state annullate!* | Le righe spuntate non risultano inviate | Scegli una riga inviata |
 | *Vuoi annullare l'invio del FIR …?* / *Vuoi annullare l'invio dei … FIR selezionati?* | Conferma di **Annulla** in **Trasmissione xFIR** | **Annulla l'invio** ritira la trasmissione, **Indietro** la lascia |
