@@ -18,7 +18,7 @@ Cambia il tuo nome, l'email e la password.
 
 ## A cosa serve
 
-Hai ricevuto per email la password temporanea: la sostituisci subito con una che conosci solo tu. Ogni utente può modificare soltanto il proprio profilo.
+Hai ricevuto per email la password temporanea: la sostituisci subito con una che conosci solo tu. Qui ognuno vede soltanto il proprio profilo.
 
 ## Prima di cominciare
 
@@ -43,8 +43,8 @@ In alto il tuo nome con nome utente ed email; sotto i riquadri **Informazioni Pe
 
 | Comando | Effetto |
 |---|---|
-| **Salva** | Registra le informazioni personali. |
-| **Cambia Email** | Apre il campo per il nuovo indirizzo. |
+| **Salva** | Per ora non registra: vedi le note. |
+| **Cambia Email** | Apre il campo per il nuovo indirizzo. Per ora non registra: vedi le note. |
 | **Cambia Password** | Apre i campi per la nuova password. |
 
 ## Come si fa
@@ -56,11 +56,11 @@ In alto il tuo nome con nome utente ed email; sotto i riquadri **Informazioni Pe
 3. Scrivi la **Nuova password** e ripetila in **Conferma la nuova password**. I requisiti si spuntano mentre scrivi: da 8 a 30 caratteri, almeno una lettera, almeno un numero, le due password uguali.
 4. Premi **Salva la nuova password**: compare *Da adesso entri con la nuova password. Ti abbiamo mandato un'email di avviso.*
 
-### Cambiare l'email
+### Cambiare il nome o l'email
 
-1. Premi **Cambia Email**.
-2. Scrivi il **Nuovo indirizzo email**.
-3. Premi **Aggiorna Email**: compare *I dati sono stati correttamente salvati!* e il riquadro mostra il nuovo indirizzo.
+1. Apri [Gestione Utenti](utenti.md) e fai doppio clic sul tuo nome.
+2. Cambia **Nome** o **Email**, senza toccare le abilitazioni.
+3. Premi **Salva** ++f2++: il messaggio conferma il salvataggio.
 
 ## Controlli e messaggi
 
@@ -71,6 +71,10 @@ In alto il tuo nome con nome utente ed email; sotto i riquadri **Informazioni Pe
 | *Le due password non sono uguali.* | La conferma è diversa. | Riscrivila. |
 
 ## Note
+
+!!! warning "Nome ed email per ora si cambiano da Gestione Utenti"
+
+    In questa schermata **Salva** e **Aggiorna Email** non registrano ancora la modifica. Sulla propria scheda in [Gestione Utenti](utenti.md) può farlo chiunque.
 
 Se hai cambiato telefono e non hai più i codici per la verifica in due passaggi, chiedi a un amministratore di azzerarla in [Gestione Utenti](utenti.md).
 

@@ -23,6 +23,7 @@ Per esempio, arriva una nuova persona in amministrazione: crei l'utente con la s
 ## Prima di cominciare
 
 - I [gruppi](gruppi-utenti.md) con i loro [permessi](permessi.md).
+- Per cambiare i dati degli altri devi essere amministratore, oppure avere i permessi spiegati più sotto in **Sapere chi può modificare chi**.
 - L'email in uscita configurata: serve a spedire la password. Si imposta in [Ditte](../archivi/ditte.md), sezione **Comunicazioni**.
 
 ## La schermata
@@ -82,6 +83,24 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 
 ## Come si fa
 
+### Sapere chi può modificare chi
+
+| Chi sei | Che cosa puoi cambiare |
+|---|---|
+| **Amministratore** (il primo utente, o chi ha **Abilita Amministrazione Web**) | Tutto, di tutti. |
+| Chiunque, sulla propria scheda | **Nome**, **Email**, password, **Impostazioni per Invio Email**, **Firma Email**, **Logo**, **Registro** e **Mostra Record**. |
+| Chi ha **Modifica** su *GESTIONE UTENTI* nei [permessi](permessi.md) | La scheda, la password e la firma degli altri, ma solo di chi **non** può più di lui. |
+
+- **Sulla propria scheda** non si cambiano le abilitazioni, **Deposito**, **Sezione**, **Operatore**, **Agente**, i **Depositi abilitati** e i dati del riquadro **Firma Digitale e RENTRI**: li cambia un amministratore.
+- **Gli amministratori**, compreso chi ha **Privilegi Amministratore**, li modifica solo un amministratore. Vale anche per i loro gruppi.
+- **«Non può più di te»** vuol dire che hai anche tu tutti i suoi permessi e queste sue abilitazioni: **Abilita Movimentazione Cassa dopo Chiusure**, **Abilita Sblocco Documenti**, **Può inviare PEC**, **Può fissare i messaggi nella chat Tutti**, **Abilita download Stati Fatture Attive** e **Abilita download Fatture Passive**.
+- **Abilita Blocco Cancellazioni Dati** è un divieto e conta al contrario: se tu ce l'hai, modifichi solo chi ce l'ha.
+- **Per eliminare** un utente serve **Eliminazione** su *GESTIONE UTENTI*, con le stesse regole.
+
+Per esempio, chi cura gli utenti senza essere amministratore ha **Modifica** su *GESTIONE UTENTI*, ma non **Può inviare PEC**. Può mandare una password nuova al magazziniere; non può farlo con chi in amministrazione spedisce la PEC.
+
+I comandi si vedono comunque: se non puoi, te lo dice un messaggio quando salvi, e non viene registrato niente.
+
 ### Creare un utente
 
 1. Premi **Aggiungi**.
@@ -93,6 +112,8 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 
 1. Apri la scheda dell'utente, sezione **Accesso e password**.
 2. Premi **Invia password temporanea** e conferma con **Invia**: compare *Password temporanea inviata a &lt;email&gt;.* La password di prima smette di valere.
+
+Chi crea un utente può mandargli la password nei dieci minuti successivi anche senza **Modifica** su *GESTIONE UTENTI*, se il nuovo utente non è amministratore e nel frattempo non ha ricevuto permessi che lui non ha.
 
 ### Rimettere la verifica in due passaggi
 
@@ -113,6 +134,9 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 | *Scrivi il nome utente nel tab Generale: e' il nome con cui si entra nel programma.* | Manca il nome utente. | Scrivilo. |
 | *Scrivi l'email dell'utente: gli arriva li' la password temporanea per il primo accesso.* | Manca l'email. | Scrivila. |
 | *Il nome utente "&lt;nome&gt;" e' gia' usato dall'utente &lt;altro utente&gt;: scegline un altro.* | Nome doppio. | Cambialo. |
+| *Non puoi modificare i dati di &lt;nome&gt;. Chiedilo a chi amministra il programma.* | Ti manca il permesso, l'utente può più di te, oppure hai cambiato una tua abilitazione. | Chiedi a un amministratore. Sulla tua scheda premi **Ricarica** e cambia solo i tuoi dati. |
+| *L'email "&lt;email&gt;" e' il nome utente di un altro: scrivine un'altra.* | Un altro utente entra con quell'indirizzo come nome utente. | Scrivi un'altra email. |
+| *Non hai il permesso di eliminare un utente. Chiedilo a chi amministra il programma.* / *Un amministratore lo può eliminare solo un altro amministratore.* | Ti manca **Eliminazione** su *GESTIONE UTENTI*, o l'utente è un amministratore. | Chiedi a un amministratore. |
 | *Password temporanea impostata, ma l'email a &lt;email&gt; non e' partita*, seguito dalla password | L'invio non è riuscito. | Comunica tu la password e controlla l'email in uscita. |
 | *Manca l'email: scrivila nel tab Generale e salva.* / *Prima abilita l'accesso web nel tab Generale e salva.* | Non si può mandare la password. | Completa la scheda e riprova. |
 | *Scrivi la password attuale.* / *La password attuale non e' corretta.* | Cambio della tua password. | Riscrivila. |
@@ -126,9 +150,13 @@ I comandi dell'elenco sono descritti in [Finestra di lavoro](../introduzione/fin
 
 ## Note
 
+!!! warning "Dopo l'aggiornamento controlla chi gestisce gli utenti"
+
+    Chi lo faceva senza essere amministratore non può più, finché un amministratore non dà al suo gruppo **Modifica** su *GESTIONE UTENTI* in [Permessi](permessi.md). Conviene anche cambiare la password dell'utente principale.
+
 !!! info "Caselle che valgono solo per Facile per Windows"
 
-    Accanto si legge **solo Facile per Windows**: si salvano, ma in Facile Next non limitano nulla. Sono **Disabilita Rapporti e Azzeramenti Cassa**, **Disabilita Stampe (POS)**, **Disabilita Stampa Preconti**, **Disabilita Consultazione Prezzi Acquisto**, **Abilita Sblocco Documenti** e quelle del riquadro **Widget della Dashboard**. **Abilita Blocco Cancellazioni Dati** in Facile Next vale solo per la chiusura dei lotti. Non contarci per limitare un utente: usa i [permessi](permessi.md).
+    Accanto si legge **solo Facile per Windows**: si salvano, ma in Facile Next non limitano nulla. Sono **Disabilita Rapporti e Azzeramenti Cassa**, **Disabilita Stampe (POS)**, **Disabilita Stampa Preconti**, **Disabilita Consultazione Prezzi Acquisto**, **Abilita Sblocco Documenti** e quelle del riquadro **Widget della Dashboard**. **Abilita Blocco Cancellazioni Dati** in Facile Next vale solo per la chiusura dei lotti. Non contarci per limitare un utente: usa i [permessi](permessi.md). **Abilita Sblocco Documenti** e **Abilita Blocco Cancellazioni Dati** contano però per stabilire chi può modificare chi.
 
 - Per sicurezza la password di un altro utente non si vede e non si scrive.
 - Il riquadro **Autenticazione a due fattori** compare solo se l'installazione la prevede.

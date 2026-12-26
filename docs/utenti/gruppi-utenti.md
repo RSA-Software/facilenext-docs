@@ -23,6 +23,7 @@ Per esempio, crei il gruppo *MAGAZZINO*, ci metti chi riceve la merce e in [Perm
 ## Prima di cominciare
 
 - Gli [utenti](utenti.md) da inserire. Puoi anche creare prima il gruppo e aggiungerli dopo.
+- Per aggiungere o togliere un amministratore da un gruppo devi essere amministratore anche tu.
 
 ## La schermata
 
@@ -65,6 +66,7 @@ L'elenco dei gruppi, con il numero e i nomi degli utenti. La scheda si apre in u
 | *La descrizione è obbligatoria.* | Descrizione vuota. | Scrivila. |
 | *Esiste già un gruppo "&lt;descrizione&gt;".* | Nome già usato. | Cambialo. |
 | *Il gruppo non esiste più: si rilegge l'elenco.* | Un altro l'ha eliminato nel frattempo. | Controlla l'elenco aggiornato. |
+| *Non puoi modificare i dati di &lt;nome&gt;. Chiedilo a chi amministra il programma.* | Hai aggiunto o tolto un amministratore senza esserlo. Il salvataggio si ferma lì: gli utenti già registrati prima restano. | Controlla l'elenco e chiedi a un amministratore. |
 | *Eliminare il gruppo "&lt;descrizione&gt;"? Ne fanno parte &lt;numero&gt; utenti, che lo perderanno insieme ai suoi permessi.* | Conferma di eliminazione. | **Elimina** o **Annulla**. |
 
 ## Note

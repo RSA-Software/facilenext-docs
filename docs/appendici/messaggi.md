@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-25 — **1292 messaggi**.
+Aggiornato al 2026-12-26 — **1296 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -794,6 +794,7 @@ Aggiornato al 2026-12-25 — **1292 messaggi**.
 | *Le fatture trovate non sono ancora state emesse: accendere "Includi Documenti non Stampati" per emetterle e ristamparle.* | Vendite: [Riepiloghi e statistiche](../vendite/riepiloghi-documenti.md) | Fatture solo salvate. | Confermale una per una, oppure accendi la spunta. |
 | *Le integrazioni superano il totale del corrispettivo* | Contabilità: [Dettagli Corrispettivi](../contabilita/dettagli-corrispettivi.md) | Avviso in fondo alla schermata. | Controlla gli importi. |
 | *L'elaborazione è già in corso: la trovi nell'icona Elaborazioni in alto.* | Utility: [Elaborazioni e avvisi](../utility/elaborazioni-e-avvisi.md) | Hai già lanciato lo stesso lavoro. | Aspetta che finisca. |
+| *L'email "&lt;email&gt;" e' il nome utente di un altro: scrivine un'altra.* | Utenti: [Gestione Utenti](../utenti/utenti.md) | Un altro utente entra con quell'indirizzo come nome utente. | Scrivi un'altra email. |
 | *Le modifiche non salvate andranno perse. Continuare?* | Utility: [Impostazioni](../utility/impostazioni.md) | Cambi voce senza aver salvato. | **Resta qui** per salvare, **Continua** per lasciar perdere. |
 | *Le notifiche di Windows sono bloccate nel browser per questo sito.* | Utility: [Chat](../utility/chat.md) | Le hai rifiutate in passato. | Riattivale nelle impostazioni del browser. |
 | *Le opzioni per l' emissione dei documenti con IVA Esclusa e con Sconti IVA Esclusa non possono essere impostate contemporaneamente.* | Archivi: [Ditte](../archivi/ditte.md) | Sono accese entrambe. | Lasciane una. |
@@ -1061,10 +1062,13 @@ Aggiornato al 2026-12-25 — **1292 messaggi**.
 | *Non e' stato selezionato nessun documento!* | Vendite: [Emissione fatture](../vendite/emissione-fatture.md) | Nessuna spunta. | Spunta almeno un documento. |
 | *Non e' stato trovato nessun articolo con la gestione bilancia attiva!* | Casse e bilance: [Bilance](../casse/bilance.md) | Come sopra. | Come sopra. |
 | *Non fai più parte di questa chat: puoi solo leggerla* | Utility: [Chat](../utility/chat.md) | Sei uscito dal gruppo, o ti hanno tolto. | Chiedi a chi è nel gruppo di aggiungerti. |
+| *Non hai il permesso di eliminare un utente. Chiedilo a chi amministra il programma.* / *Un amministratore lo può eliminare solo un altro amministratore.* | Utenti: [Gestione Utenti](../utenti/utenti.md) | Ti manca **Eliminazione** su *GESTIONE UTENTI*, o l'utente è un amministratore. | Chiedi a un amministratore. |
 | *Non inviate: &lt;numero&gt; (restano selezionate).* | Scadenze: ["Calcolo e Invio Estratti Conto"](../scadenze/estratti-conto.md) | Alcuni invii non sono riusciti. | Leggi il motivo in **Invii** e ripeti. |
 | *Non lasciare righe vuote fra una fascia e l'altra.* | Archivi: [Provvigioni per sconto](../archivi/provvigioni-per-sconto.md) | Hai saltato una riga. | Sposta le fasce in alto. |
 | *Non più ordinabile: niente da ordinare* | Archivi: [Distribuzione Automatica Scorte e Riordino](../archivi/articoli-distribuzione-riordino.md) | L'articolo è segnato **Non più Ordinabile**. | Niente. |
 | *Non possono essere mischiate operazioni di Ritiro da Comodati con Ritiro da Riparazioni!* | Magazzino: [Banchi Conservatori](../magazzino/banchi-conservatori.md) | Hai spuntato banchi in comodato e banchi in riparazione. | Fai due ritiri distinti. |
+| *Non puoi modificare i dati di &lt;nome&gt;. Chiedilo a chi amministra il programma.* | Utenti: [Gestione Utenti](../utenti/utenti.md) | Ti manca il permesso, l'utente può più di te, oppure hai cambiato una tua abilitazione. | Chiedi a un amministratore. Sulla tua scheda premi **Ricarica** e cambia solo i tuoi dati. |
+| *Non puoi modificare i dati di &lt;nome&gt;. Chiedilo a chi amministra il programma.* | Utenti: [Gruppi Utenti](../utenti/gruppi-utenti.md) | Hai aggiunto o tolto un amministratore senza esserlo. Il salvataggio si ferma lì: gli utenti già registrati prima restano. | Controlla l'elenco e chiedi a un amministratore. |
 | *Non si possono inserire conti sul Mastro Clienti o sul Mastro Fornitori* | Archivi: [Piano dei conti](../archivi/piano-dei-conti.md) | Stai creando una voce sotto un mastro riservato. | Inserisci il cliente o il fornitore nella sua anagrafica. |
 | *Non si può eliminare il movimento: ci sono movimenti con progressivo successivo già trasmessi a Rentri.* | RENTRI: [Gestione Movimenti](../rentri/registro-movimenti.md) | Resterebbe un vuoto nella numerazione | Correggi il movimento invece di eliminarlo |
 | *Non sono presenti letture in archivio!* | Magazzino: [Carico da Ordini](../magazzino/carico-ordini.md) · Inventario: [Acquisizione ed Esportazione](../inventario/acquisizione.md) | Il palmare non ha mandato letture. | Mandale dal palmare e riprova. |

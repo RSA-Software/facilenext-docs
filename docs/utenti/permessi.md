@@ -68,6 +68,7 @@ In alto **Gruppo Utenti** e **Cerca**; sotto la tabella **Schermate**, una riga 
 ## Note
 
 - Un utente ha i permessi di tutti i gruppi a cui appartiene.
+- **Modifica** su *GESTIONE UTENTI* permette di cambiare i dati e la password degli altri utenti, ma solo di chi non ha permessi o abilitazioni in più: vedi [Gestione Utenti](utenti.md).
 - La casella in testa a una colonna agisce su tutte le righe mostrate: controlla **Cerca** prima di usarla.
 
 ## Vedi anche
