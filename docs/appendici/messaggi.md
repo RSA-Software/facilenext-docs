@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-26 — **1295 messaggi**.
+Aggiornato al 2026-12-27 — **1298 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -762,6 +762,7 @@ Aggiornato al 2026-12-26 — **1295 messaggi**.
 | *La quantità indicata deve essere obbligatoriamente pari a uno!* | Inventario: [Letture Inventario](../inventario/letture.md) | Con una matricola la quantità è sempre 1. | Fai una lettura per matricola. |
 | *La Ragione Sociale 1 non può essere vuota* | Archivi: [Gestione Clienti](../archivi/clienti.md) | Come sopra, premendo **Salva** da un'altra linguetta. | Compila **Rag. Sociale 1 / Cognome** in **Generale**. |
 | *La Ragione Sociale 1 non può essere vuota* | Archivi: [Gestione Fornitori](../archivi/fornitori.md) | Come sopra, salvando un fornitore nuovo da un'altra linguetta. | Compila **Rag. Sociale 1 / Cognome** in **Generale**. |
+| *La registrazione n. &lt;numero&gt; è salvata, ma le sue scadenze non sono state confermate: vanno inserite nello scadenzario.* | Contabilità: [Gestione Prima Nota](../contabilita/prima-nota.md) | Hai aperto un'altra registrazione, o chiuso la scheda, prima di confermare **Dettaglio Scadenze**. | Inserisci le rate nello [Scadenziario](../scadenze/scadenziario.md). |
 | *La regola e' disabilitata.* | Archivi: [Calcolo Scorta Ottimale](../archivi/articoli-scorta-ottimale.md) | Hai provato ad applicarla da sola. | Spegni **Disabilitata**. |
 | *La regola prende gli articoli da un file Excel: dal web non si puo' eseguire.* | Archivi: [Calcolo Scorta Ottimale](../archivi/articoli-scorta-ottimale.md) | La regola usa un elenco che qui non si può leggere. | Crea una regola con i filtri. |
 | *La ricevuta fiscale selezionata non ha un cliente intestatario.* | Vendite: [Gestione dei documenti](../vendite/gestione-documenti.md) | Ricevuta senza cliente. | Indicalo nella scheda. |
@@ -826,6 +827,7 @@ Aggiornato al 2026-12-26 — **1295 messaggi**.
 | *Lo scontrino scelto e' gia' un reso.* | Vendite: [Vendita al banco](../vendite/vendita-al-banco.md) | Hai indicato uno scontrino di reso. | Indica quello di vendita. |
 | *Lo storico ha già tanti movimenti quanti il magazzino.* | Utility: [Storico Movimenti](../utility/storico-movimenti.md) | Lo storico è già in pari. | Non serve ripetere la copia. |
 | *&lt;cosa manca&gt; Completare la scadenza dalla scheda.* | Scadenze: ["Scadenziario Clienti e Fornitori"](../scadenze/scadenziario.md) | La scadenza è incompleta. | Aprila con **Modifica** e completala. |
+| *&lt;documento&gt; n. &lt;numero&gt;: Conferma non riuscita* / *&lt;documento&gt; n. &lt;numero&gt;: Annullamento non riuscito* | Vendite: [Scheda del documento](../vendite/documento.md) | L'operazione su un documento che non è più a video non è andata a buon fine. | Riapri quel documento, leggi il motivo nella finestra e ripeti. |
 | *&lt;intestatario&gt;: con il tipo movimento &lt;tipo&gt; il committente SSN è obbligatorio.* | Moduli di settore: [Gestione Farmaceutica](../settori/farmaceutica.md) | Riga ferma | Compila il committente nel cliente |
 | *&lt;intestatario&gt; non ha il tipo destinatario ministeriale.* / *&lt;intestatario&gt; non ha il codice ministeriale.* | Moduli di settore: [Gestione Farmaceutica](../settori/farmaceutica.md) | Riga ferma | Compilali nel cliente, nel fornitore o nella destinazione |
 | *&lt;nome&gt; dovrà inquadrare un nuovo codice QR al prossimo accesso. Continuare?* | Utenti: [Gestione Utenti](../utenti/utenti.md) | Conferma di **Azzera due fattori**. | **Azzera** o **Annulla**. |
@@ -1301,6 +1303,7 @@ Aggiornato al 2026-12-26 — **1295 messaggi**.
 | *Vuoi eliminare "&lt;voce&gt;"?* | Archivi: [Tassonomie](../archivi/tassonomie.md) | Hai premuto **Elimina**. | Conferma: il messaggio dice quanti collegamenti si perdono. |
 | *Vuoi eliminare questa immagine?* | Archivi: [Magazzino, documenti e contenuti dell'articolo](../archivi/articolo-linguette.md) | Stai togliendo una foto. | Conferma. |
 | *Vuoi importare i dati della rubrica dai Clienti, Fornitori e Agenti?* | Archivi: [Rubrica](../archivi/rubrica.md) | Hai premuto **Importa**. | Conferma con **Importa**. |
+| *Vuoi inserire l'incasso della Fattura?* | Vendite: [Scheda del documento](../vendite/documento.md) | Hai confermato una fattura con pagamento immediato. | **Sì** apre la distinta d'incasso già compilata. |
 | *Vuoi interrompere la cancellazione?* | Archivi: [Gestione Listini Fornitori](../archivi/listini-fornitori.md) | Seconda domanda, al contrario della prima. | **Interrompi** per non cancellare, **Continua** per cancellare. |
 | *Vuoi inviare di nuovo la conservazione?* | RENTRI: [Conservazione Registro Cronologico](../rentri/conservazione-registro.md) | Il file è già stato inviato | Rispondi **Si** solo se l'invio precedente non è andato a buon fine |
 | *Vuoi riaprire &lt;numero&gt; lotti chiusi il &lt;data&gt; ?* | Archivi: [Chiusura Lotti](../archivi/articoli-chiusura-lotti.md) | È il secondo passo. | Conferma. |

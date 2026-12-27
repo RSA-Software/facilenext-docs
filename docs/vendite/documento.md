@@ -130,6 +130,8 @@ Compaiono solo i comandi adatti al tipo e allo stato del documento.
 | **Recupera** | Riporta l'ordine a SALVATO. |
 | **Annulla Doc.** / **Ripristina** | Annulla il documento, o lo riporta a SALVATO. Spento sui documenti contabilizzati, fatturati o evasi. |
 
+Mentre il programma salva, conferma o annulla il documento, i comandi della scheda restano spenti, compreso **Aggiungi** delle righe: si riaccendono quando ha finito. Intanto puoi aprire un altro documento e lavorarci.
+
 Nella sezione **Righe**:
 
 | Comando | Effetto |
@@ -269,6 +271,8 @@ Merce consegnata al tuo cliente da un concessionario per conto tuo. Si fattura a
 
 Se qualcosa non va, il programma apre una finestra che dice che il documento non è stato salvato o confermato, con gli elenchi *Da correggere prima di procedere:* e *Da verificare:*. Vanno sistemati tutti: non si può proseguire lo stesso.
 
+Se nel frattempo hai aperto un altro documento, il titolo della finestra comincia con il documento a cui si riferisce, per esempio *Fattura n. 5/A: Conferma non riuscita*. Vale anche per la domanda sull'incasso, *Fattura n. 5/A: Incasso*.
+
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
 | *Manca Intestatario Documento* | Nessun intestatario. | Scegli cliente o fornitore. |
@@ -291,6 +295,8 @@ Se qualcosa non va, il programma apre una finestra che dice che il documento non
 | *Il record è stato modificato da un altro nodo della rete.* | Un collega lo ha salvato mentre lo avevi aperto. | Riaprilo e ripeti la modifica. |
 | *Il documento non e' ancora stato stampato: non puo' essere inviato per email.* | Documento non confermato. | Premi prima **Conferma**. |
 | *Per il documento risultano già incassi (o pagamenti) per &lt;importo&gt; Euro. Se continui con l' operazione e non ristampi il documento, devi correggere manualmente lo scadenzario.* | Annulli un documento già incassato. | **Annulla comunque** solo se poi correggi lo scadenzario. |
+| *&lt;documento&gt; n. &lt;numero&gt;: Conferma non riuscita* / *&lt;documento&gt; n. &lt;numero&gt;: Annullamento non riuscito* | L'operazione su un documento che non è più a video non è andata a buon fine. | Riapri quel documento, leggi il motivo nella finestra e ripeti. |
+| *Vuoi inserire l'incasso della Fattura?* | Hai confermato una fattura con pagamento immediato. | **Sì** apre la distinta d'incasso già compilata. |
 | *Su un ordine evaso o annullato le righe non si segnano da ordinare.* | Ordine concluso. | Nessuna azione. |
 | *Indicare il Codice Destinatario o la PEC.* | Manca il recapito elettronico. | Compila uno dei due. |
 | *La fattura risulta già consegnata: un nuovo invio sarà scartato come duplicato. Per correggerla emetti una nota di credito.* | Fattura già arrivata al cliente. | Premi **Annulla**. |

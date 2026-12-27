@@ -106,6 +106,8 @@ Nella griglia **Movimenti Contabili** ogni riga ha **Conto** (mastro, conto, sot
 | **Corrispettivi** | Sui corrispettivi salvati: **Integrazione Corrispettivi**, vedi [Dettagli Corrispettivi](dettagli-corrispettivi.md). |
 | **Elenco** | Torna all'elenco. |
 
+Mentre il programma salva o elimina la registrazione, i comandi della scheda restano spenti: si riaccendono quando ha finito. Resta acceso solo **Elenco**.
+
 ## Come si fa
 
 ### Registrare una fattura
@@ -117,7 +119,7 @@ Nella griglia **Movimenti Contabili** ogni riga ha **Conto** (mastro, conto, sot
 5. Nella griglia **IVA** inserisci codice e imponibile (oppure digita il **Totale Documento**).
 6. Controlla le righe dei movimenti e che la **Squadratura** sia zero.
 7. Premi **Salva**.
-8. Se il pagamento prevede rate si apre **Dettaglio Scadenze**: controlla **Causale**, **Banca**, date e importi e premi **Salva**.
+8. Se il pagamento prevede rate si apre **Dettaglio Scadenze**: controlla **Causale**, **Banca**, date e importi e premi **Salva** prima di aprire un'altra registrazione.
 9. Se la causale richiede allegati, rispondi alla domanda *Vuoi inserire allegati?*.
 
 ### Completare una riga dei movimenti
@@ -165,6 +167,7 @@ Nella griglia **Movimenti Contabili** ogni riga ha **Conto** (mastro, conto, sot
 | *È necessario selezionare una registrazione!* | **Allegati** senza una riga scelta. | Clicca una riga. |
 | *Nessun movimento da esportare.* | I filtri non trovano registrazioni. | Allarga i filtri. |
 | *Manca la data di scadenza della rata &lt;numero&gt;.* | Rata senza data. | Inserisci la data. |
+| *La registrazione n. &lt;numero&gt; è salvata, ma le sue scadenze non sono state confermate: vanno inserite nello scadenzario.* | Hai aperto un'altra registrazione, o chiuso la scheda, prima di confermare **Dettaglio Scadenze**. | Inserisci le rate nello [Scadenziario](../scadenze/scadenziario.md). |
 
 ## Note
 
