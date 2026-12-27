@@ -101,7 +101,10 @@ Se invece è aperta ma il primo incasso è ancora in prima nota, e vuoi tenerlo:
 2. Nella scheda della scadenza spunta **Insoluto** e salva.
 3. Premi **Incassa**: nascono una distinta e un movimento nuovi, e quelli del primo incasso restano.
 
-Vale anche se la metti in una [distinta](distinte.md). Il secondo incasso si registra una volta sola.
+Vale anche se la metti in una [distinta](distinte.md). Il secondo incasso si registra una volta sola: se
+la scadenza torna insoluta ancora, non segnare **Insoluto** un'altra volta.
+Se è aperta, chiudila con **Incassa**, che non scrive niente di nuovo; poi annulla il secondo incasso e, quando arrivano i soldi,
+incassala di nuovo. Se il secondo incasso è in una distinta fatta a mano, un amministratore deve prima eliminarla.
 
 ## Controlli e messaggi
 
