@@ -81,6 +81,15 @@ La stessa scheda si apre da una fattura quando ne registri l'incasso: il cliente
 
 La scadenza incassata solo in parte viene divisa e il resto rimane aperto.
 
+!!! note "Se fra le scadenze c'è una ricevuta"
+
+    La Prima Nota chiude il conto su cui la ricevuta è contabilizzata, di solito i *crediti da ricevute fiscali*; le fatture restano sul conto del
+    cliente. Una distinta con una fattura da 200,00 e una ricevuta da 297,00 fa un movimento solo: 497,00 in dare alla cassa, 200,00 in avere al
+    cliente e 297,00 in avere ai crediti da ricevute.
+
+    Le distinte già registrate non cambiano. Se per una vecchia i due conti sono rimasti aperti, eliminala e rifalla, oppure
+    chiudili con un movimento di Prima Nota.
+
 ### Eliminare una distinta
 
 1. Aprila e premi **Elimina**.
