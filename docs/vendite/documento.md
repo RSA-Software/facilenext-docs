@@ -132,6 +132,8 @@ Compaiono solo i comandi adatti al tipo e allo stato del documento.
 
 Mentre il programma salva, conferma o annulla il documento, i comandi della scheda restano spenti, compreso **Aggiungi** delle righe: si riaccendono quando ha finito. Intanto puoi aprire un altro documento e lavorarci.
 
+Dopo il primo **Salva** la linguetta in alto prende il nome dell'intestatario. Da quel momento **Nuovo**, nell'elenco, apre un documento vuoto.
+
 Nella sezione **Righe**:
 
 | Comando | Effetto |

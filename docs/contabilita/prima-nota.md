@@ -108,6 +108,8 @@ Nella griglia **Movimenti Contabili** ogni riga ha **Conto** (mastro, conto, sot
 
 Mentre il programma salva o elimina la registrazione, i comandi della scheda restano spenti: si riaccendono quando ha finito. Resta acceso solo **Elenco**.
 
+Dopo il primo **Salva** la linguetta in alto prende il numero della registrazione. Da quel momento **Nuovo**, o **Aggiungi** nell'elenco, apre una registrazione vuota.
+
 ## Come si fa
 
 ### Registrare una fattura
