@@ -76,6 +76,7 @@ Per incassare più scadenze insieme, o solo una parte, usa le [distinte](distint
 !!! warning
 
     Il movimento di prima nota già registrato non viene cancellato: se serve, eliminalo da [Gestione Prima Nota](../contabilita/prima-nota.md).
+    Se poi incassi di nuovo la stessa scadenza, il programma la chiude ma non registra un altro movimento.
 
 ## Controlli e messaggi
 
@@ -85,6 +86,7 @@ Per incassare più scadenze insieme, o solo una parte, usa le [distinte](distint
 | *&lt;cosa manca&gt; Completare la scadenza dalla scheda.* | La scadenza è incompleta. | Aprila con **Modifica** e completala. |
 | *La data dell'incasso non appartiene all'esercizio in uso.* (o *del pagamento*) | Data di un altro anno. | Cambia la data. |
 | *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Il movimento di Prima Nota già registrato non viene cancellato: va tolto a mano se serve.* | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
+| *Il record è stato modificato da un altro nodo della rete.* | Un collega ha appena incassato, riaperto o cambiato la stessa scadenza. | Aggiorna l'elenco e controlla la scadenza prima di riprovare. |
 | *Causale Contabile Incassi non Impostata o non Valida.* / *Causale Contabile Pagamenti non Impostata o non Valida.* | Manca la causale nella ditta. | Impostala nella [ditta](../archivi/ditte.md). |
 | *Vuoi eliminare la scadenza n. &lt;numero&gt;?* | Conferma di cancellazione. | Conferma solo se sei sicuro. |
 

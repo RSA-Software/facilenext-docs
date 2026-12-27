@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-27 — **1302 messaggi**.
+Aggiornato al 2026-12-27 — **1303 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -407,6 +407,7 @@ Aggiornato al 2026-12-27 — **1302 messaggi**.
 | *Il record è stato modificato da un altro nodo della rete.* | Archivi: [Scheda dell'articolo](../archivi/articolo-scheda.md) | Un collega ha salvato lo stesso articolo mentre lo modificavi. | Riapri la scheda e ripeti la modifica. |
 | *Il record è stato modificato da un altro nodo della rete.* | Vendite: [Scheda del documento](../vendite/documento.md) | Un collega lo ha salvato mentre lo avevi aperto. | Riaprilo e ripeti la modifica. |
 | *Il record è stato modificato da un altro nodo della rete.* | Magazzino: [Carico Merci](../magazzino/carico-merci.md) | Un collega ha cambiato lo stesso carico. | Riapri il carico e ripeti la modifica. |
+| *Il record è stato modificato da un altro nodo della rete.* | Scadenze: ["Scadenziario Clienti e Fornitori"](../scadenze/scadenziario.md) | Un collega ha appena incassato, riaperto o cambiato la stessa scadenza. | Aggiorna l'elenco e controlla la scadenza prima di riprovare. |
 | *Il record è stato modificato da un altro nodo della rete.* | Scadenze: [Scheda della scadenza](../scadenze/scadenza.md) | Un altro utente l'ha cambiata. | Premi **Ricarica** e ripeti. |
 | *Il registratore non emette vendite con righe in negativo: per un reso usare Scarica.* | Vendite: [Vendita al banco](../vendite/vendita-al-banco.md) | Hai chiesto lo scontrino di un reso. | Premi **Scarica**. |
 | *Il registratore non ha eseguito il comando. Registrare comunque il movimento di cassa?* | Vendite: [Pos TouchScreen](../vendite/pos-touchscreen.md) | Il registratore non ha risposto. | Conferma solo se il denaro è stato davvero spostato. |
