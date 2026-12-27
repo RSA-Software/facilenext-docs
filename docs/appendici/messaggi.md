@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-27 — **1303 messaggi**.
+Aggiornato al 2026-12-27 — **1304 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -785,6 +785,7 @@ Aggiornato al 2026-12-27 — **1303 messaggi**.
 | *L'articolo è già stato eliminato: premi di nuovo Elimina per cancellarlo definitivamente.* | Archivi: [Articoli](../archivi/articoli.md) | Un collega lo ha eliminato mentre rispondevi. | Se vuoi cancellarlo del tutto, ripeti **Elimina**. |
 | *L'articolo è stato recuperato: non è più segnato come eliminato e non è stato cancellato.* | Archivi: [Articoli](../archivi/articoli.md) | Un collega lo ha recuperato mentre rispondevi. | Chiedigli se serve ancora. |
 | *La scadenza n. &lt;n&gt; risulta gia' pagata.* / *La scadenza n. &lt;n&gt; non esiste piu'.* | Scadenze: [Distinte Incasso e Distinte Pagamento](../scadenze/distinte.md) | Qualcun altro l'ha modificata. | Riscegli il cliente. |
+| *La scadenza n. &lt;n&gt; è incassata con la distinta n. &lt;n&gt; del &lt;data&gt;: togli l'incasso dalla distinta* (o *è pagata con la distinta … togli il pagamento dalla distinta*) | Scadenze: ["Scadenziario Clienti e Fornitori"](../scadenze/scadenziario.md) | La scadenza è stata chiusa da una distinta, anche se è ancora da confermare o ha un assegno da incassare. Non è cambiato niente. | Elimina la [distinta](../scadenze/distinte.md): le sue scadenze tornano tutte aperte e il suo movimento di Prima Nota si cancella. |
 | *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Il movimento di Prima Nota già registrato non viene cancellato: va tolto a mano se serve.* | Scadenze: ["Scadenziario Clienti e Fornitori"](../scadenze/scadenziario.md) | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
 | *La soglia quantita' n. &lt;numero&gt; non supera la precedente* | Vendite: [Promozioni Sellout](../vendite/promozioni-sellout.md) | Le soglie non sono in ordine crescente. | Riordinale. |
 | *La tabella è usata da uno o più articoli e non può essere eliminata.* | Archivi: [Provvigioni per sconto](../archivi/provvigioni-per-sconto.md) | Ci sono articoli che la usano. | Toglila prima dagli articoli. |

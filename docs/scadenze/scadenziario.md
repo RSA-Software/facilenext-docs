@@ -73,6 +73,8 @@ Per incassare più scadenze insieme, o solo una parte, usa le [distinte](distint
 2. Premi **Incassa** (o **Paga**).
 3. Premi **Procedi**: la scadenza torna aperta.
 
+Se la scadenza è stata chiusa con una [distinta](distinte.md) da qui non si riapre: elimina la distinta.
+
 !!! warning
 
     Il movimento di prima nota già registrato non viene cancellato: se serve, eliminalo da [Gestione Prima Nota](../contabilita/prima-nota.md).
@@ -86,6 +88,7 @@ Per incassare più scadenze insieme, o solo una parte, usa le [distinte](distint
 | *&lt;cosa manca&gt; Completare la scadenza dalla scheda.* | La scadenza è incompleta. | Aprila con **Modifica** e completala. |
 | *La data dell'incasso non appartiene all'esercizio in uso.* (o *del pagamento*) | Data di un altro anno. | Cambia la data. |
 | *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Il movimento di Prima Nota già registrato non viene cancellato: va tolto a mano se serve.* | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
+| *La scadenza n. &lt;n&gt; è incassata con la distinta n. &lt;n&gt; del &lt;data&gt;: togli l'incasso dalla distinta* (o *è pagata con la distinta … togli il pagamento dalla distinta*) | La scadenza è stata chiusa da una distinta, anche se è ancora da confermare o ha un assegno da incassare. Non è cambiato niente. | Elimina la [distinta](distinte.md): le sue scadenze tornano tutte aperte e il suo movimento di Prima Nota si cancella. |
 | *Il record è stato modificato da un altro nodo della rete.* | Un collega ha appena incassato, riaperto o cambiato la stessa scadenza. | Aggiorna l'elenco e controlla la scadenza prima di riprovare. |
 | *Causale Contabile Incassi non Impostata o non Valida.* / *Causale Contabile Pagamenti non Impostata o non Valida.* | Manca la causale nella ditta. | Impostala nella [ditta](../archivi/ditte.md). |
 | *Vuoi eliminare la scadenza n. &lt;numero&gt;?* | Conferma di cancellazione. | Conferma solo se sei sicuro. |
