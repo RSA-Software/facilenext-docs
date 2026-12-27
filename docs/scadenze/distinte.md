@@ -92,7 +92,8 @@ La scadenza incassata solo in parte viene divisa e il resto rimane aperto.
 
 !!! note "Le distinte che non hai fatto tu"
 
-    **Incassa** e **Paga** dello [scadenziario](scadenziario.md) creano da soli una distinta con quella scadenza: la trovi nell'elenco con le altre.
+    **Incassa** e **Paga** dello [scadenziario](scadenziario.md) creano da soli una distinta con quella scadenza: la trovi nell'elenco con le altre, e conta con le altre nel grafico degli incassi
+    della [dashboard](../analisi-dati/dashboard-statistiche.md) e nel rapporto degli agenti di Facile Mobile.
 
 ### Stampare l'elenco
 
@@ -105,7 +106,8 @@ La scadenza incassata solo in parte viene divisa e il resto rimane aperto.
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
-| *La scadenza n. &lt;n&gt; risulta già contabilizzata: il suo movimento di Prima Nota n. &lt;n&gt; del &lt;data&gt; c'è ancora. Se vale, chiudila con «Incassa» dallo scadenzario, che non ne scrive un altro; se non vale più, elimina quel movimento e riprova* (per i fornitori «Paga») | Stai mettendo in una distinta una scadenza che ha già il suo movimento, di un incasso riaperto o di un effetto contabilizzato. Non è cambiato niente. | Se il movimento vale premi **Incassa** (o **Paga**) nello [scadenziario](scadenziario.md). Altrimenti eliminalo dalla [prima nota](../contabilita/prima-nota.md) e rifai la distinta. |
+| *La scadenza n. &lt;n&gt; risulta già contabilizzata: il suo movimento di Prima Nota n. &lt;n&gt; del &lt;data&gt; c'è ancora. Se vale, chiudila con «Incassa» dallo scadenzario, che non ne scrive un altro; se non vale più, elimina quel movimento e riprova. Se è tornata insoluta segna «Insoluto» nella sua scheda, e si incassa di nuovo* (per i fornitori «Paga») | Stai mettendo in una distinta una scadenza che ha già il suo movimento, di un incasso riaperto o di un effetto contabilizzato. Non è cambiato niente. | Se il movimento vale premi **Incassa** (o **Paga**) nello [scadenziario](scadenziario.md). Altrimenti eliminalo dalla [prima nota](../contabilita/prima-nota.md) e rifai la distinta. |
+| *La scadenza n. &lt;n&gt; è aperta ma è ancora nella distinta di incasso n. &lt;n&gt; del &lt;data&gt;, con il movimento di Prima Nota n. &lt;n&gt;. Se l'incasso vale, chiudila con «Incassa» dallo scadenzario, che non ne scrive un altro; se non vale più, chiudila con «Incassa» e poi annulla l'incasso: se ne vanno anche distinta e Prima Nota. Se è tornata insoluta segna «Insoluto» nella sua scheda, e si incassa di nuovo* (per una distinta fatta a mano: *se non vale più, va eliminata quella distinta, e può farlo solo un amministratore, dalle distinte di incasso*) | La scadenza è stata riaperta dal programma per Windows, che lascia distinta e movimento. Compare anche salvando o eliminando il suo documento. Non è cambiato niente. | Fai quello che dice il messaggio dallo [scadenziario](scadenziario.md), poi riprova. |
 | *Indicare il cliente.* / *Indicare il fornitore.* | Intestatario mancante. | Sceglilo. |
 | *Indicare la data della distinta.* / *Indicare la sezione del movimento.* | Dato mancante. | Compilalo. |
 | *Nessuna Scadenza Selezionata!* | Nessun importo sulle righe. | Spunta le scadenze. |

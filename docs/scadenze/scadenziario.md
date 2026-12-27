@@ -85,6 +85,24 @@ amministratore deve eliminare la distinta.
     movimento di prima nota resta, e se non vale più va eliminato a mano. Se lo lasci e incassi di nuovo, la finestra ti dice che c'è
     già: la scadenza si chiude con quello e non se ne registra un altro.
 
+!!! note "Scadenza riaperta dal programma per Windows"
+
+    Facile e HotWin riaprono la scadenza ma lasciano la distinta e il movimento di prima nota. Se la incassi di nuovo la finestra lo dice: si
+    chiude con quella distinta, alla sua data, e non si registra un altro incasso. Se l'incasso non vale più, dopo annullalo da qui.
+
+### Incassare una scadenza tornata insoluta
+
+Se la scadenza è chiusa con **Incassa**, annulla l'incasso e, quando arrivano i soldi, incassala di nuovo: il primo incasso sparisce
+dalla prima nota, quindi l'insoluto non va registrato.
+
+Se invece è aperta ma il primo incasso è ancora in prima nota, e vuoi tenerlo:
+
+1. Registra l'insoluto in prima nota.
+2. Nella scheda della scadenza spunta **Insoluto** e salva.
+3. Premi **Incassa**: nascono una distinta e un movimento nuovi, e quelli del primo incasso restano.
+
+Vale anche se la metti in una [distinta](distinte.md). Il secondo incasso si registra una volta sola.
+
 ## Controlli e messaggi
 
 | Messaggio | Causa | Cosa fare |
@@ -92,15 +110,16 @@ amministratore deve eliminare la distinta.
 | *E' necessario selezionare una riga!* | Nessuna scadenza scelta. | Clicca la riga. |
 | *&lt;cosa manca&gt; Completare la scadenza dalla scheda.* | La scadenza è incompleta. | Aprila con **Modifica** e completala. |
 | *La data dell'incasso non appartiene all'esercizio in uso.* (o *del pagamento*) | Data di un altro anno. | Cambia la data. |
-| *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Si eliminano anche la distinta n. &lt;n&gt; del &lt;data&gt; e il suo movimento di Prima Nota n. &lt;n&gt;.* (o, senza distinta, *Il movimento di Prima Nota già registrato resta: se non vale più, va eliminato a mano.*) | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
+| *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Si eliminano anche la distinta n. &lt;n&gt; del &lt;data&gt; e il suo movimento di Prima Nota n. &lt;n&gt;.* (o, senza distinta, *Il movimento di Prima Nota n. &lt;n&gt; del &lt;data&gt; resta: se non vale più, va eliminato a mano.*) | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
 | *La scadenza n. &lt;n&gt; è incassata con la distinta di incasso n. &lt;n&gt; del &lt;data&gt;: per riaprirla va eliminata la distinta, e può farlo solo un amministratore, dalle distinte di incasso* (o *è pagata con la distinta di pagamento …*) | La scadenza è stata chiusa da una distinta fatta dalle distinte, o che ha altre scadenze. Non è cambiato niente. | Un amministratore elimina la [distinta](distinte.md): le sue scadenze tornano tutte aperte e il suo movimento di Prima Nota si cancella. |
 | *Il record è stato modificato da un altro nodo della rete.* | Un collega ha appena incassato, riaperto o cambiato la stessa scadenza. | Aggiorna l'elenco e controlla la scadenza prima di riprovare. |
 | *Causale Contabile Incassi non Impostata o non Valida.* / *Causale Contabile Pagamenti non Impostata o non Valida.* | Manca la causale nella ditta. | Impostala nella [ditta](../archivi/ditte.md). |
-| *Vuoi eliminare la scadenza n. &lt;numero&gt;?* | Conferma di cancellazione. | Conferma solo se sei sicuro. |
+| *Vuoi eliminare la scadenza n. &lt;numero&gt;?* Se era incassata: *Il movimento di Prima Nota n. &lt;n&gt; del &lt;data&gt; resta: se non vale più, prima annulla l'incasso, che lo toglie.* (o *va eliminato a mano.*) | Conferma di cancellazione. | Conferma solo se sei sicuro. |
 
 ## Note
 
-Nessuna nota.
+- Eliminando una scadenza incassata il movimento di prima nota resta: la conferma ne dice il numero, perché dopo dalla scadenza non si legge più. Se non vale più, annulla prima l'incasso.
+- Se un documento è stato incassato all'emissione in più scadenze, annullando l'incasso di una tornano aperte tutte: la conferma lo dice.
 
 ## Vedi anche
 

@@ -26,7 +26,7 @@ Riassume in una pagina scadenze, vendite, fatturato e incassi della ditta. Si co
 | **Venduto Mensile** | Il venduto dal primo del mese a oggi e la differenza in percentuale sullo stesso periodo dell'anno prima. Il quadrante **Obiettivo Mensile** dice quanta parte del venduto dello stesso mese dell'anno prima hai già raggiunto: 100% vuol dire averlo eguagliato. |
 | **Andamento Imponibile Fatturato Ultimi tre anni** | Il fatturato senza IVA, mese per mese. Con **Registro** lo limiti a un solo registro IVA, cioè a una sola serie di fatture. |
 | **Andamento Vendite** | Il venduto mese per mese degli ultimi tre anni. |
-| **Andamento Incassi - Pagamenti Ultimi 12 mesi** | Quanto è entrato e quanto è uscito ogni mese, con il **Saldo**. |
+| **Andamento Incassi - Pagamenti Ultimi 12 mesi** | Quanto è entrato e quanto è uscito ogni mese, con il **Saldo**. Gli incassi sono quelli delle [distinte](../scadenze/distinte.md), comprese le distinte create da **Incassa**. |
 | **Flotta Noleggio** | Le risorse a noleggio, descritte in [Dashboard Noleggi](dashboard-noleggi.md). |
 
 ## Note
