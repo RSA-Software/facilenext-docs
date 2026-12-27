@@ -30,7 +30,10 @@ Ogni schermata che apri aggiunge una linguetta in alto. Passi dall'una all'altra
 fattura a metà, controllare un articolo e tornare indietro.
 
 - **Home** resta sempre aperta; le altre si chiudono con la **X**.
-- Quando chiudi una linguetta passi a quella vicina; chiusa l'ultima torni alla Home.
+- Quando chiudi una linguetta passi a quella vicina; chiusa l'ultima torni alla Home. Se chiudi una linguetta che non stai guardando,
+  resti dove sei.
+- Dopo un **Salva**, il comando che crea una scheda nuova la apre vuota.
+- Se passi ad altro mentre un **Salva** è in corso, il salvataggio finisce e tu resti dove sei.
 
 !!! warning "Una sola scheda per tipo"
     Se apri un altro cliente, prende il posto di quello che stavi guardando. Lo stesso vale per articoli, fatture e tutte le

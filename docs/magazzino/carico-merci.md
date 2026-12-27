@@ -82,6 +82,8 @@ Il deposito non è in testata: il programma usa quello dell'utente o quello atti
 | **Lotto**, **SSCC**, **GTIN**, **Scadenza** | I dati di tracciabilità: partita di produzione, codice del pallet, codice della confezione e scadenza. Compaiono solo se la ditta usa i lotti. |
 | **Seriali** | Le matricole, per gli articoli che le gestiscono. |
 
+Quando scrivi un codice, anche con il lettore di codici a barre, il programma legge descrizione, IVA, unità di misura e prezzo dell'articolo. Puoi premere subito **Salva**: aspetta che arrivino. Se scrivi un altro codice vale l'ultimo. Un prezzo che scrivi tu dopo il codice resta. Se cambi l'articolo di una riga già salvata, descrizione, IVA e unità di misura diventano quelle nuove; prezzo e sconti restano i tuoi: controllali.
+
 Nella griglia delle righe le colonne **Spese**, **Lotto**, **SSCC**, **GTIN**, **Scadenza**, **Riferimento**, **Deposito**, **Commessa** e **Cen. Costo** compaiono solo se almeno una riga le usa.
 
 ## Pulsanti e comandi
@@ -147,6 +149,8 @@ Nella scheda della riga, **Ricarico** apre i prezzi dei listini di vendita e **B
 | *Data fuori dell'esercizio corrente! Vuoi continuare?* | La data del carico non è nell'anno di lavoro. | Premi **Correggi**, oppure **Continua** se è voluto. |
 | *Anomala differenza tra data carico e data documento. Si prega di verificarne la correttezza. Vuoi continuare?* | Fra le due date passano più di 60 giorni. Un avviso uguale esiste per la data della fattura. | Controlla l'anno e correggi. |
 | *Articolo Inesistente!* | Il codice non è in archivio. | Correggilo, oppure conferma *Vuoi crearlo?*. |
+| *La riga non è stata salvata: l'articolo &lt;codice&gt; non è stato letto. Premi di nuovo Salva per riprovare.* | Hai premuto **Salva** sulla riga, ma l'articolo non si è potuto leggere: la connessione si è interrotta o non c'è stata risposta entro 10 secondi. | Premi di nuovo **Salva**: l'articolo si rilegge. Se il messaggio torna, controlla la connessione. |
+| *La riga non è stata salvata: i dati dell'articolo non sono arrivati. Controlla il prezzo e premi di nuovo Salva.* | L'articolo c'è, ma il suo prezzo non è arrivato. | Controlla prezzo e sconti, scrivili se mancano e premi di nuovo **Salva**: la riga si registra come la vedi. |
 | *Il codice articolo contiene un carattere non ammesso ( ? _ % * \ / . ).* | Il codice nuovo ha un carattere vietato. | Toglilo. |
 | *Indicare l'aliquota IVA.* | Manca l'IVA dell'articolo nuovo. Messaggi simili chiedono descrizione e reparto. | Compila il campo. |
 | *Nessuna lettura nel file. Per questo lettore il file e' di solito "&lt;file&gt;".* | Il file è vuoto o è di un altro lettore. | Controlla modello e file. |

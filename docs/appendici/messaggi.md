@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-27 — **1300 messaggi**.
+Aggiornato al 2026-12-27 — **1302 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -770,6 +770,8 @@ Aggiornato al 2026-12-27 — **1300 messaggi**.
 | *La ricevuta fiscale selezionata non ha un cliente intestatario.* | Vendite: [Gestione dei documenti](../vendite/gestione-documenti.md) | Ricevuta senza cliente. | Indicalo nella scheda. |
 | *La richiesta verra' poi CANCELLATA dall'archivio.* | Ordini: [Richieste d'offerta](../ordini/richieste-offerta.md) | È accesa **Rimuovi la richiesta offerta**. | Annulla se vuoi conservarla. |
 | *La riga e' gia' al limite del suo livello.* | Archivi: [Tassonomie](../archivi/tassonomie.md) | La voce è già la prima o l'ultima. | Niente. |
+| *La riga non è stata salvata: i dati dell'articolo non sono arrivati. Controlla il prezzo e premi di nuovo Salva.* | Vendite: [Scheda del documento](../vendite/documento.md) · Magazzino: [Carico Merci](../magazzino/carico-merci.md) | L'articolo c'è, ma il suo prezzo non è arrivato. | Controlla prezzo e sconti, scrivili se mancano e premi di nuovo **Salva**: la riga si registra come la vedi. |
+| *La riga non è stata salvata: l'articolo &lt;codice&gt; non è stato letto. Premi di nuovo Salva per riprovare.* | Vendite: [Scheda del documento](../vendite/documento.md) · Magazzino: [Carico Merci](../magazzino/carico-merci.md) | Hai premuto **Salva** sulla riga, ma l'articolo non si è potuto leggere: la connessione si è interrotta o non c'è stata risposta entro 10 secondi. | Premi di nuovo **Salva**: l'articolo si rilegge. Se il messaggio torna, controlla la connessione. |
 | *La riga scelta non ha un movimento di magazzino da correggere: è una riga che la fattura ha in più.* | Magazzino: [Controllo Merci in Entrata](../magazzino/controllo-merci.md) | L'articolo è in fattura ma non è stato caricato. | Aggiungilo al carico, se è arrivato, o lascia l'anomalia. |
 | *L'articolo e' gia' eliminato: lo cancelli definitivamente?* | Archivi: [Scheda dell'articolo](../archivi/articolo-scheda.md) | Hai premuto **Elimina** su un articolo già eliminato. | Conferma solo se non ti serve più. |
 | *L'articolo fa parte di un Gruppo Mix. Vuole inserire in promozione anche gli altri articoli del gruppo?* | Archivi: [Analisi Listino da Vendite/Esistenza](../archivi/analisi-listino.md) | Stai creando una promozione su un articolo di un gruppo. | **Sì** per tutto il gruppo, **No** solo per questo. |

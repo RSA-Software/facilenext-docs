@@ -141,6 +141,8 @@ Nella sezione **Righe**:
 | **Aggiungi**, **Modifica**, **Elimina** | Lavorano sulla riga scelta. Su un documento già emesso **Modifica** diventa **Dettagli** e la riga si può solo leggere. |
 | **Da Ordinare** | Sugli ordini clienti: segna le righe da ordinare al fornitore. |
 
+Quando scrivi un codice, anche con il lettore di codici a barre, il programma legge descrizione, IVA, unità di misura e prezzo dell'articolo. Puoi premere subito **Salva**: aspetta che arrivino. Se scrivi un altro codice vale l'ultimo. Un prezzo che scrivi tu dopo il codice resta.
+
 ## Come si fa
 
 ### Creare ed emettere un documento
@@ -293,6 +295,8 @@ Se nel frattempo hai aperto un altro documento, il titolo della finestra cominci
 | *E' necessario selezionare una riga!* | Nessuna riga scelta. | Clicca una riga. |
 | *Il Codice Iva non è valido o disponibile.* / *Il codice del Deposito non è valido o disponibile.* | Codice inesistente nella riga. | Sceglilo con la lente. |
 | *I Dati del documento non possono essere modificati.* | Documento già emesso. | Annullalo e ripristinalo, poi correggi. |
+| *La riga non è stata salvata: l'articolo &lt;codice&gt; non è stato letto. Premi di nuovo Salva per riprovare.* | Hai premuto **Salva** sulla riga, ma l'articolo non si è potuto leggere: la connessione si è interrotta o non c'è stata risposta entro 10 secondi. | Premi di nuovo **Salva**: l'articolo si rilegge. Se il messaggio torna, controlla la connessione. |
+| *La riga non è stata salvata: i dati dell'articolo non sono arrivati. Controlla il prezzo e premi di nuovo Salva.* | L'articolo c'è, ma il suo prezzo non è arrivato. | Controlla prezzo e sconti, scrivili se mancano e premi di nuovo **Salva**: la riga si registra come la vedi. |
 | *Il documento non è stato salvato: il ricalcolo dei totali non è riuscito. Riprova con Salva.* / *Il documento non è stato salvato: il ricalcolo dei totali non risponde. Riprova con Salva.* | Hai premuto **Salva** mentre i totali si ricalcolavano, e il ricalcolo si è interrotto o non ha risposto entro 10 secondi. | Premi di nuovo **Salva**: il ricalcolo si ripete da solo. Se il messaggio torna, controlla la connessione. |
 | *Il documento è bloccato. Per eseguire la stampa il documento deve essere sbloccato!* | Il documento è in uso. | Attendi che venga chiuso e riprova. |
 | *Il record è stato modificato da un altro nodo della rete.* | Un collega lo ha salvato mentre lo avevi aperto. | Riaprilo e ripeti la modifica. |
