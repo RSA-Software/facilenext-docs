@@ -63,7 +63,7 @@ All'apertura vedi solo le scadenze ancora aperte dei prossimi sette giorni. Per 
 1. Clicca la scadenza.
 2. Premi **Incassa** (o **Paga**): si apre la finestra **Incasso Scadenza** (o **Pagamento Scadenza**).
 3. Controlla la **Data Incasso** (o **Data Pagamento**), che propone la data della scadenza.
-4. Conferma: compare *Incasso registrato.* (o *Pagamento registrato.*) e viene scritto anche il movimento di prima nota.
+4. Conferma: vengono scritti anche la [distinta](distinte.md) e il movimento di prima nota, e il messaggio ne dice i numeri: *Incasso registrato: distinta n. &lt;n&gt;, Prima Nota n. &lt;n&gt;.* (o *Pagamento registrato: …*).
 
 Per incassare più scadenze insieme, o solo una parte, usa le [distinte](distinte.md).
 
@@ -73,12 +73,17 @@ Per incassare più scadenze insieme, o solo una parte, usa le [distinte](distint
 2. Premi **Incassa** (o **Paga**).
 3. Premi **Procedi**: la scadenza torna aperta.
 
-Se la scadenza è stata chiusa con una [distinta](distinte.md) da qui non si riapre: elimina la distinta.
+Con la scadenza si eliminano anche la distinta e il movimento di prima nota che **Incassa** aveva creato: la conferma ne dice i
+numeri. Può farlo chi può incassare, non serve essere amministratore.
 
-!!! warning
+Se la scadenza è in una [distinta](distinte.md) fatta dalle distinte, o insieme ad altre scadenze, da qui non si riapre: un
+amministratore deve eliminare la distinta.
 
-    Il movimento di prima nota già registrato non viene cancellato: se serve, eliminalo da [Gestione Prima Nota](../contabilita/prima-nota.md).
-    Se poi incassi di nuovo la stessa scadenza, il programma la chiude ma non registra un altro movimento.
+!!! note "Incassi senza distinta"
+
+    Quelli registrati prima di questa versione, o dal programma per Windows, non hanno la distinta: la scadenza torna aperta ma il
+    movimento di prima nota resta, e se non vale più va eliminato a mano. Se lo lasci e incassi di nuovo, la finestra ti dice che c'è
+    già: la scadenza si chiude con quello e non se ne registra un altro.
 
 ## Controlli e messaggi
 
@@ -87,8 +92,8 @@ Se la scadenza è stata chiusa con una [distinta](distinte.md) da qui non si ria
 | *E' necessario selezionare una riga!* | Nessuna scadenza scelta. | Clicca la riga. |
 | *&lt;cosa manca&gt; Completare la scadenza dalla scheda.* | La scadenza è incompleta. | Aprila con **Modifica** e completala. |
 | *La data dell'incasso non appartiene all'esercizio in uso.* (o *del pagamento*) | Data di un altro anno. | Cambia la data. |
-| *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Il movimento di Prima Nota già registrato non viene cancellato: va tolto a mano se serve.* | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
-| *La scadenza n. &lt;n&gt; è incassata con la distinta n. &lt;n&gt; del &lt;data&gt;: togli l'incasso dalla distinta* (o *è pagata con la distinta … togli il pagamento dalla distinta*) | La scadenza è stata chiusa da una distinta, anche se è ancora da confermare o ha un assegno da incassare. Non è cambiato niente. | Elimina la [distinta](distinte.md): le sue scadenze tornano tutte aperte e il suo movimento di Prima Nota si cancella. |
+| *La scadenza n. &lt;numero&gt; è già incassata: torna da incassare. Si eliminano anche la distinta n. &lt;n&gt; del &lt;data&gt; e il suo movimento di Prima Nota n. &lt;n&gt;.* (o, senza distinta, *Il movimento di Prima Nota già registrato resta: se non vale più, va eliminato a mano.*) | Hai premuto **Incassa** su una scadenza chiusa. Per i fornitori: *pagata*, *da pagare*. | **Procedi** solo se vuoi riaprirla. |
+| *La scadenza n. &lt;n&gt; è incassata con la distinta di incasso n. &lt;n&gt; del &lt;data&gt;: per riaprirla va eliminata la distinta, e può farlo solo un amministratore, dalle distinte di incasso* (o *è pagata con la distinta di pagamento …*) | La scadenza è stata chiusa da una distinta fatta dalle distinte, o che ha altre scadenze. Non è cambiato niente. | Un amministratore elimina la [distinta](distinte.md): le sue scadenze tornano tutte aperte e il suo movimento di Prima Nota si cancella. |
 | *Il record è stato modificato da un altro nodo della rete.* | Un collega ha appena incassato, riaperto o cambiato la stessa scadenza. | Aggiorna l'elenco e controlla la scadenza prima di riprovare. |
 | *Causale Contabile Incassi non Impostata o non Valida.* / *Causale Contabile Pagamenti non Impostata o non Valida.* | Manca la causale nella ditta. | Impostala nella [ditta](../archivi/ditte.md). |
 | *Vuoi eliminare la scadenza n. &lt;numero&gt;?* | Conferma di cancellazione. | Conferma solo se sei sicuro. |

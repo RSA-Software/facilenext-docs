@@ -90,6 +90,10 @@ La scadenza incassata solo in parte viene divisa e il resto rimane aperto.
 
     Le scadenze tornano aperte e il movimento di Prima Nota viene cancellato. Una distinta salvata non si modifica: si elimina e si rifà.
 
+!!! note "Le distinte che non hai fatto tu"
+
+    **Incassa** e **Paga** dello [scadenziario](scadenziario.md) creano da soli una distinta con quella scadenza: la trovi nell'elenco con le altre.
+
 ### Stampare l'elenco
 
 1. Premi **Stampa Elenco**.
@@ -101,6 +105,7 @@ La scadenza incassata solo in parte viene divisa e il resto rimane aperto.
 
 | Messaggio | Causa | Cosa fare |
 |---|---|---|
+| *La scadenza n. &lt;n&gt; era già incassata ed è stata riaperta, ma il suo movimento di Prima Nota n. &lt;n&gt; del &lt;data&gt; c'è ancora. Se vale, chiudila con «Incassa» dallo scadenzario, che non ne scrive un altro; se non vale più, elimina quel movimento e riprova* (per i fornitori *pagata* e «Paga») | Stai mettendo in una distinta una scadenza che ha già il suo movimento. Non è cambiato niente. | Se il movimento vale premi **Incassa** (o **Paga**) nello [scadenziario](scadenziario.md). Altrimenti eliminalo dalla [prima nota](../contabilita/prima-nota.md) e rifai la distinta. |
 | *Indicare il cliente.* / *Indicare il fornitore.* | Intestatario mancante. | Sceglilo. |
 | *Indicare la data della distinta.* / *Indicare la sezione del movimento.* | Dato mancante. | Compilalo. |
 | *Nessuna Scadenza Selezionata!* | Nessun importo sulle righe. | Spunta le scadenze. |
