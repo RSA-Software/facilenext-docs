@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-27 — **1298 messaggi**.
+Aggiornato al 2026-12-27 — **1300 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -323,6 +323,7 @@ Aggiornato al 2026-12-27 — **1298 messaggi**.
 | *Il documento non e' ancora stato stampato: non puo' essere inviato per email.* | Ordini: [Richieste d'offerta](../ordini/richieste-offerta.md) | La richiesta è solo salvata. | Stampala, poi inviala. |
 | *Il documento non e' ancora stato stampato o contabilizzato: non puo' essere inviato per email.* | Ordini: [Ordini clienti](../ordini/ordini-clienti.md) | L'ordine è solo salvato. | Stampalo, poi invialo. |
 | *Il documento non ha scadenze da incassare.* | Scadenze: [Distinte Incasso e Distinte Pagamento](../scadenze/distinte.md) | Incasso richiesto su un documento senza scadenze. | Controlla il documento. |
+| *Il documento non è stato salvato: il ricalcolo dei totali non è riuscito. Riprova con Salva.* / *Il documento non è stato salvato: il ricalcolo dei totali non risponde. Riprova con Salva.* | Vendite: [Scheda del documento](../vendite/documento.md) | Hai premuto **Salva** mentre i totali si ricalcolavano, e il ricalcolo si è interrotto o non ha risposto entro 10 secondi. | Premi di nuovo **Salva**: il ricalcolo si ripete da solo. Se il messaggio torna, controlla la connessione. |
 | *Il documento richiesto non esiste in archivio.* | Ordini: [Richieste d'offerta](../ordini/richieste-offerta.md) | Numero, anno o registro sbagliati. | Controllali. |
 | *Il documento risulta gia' contabilizzato. Vuoi continuare?* | Contabilità: [Fatture Elettroniche Attive](../contabilita/fatture-elettroniche-attive.md), [Fatture Elettroniche Passive](../contabilita/fatture-elettroniche-passive.md) | Possibile doppia registrazione. | Controlla la prima nota prima di confermare. |
 | *Il documento è bloccato. Per eseguire la stampa il documento deve essere sbloccato!* | Vendite: [Scheda del documento](../vendite/documento.md) | Il documento è in uso. | Attendi che venga chiuso e riprova. |
@@ -763,6 +764,7 @@ Aggiornato al 2026-12-27 — **1298 messaggi**.
 | *La Ragione Sociale 1 non può essere vuota* | Archivi: [Gestione Clienti](../archivi/clienti.md) | Come sopra, premendo **Salva** da un'altra linguetta. | Compila **Rag. Sociale 1 / Cognome** in **Generale**. |
 | *La Ragione Sociale 1 non può essere vuota* | Archivi: [Gestione Fornitori](../archivi/fornitori.md) | Come sopra, salvando un fornitore nuovo da un'altra linguetta. | Compila **Rag. Sociale 1 / Cognome** in **Generale**. |
 | *La registrazione n. &lt;numero&gt; è salvata, ma le sue scadenze non sono state confermate: vanno inserite nello scadenzario.* | Contabilità: [Gestione Prima Nota](../contabilita/prima-nota.md) | Hai aperto un'altra registrazione, o chiuso la scheda, prima di confermare **Dettaglio Scadenze**. | Inserisci le rate nello [Scadenziario](../scadenze/scadenziario.md). |
+| *La registrazione non è stata salvata: il ricalcolo dei totali non è riuscito. Riprova con Salva.* / *La registrazione non è stata salvata: il ricalcolo dei totali non risponde. Riprova con Salva.* | Contabilità: [Gestione Prima Nota](../contabilita/prima-nota.md) | Hai premuto **Salva** mentre i totali si ricalcolavano, e il ricalcolo si è interrotto o non ha risposto entro 10 secondi. Se la registrazione è nuova il messaggio dice *La registrazione nuova*; se intanto ne hai aperta un'altra, ne riporta il numero. | Premi di nuovo **Salva**: il ricalcolo si ripete da solo. Se il messaggio torna, controlla la connessione. |
 | *La regola e' disabilitata.* | Archivi: [Calcolo Scorta Ottimale](../archivi/articoli-scorta-ottimale.md) | Hai provato ad applicarla da sola. | Spegni **Disabilitata**. |
 | *La regola prende gli articoli da un file Excel: dal web non si puo' eseguire.* | Archivi: [Calcolo Scorta Ottimale](../archivi/articoli-scorta-ottimale.md) | La regola usa un elenco che qui non si può leggere. | Crea una regola con i filtri. |
 | *La ricevuta fiscale selezionata non ha un cliente intestatario.* | Vendite: [Gestione dei documenti](../vendite/gestione-documenti.md) | Ricevuta senza cliente. | Indicalo nella scheda. |

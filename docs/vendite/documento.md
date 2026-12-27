@@ -291,6 +291,7 @@ Se nel frattempo hai aperto un altro documento, il titolo della finestra cominci
 | *E' necessario selezionare una riga!* | Nessuna riga scelta. | Clicca una riga. |
 | *Il Codice Iva non è valido o disponibile.* / *Il codice del Deposito non è valido o disponibile.* | Codice inesistente nella riga. | Sceglilo con la lente. |
 | *I Dati del documento non possono essere modificati.* | Documento già emesso. | Annullalo e ripristinalo, poi correggi. |
+| *Il documento non è stato salvato: il ricalcolo dei totali non è riuscito. Riprova con Salva.* / *Il documento non è stato salvato: il ricalcolo dei totali non risponde. Riprova con Salva.* | Hai premuto **Salva** mentre i totali si ricalcolavano, e il ricalcolo si è interrotto o non ha risposto entro 10 secondi. | Premi di nuovo **Salva**: il ricalcolo si ripete da solo. Se il messaggio torna, controlla la connessione. |
 | *Il documento è bloccato. Per eseguire la stampa il documento deve essere sbloccato!* | Il documento è in uso. | Attendi che venga chiuso e riprova. |
 | *Il record è stato modificato da un altro nodo della rete.* | Un collega lo ha salvato mentre lo avevi aperto. | Riaprilo e ripeti la modifica. |
 | *Il documento non e' ancora stato stampato: non puo' essere inviato per email.* | Documento non confermato. | Premi prima **Conferma**. |

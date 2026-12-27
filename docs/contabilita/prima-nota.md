@@ -168,6 +168,7 @@ Mentre il programma salva o elimina la registrazione, i comandi della scheda res
 | *Nessun movimento da esportare.* | I filtri non trovano registrazioni. | Allarga i filtri. |
 | *Manca la data di scadenza della rata &lt;numero&gt;.* | Rata senza data. | Inserisci la data. |
 | *La registrazione n. &lt;numero&gt; è salvata, ma le sue scadenze non sono state confermate: vanno inserite nello scadenzario.* | Hai aperto un'altra registrazione, o chiuso la scheda, prima di confermare **Dettaglio Scadenze**. | Inserisci le rate nello [Scadenziario](../scadenze/scadenziario.md). |
+| *La registrazione non è stata salvata: il ricalcolo dei totali non è riuscito. Riprova con Salva.* / *La registrazione non è stata salvata: il ricalcolo dei totali non risponde. Riprova con Salva.* | Hai premuto **Salva** mentre i totali si ricalcolavano, e il ricalcolo si è interrotto o non ha risposto entro 10 secondi. Se la registrazione è nuova il messaggio dice *La registrazione nuova*; se intanto ne hai aperta un'altra, ne riporta il numero. | Premi di nuovo **Salva**: il ricalcolo si ripete da solo. Se il messaggio torna, controlla la connessione. |
 
 ## Note
 
