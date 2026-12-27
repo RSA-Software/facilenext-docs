@@ -141,7 +141,7 @@ Nella sezione **Righe**:
 | **Aggiungi**, **Modifica**, **Elimina** | Lavorano sulla riga scelta. Su un documento già emesso **Modifica** diventa **Dettagli** e la riga si può solo leggere. |
 | **Da Ordinare** | Sugli ordini clienti: segna le righe da ordinare al fornitore. |
 
-Quando scrivi un codice, anche con il lettore di codici a barre, il programma legge descrizione, IVA, unità di misura e prezzo dell'articolo. Puoi premere subito **Salva**: aspetta che arrivino. Se scrivi un altro codice vale l'ultimo. Un prezzo che scrivi tu dopo il codice resta. Se cambi l'articolo, lotto, SSCC, GTIN, scadenza e numeri di serie si svuotano: riscrivili.
+Quando scrivi un codice, anche con il lettore di codici a barre, il programma legge descrizione, IVA, unità di misura e prezzo dell'articolo. Puoi premere subito **Salva**: aspetta che arrivino. Se scrivi un altro codice vale l'ultimo. Un prezzo che scrivi tu dopo il codice resta. Se cambi l'articolo, lotto, SSCC, GTIN, scadenza e numeri di serie si svuotano: riscrivili. Se in una riga già salvata torni all'articolo di prima, tornano com'erano.
 
 ## Come si fa
 

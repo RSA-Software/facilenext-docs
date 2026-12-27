@@ -82,7 +82,7 @@ Il deposito non è in testata: il programma usa quello dell'utente o quello atti
 | **Lotto**, **SSCC**, **GTIN**, **Scadenza** | I dati di tracciabilità: partita di produzione, codice del pallet, codice della confezione e scadenza. Compaiono solo se la ditta usa i lotti. |
 | **Seriali** | Le matricole, per gli articoli che le gestiscono. |
 
-Quando scrivi un codice, anche con il lettore di codici a barre, il programma legge descrizione, IVA, unità di misura e prezzo dell'articolo. Puoi premere subito **Salva**: aspetta che arrivino. Se scrivi un altro codice vale l'ultimo. Un prezzo che scrivi tu dopo il codice resta. Se cambi l'articolo, anche in una riga già salvata, prezzo e sconti diventano quelli proposti per il nuovo articolo; lotto, SSCC, GTIN, scadenza e numeri di serie si svuotano: riscrivili.
+Quando scrivi un codice, anche con il lettore di codici a barre, il programma legge descrizione, IVA, unità di misura e prezzo dell'articolo. Puoi premere subito **Salva**: aspetta che arrivino. Se scrivi un altro codice vale l'ultimo. Un prezzo che scrivi tu dopo il codice resta. Se cambi l'articolo, anche in una riga già salvata, prezzo e sconti diventano quelli proposti per il nuovo articolo; lotto, SSCC, GTIN, scadenza e numeri di serie si svuotano: riscrivili. Se in una riga già salvata torni all'articolo di prima, tornano com'erano.
 
 Nella griglia delle righe le colonne **Spese**, **Lotto**, **SSCC**, **GTIN**, **Scadenza**, **Riferimento**, **Deposito**, **Commessa** e **Cen. Costo** compaiono solo se almeno una riga le usa.
 
