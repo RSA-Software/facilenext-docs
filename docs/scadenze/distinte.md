@@ -87,7 +87,9 @@ La scadenza incassata solo in parte viene divisa e il resto rimane aperto.
     cliente. Una distinta con una fattura da 200,00 e una ricevuta da 297,00 fa un movimento solo: 497,00 in dare alla cassa, 200,00 in avere al
     cliente e 297,00 in avere ai crediti da ricevute.
 
-    Le distinte già registrate non cambiano. Se per una vecchia i due conti sono rimasti aperti, eliminala e rifalla, oppure
+    Vale anche per la ricevuta di un esercizio precedente. Se l'archivio di quell'esercizio non c'è più, l'incasso va sul conto del cliente.
+
+    Le distinte già registrate non cambiano. Se per una vecchia i due conti sono rimasti aperti, eliminala e rifalla (serve un amministratore), oppure
     chiudili con un movimento di Prima Nota.
 
 ### Eliminare una distinta

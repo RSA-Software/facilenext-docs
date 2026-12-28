@@ -66,6 +66,9 @@ All'apertura vedi solo le scadenze ancora aperte dei prossimi sette giorni. Per 
    che deve ancora venire, il programma chiede conferma.
 4. Conferma: vengono scritti anche la [distinta](distinte.md) e il movimento di prima nota, e il messaggio ne dice i numeri: *Incasso registrato: distinta n. &lt;n&gt;, Prima Nota n. &lt;n&gt;.* (o *Pagamento registrato: …*).
 
+La scadenza di una ricevuta fiscale si chiude come [in una distinta](distinte.md): al posto del conto del cliente la Prima Nota chiude quello su cui
+la ricevuta è contabilizzata, di solito i *crediti da ricevute fiscali*.
+
 Per incassare più scadenze insieme, o solo una parte, usa le [distinte](distinte.md).
 
 ### Annullare un incasso o un pagamento

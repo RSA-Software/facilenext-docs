@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-27 — **1308 messaggi**.
+Aggiornato al 2026-12-28 — **1308 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
