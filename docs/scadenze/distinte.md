@@ -87,7 +87,8 @@ La scadenza incassata solo in parte viene divisa e il resto rimane aperto.
     cliente. Una distinta con una fattura da 200,00 e una ricevuta da 297,00 fa un movimento solo: 497,00 in dare alla cassa, 200,00 in avere al
     cliente e 297,00 in avere ai crediti da ricevute.
 
-    Vale anche per la ricevuta di un esercizio precedente. Se l'archivio di quell'esercizio non c'è più, l'incasso va sul conto del cliente.
+    Vale anche per la ricevuta di un esercizio precedente. Se non si riesce a leggerla nell'archivio di quell'esercizio, l'incasso va sul
+    conto del cliente e un avviso lo dice.
 
     Le distinte già registrate non cambiano. Se per una vecchia i due conti sono rimasti aperti, eliminala e rifalla (serve un amministratore), oppure
     chiudili con un movimento di Prima Nota.
@@ -119,6 +120,8 @@ La scadenza incassata solo in parte viene divisa e il resto rimane aperto.
 |---|---|---|
 | *La scadenza n. &lt;n&gt; risulta già contabilizzata: il suo movimento di Prima Nota n. &lt;n&gt; del &lt;data&gt; c'è ancora. Se vale, chiudila con «Incassa» dallo scadenzario, che non ne scrive un altro; se non vale più, elimina quel movimento e riprova. Se è tornata insoluta segna «Insoluto» nella sua scheda, e si incassa di nuovo* (per i fornitori «Paga») | Stai mettendo in una distinta una scadenza che ha già il suo movimento, di un incasso riaperto o di un effetto contabilizzato. Non è cambiato niente. | Se il movimento vale premi **Incassa** (o **Paga**) nello [scadenziario](scadenziario.md). Altrimenti eliminalo dalla [prima nota](../contabilita/prima-nota.md) e rifai la distinta. |
 | *La scadenza n. &lt;n&gt; è aperta ma è ancora nella distinta di incasso n. &lt;n&gt; del &lt;data&gt;, con il movimento di Prima Nota n. &lt;n&gt;. Se l'incasso vale, chiudila con «Incassa» dallo scadenzario, che non ne scrive un altro; se non vale più, chiudila con «Incassa» e poi annulla l'incasso: se ne vanno anche distinta e Prima Nota. Se è tornata insoluta segna «Insoluto» nella sua scheda, e si incassa di nuovo* (per una distinta fatta a mano: *se non vale più, va eliminata quella distinta, e può farlo solo un amministratore, dalle distinte di incasso*) | La scadenza è stata riaperta dal programma per Windows, che lascia distinta e movimento. Compare anche salvando o eliminando il suo documento. Non è cambiato niente. | Fai quello che dice il messaggio dallo [scadenziario](scadenziario.md), poi riprova. |
+| *Le ricevute di questa distinta sono su &lt;n&gt; conti di credito diversi, e in un movimento di Prima Nota ce ne stanno &lt;n&gt;: dividile in più distinte* | Le ricevute scelte sono contabilizzate su troppi conti diversi. La distinta non è stata registrata. | Fai più distinte, con meno ricevute ciascuna. |
+| *La ricevuta &lt;numero&gt; del &lt;anno&gt; non si è potuta leggere nell'archivio del suo esercizio: l'incasso è andato sul conto del cliente. Se era contabilizzata su un altro conto, chiudilo con un movimento di Prima Nota.* (o *Le ricevute …*, se sono più di una) | L'archivio di quell'esercizio non c'è più, non si apre o non contiene la ricevuta. La distinta è registrata lo stesso. | Se la ricevuta era sui *crediti da ricevute*, spostaci l'avere con un movimento di Prima Nota. |
 | *Indicare il cliente.* / *Indicare il fornitore.* | Intestatario mancante. | Sceglilo. |
 | *Indicare la data della distinta.* / *Indicare la sezione del movimento.* | Dato mancante. | Compilalo. |
 | *Nessuna Scadenza Selezionata!* | Nessun importo sulle righe. | Spunta le scadenze. |

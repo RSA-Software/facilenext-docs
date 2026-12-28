@@ -111,6 +111,9 @@ Viene registrato il movimento di Prima Nota e chiuse le scadenze della distinta.
 
     Vengono scritti movimenti di Prima Nota: controlla bene i filtri prima di confermare.
 
+L'effetto di una ricevuta chiude il conto su cui la ricevuta è contabilizzata, di solito i *crediti da ricevute fiscali*, e non quello del cliente,
+come [in una distinta](distinte.md).
+
 ### Creare il file RI.BA. per la banca
 
 1. Scegli **Generazione File Flusso RI.BA.**
@@ -130,6 +133,7 @@ Viene registrato il movimento di Prima Nota e chiuse le scadenze della distinta.
 | *Il numero di scadenza finale non può precedere quello iniziale.* | Numeri errati. | Correggili. |
 | *Indichi la causale contabile.* / *La causale contabile deve essere del Libro Giornale.* / *La causale contabile deve essere riferita ai clienti.* | Causale mancante o non adatta. | Scegline un'altra. |
 | *L’esercizio della data di contabilizzazione risulta chiuso. Vuoi contabilizzare lo stesso?* | Esercizio chiuso. | Conferma solo se sei sicuro. |
+| *La ricevuta &lt;numero&gt; del &lt;anno&gt; non si è potuta leggere nell'archivio del suo esercizio: l'incasso è andato sul conto del cliente. Se era contabilizzata su un altro conto, chiudilo con un movimento di Prima Nota.* (o *Le ricevute …*, se sono più di una) | L'archivio di quell'esercizio non c'è più, non si apre o non contiene la ricevuta. Gli effetti sono contabilizzati lo stesso. | Se la ricevuta era sui *crediti da ricevute*, spostaci l'avere con un movimento di Prima Nota. |
 | *Nessun effetto corrisponde ai filtri: non è stato scritto nessun movimento.* | Niente da contabilizzare. | Controlla i filtri. |
 | *Indichi il codice SIA della ditta.* / *Indichi la banca della ditta.* | Dati per il flusso mancanti. | Compilali. |
 | *Nessuna RI.BA. corrisponde ai filtri: il file non è stato generato.* | Nessuna ricevuta. | Controlla i filtri. |
