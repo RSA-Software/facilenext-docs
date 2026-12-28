@@ -66,6 +66,8 @@ Sul mastro dei clienti conto e sottoconto non si indicano: li mette il documento
 
 Se un documento ha un problema viene saltato e segnalato; gli altri proseguono.
 
+Un documento con il totale negativo si registra al contrario di uno positivo: quello che andrebbe in dare va in avere, e viceversa. Vale anche quando è negativa una sola aliquota.
+
 ### Controllo Fatture / Mov. Contabili
 
 Confronta tutti i documenti contabilizzati dell'esercizio con la prima nota. Non modifica niente. Lo stesso controllo esiste per le pro forma, se la ditta le movimenta.
