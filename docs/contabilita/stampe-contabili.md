@@ -45,6 +45,8 @@ A sinistra **Quale stampa**, con la casella **Cerca una stampa…** e le voci ra
 
 Le caselle **Aggiorna Progressivo Pagine**, **Aggiorna Data Stampa Bollato**, **Aggiorna Progressivo Righi** e **Aggiorna Totali Libro Giornale** scrivono i progressivi sulla ditta a stampa fatta.
 
+Se il tuo utente è legato a una sezione, **Sezione** è già compilata e bloccata: stampe ed Excel riportano solo quella. Gli elenchi IVA non hanno questo limite.
+
 ## Pulsanti e comandi
 
 | Comando | Effetto |
