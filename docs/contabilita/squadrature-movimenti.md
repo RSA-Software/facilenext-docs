@@ -36,7 +36,7 @@ I filtri della stampa e, in alto, i comandi.
 |---|---|
 | **Dal Numero**, **Al Numero** | Intervallo dei numeri di registrazione. |
 | **Data Iniziale**, **Data Finale** | Periodo da controllare. |
-| **Sezione** | Vuota = tutte. |
+| **Sezione** | Vuota = tutte. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 | **Causale** | Vuota = tutte. |
 
 ## Pulsanti e comandi

@@ -109,6 +109,8 @@ Se nella ditta è attiva la gestione farmaceutica compaiono **Tipo Destinatario*
 | **Vendite** | Quanto i tuoi clienti hanno comprato, in un periodo, degli articoli che hanno questo fornitore come abituale. Non sono gli acquisti fatti da lui. |
 | **Rentri** | **Albo Gestione Ambientale**, numeri e tipo di autorizzazione. |
 
+Se il tuo utente è legato a una sezione, **Totali**, **Scadenze**, **Contabilità** e **Vendite** riportano solo quella.
+
 ## Pulsanti e comandi
 
 | Comando | Effetto |

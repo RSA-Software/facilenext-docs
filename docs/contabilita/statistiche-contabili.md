@@ -35,7 +35,7 @@ Ogni statistica ha **Periodo** e **Filtri**; vendite e acquisti hanno il **Raggr
 | Elemento | Descrizione |
 |---|---|
 | **Data Iniziale**, **Data Finale** | Periodo nell'anno di esercizio. |
-| **Sezione** | Vuota = tutte. |
+| **Sezione** | Vuota = tutte. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 | **Cliente** (vendite) / **Fornitore** (acquisti) | Vuoto = tutti. |
 | **Raggruppamento** | **Nessuno**, **Mensile**, **Cliente** o **Fornitore**, **Sezione**. |
 | **Mastro**, **Conto**, **Sottoconto** | Solo acquisti su conto: il conto da analizzare. |

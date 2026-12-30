@@ -36,7 +36,7 @@ In alto il titolo **Scheda Cliente**, con il conto scelto, e i comandi; poi i fi
 | Elemento | Descrizione |
 |---|---|
 | **Data Iniziale**, **Data Finale** | Periodo; in partenza dal primo all'ultimo movimento registrato. |
-| **Sezione** | Vuota = tutte. |
+| **Sezione** | Vuota = tutte. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 | **Calcola Saldo Iniziale** | Porta nei totali quanto maturato prima del periodo. |
 | **Aggiornamento Automatico** | Rilegge la scheda a ogni cambio di filtro. |
 | **Mastro**, **Conto** | Il mastro clienti è fisso; il conto (Italia o estero) si imposta in base al cliente. |

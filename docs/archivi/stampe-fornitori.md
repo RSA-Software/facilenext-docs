@@ -49,7 +49,7 @@ Tutti i movimenti contabili del fornitore in un periodo, con il saldo riga per r
 | **Salto Pagina** | Una pagina nuova per ogni fornitore. |
 | **Da Fornitore**, **A Fornitore** | All'apertura il primo e l'ultimo dell'archivio. |
 | **Zona**, **Cat. Economica** | Filtri sull'anagrafica. |
-| **Sezioni** | Le sezioni da comprendere (le suddivisioni dell'attività con numerazione propria). Nessuna spunta vuol dire tutte. |
+| **Sezioni** | Le sezioni da comprendere (le suddivisioni dell'attività con numerazione propria). Nessuna spunta vuol dire tutte. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 
 **Esp. Excel** esporta gli stessi movimenti in un file Excel.
 
@@ -93,6 +93,8 @@ Il riepilogo di imponibili e imposta per fornitore nell'anno di lavoro, sulle so
 | *Il report non ha prodotto alcun risultato.* | Nessun fornitore risponde ai filtri. | Allarga i filtri; in quelli di testo controlla l'asterisco. |
 
 ## Note
+
+Se il tuo utente è legato a una sezione, **Stampa Saldi** e le stampe delle schede riportano solo quella.
 
 La **Stampa Scheda Fornitori** è la stessa che trovi in Contabilità.
 

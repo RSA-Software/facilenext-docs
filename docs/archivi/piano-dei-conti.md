@@ -101,7 +101,7 @@ Aggiunge dare, avere e saldo e chiude con i totali di attività, passività, cos
 | **Ordinamento Cli/For** | CODICE o ALFABETICO. |
 | **Data Iniziale**, **Data Finale** | Proposte dal 1° gennaio dell'esercizio a oggi. |
 | **Mastro Iniziale**, **Mastro Finale** | L'intervallo da stampare. |
-| **Sezione** | Zero significa tutte. |
+| **Sezione** | Zero significa tutte. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 
 ## Pulsanti e comandi
 

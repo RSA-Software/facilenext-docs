@@ -59,7 +59,7 @@ La scheda contabile: tutti i movimenti del cliente in un periodo, con il saldo c
 | **Stampa Indirizzo** | Aggiunge l'indirizzo, per poter spedire la scheda. |
 | **Da Cliente**, **A Cliente** | All'apertura il primo e l'ultimo dell'archivio. |
 | **Zona**, **Cat. Economica**, **Gruppo Aziende** | Filtri sull'anagrafica. |
-| **Sezioni** | Le sezioni da comprendere (le suddivisioni dell'attività con numerazione propria). Nessuna spunta vuol dire tutte. |
+| **Sezioni** | Le sezioni da comprendere (le suddivisioni dell'attività con numerazione propria). Nessuna spunta vuol dire tutte. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 
 Premendo **Stampa** il programma chiede *Vuoi la stampa in ordine alfabetico?*: con **No** l'ordine è per codice. **Esp. Excel** esporta gli stessi movimenti in un file Excel.
 
@@ -132,6 +132,8 @@ Conviene stampare prima l'**Elenco**, controllare chi ha diritto al buono e poi 
 | *Il report non ha prodotto alcun risultato.* | Nessun cliente risponde ai filtri. | Allarga i filtri; in quelli di testo controlla l'asterisco. |
 
 ## Note
+
+Se il tuo utente è legato a una sezione, **Stampa Saldi** e le stampe delle schede riportano solo quella.
 
 - Nelle stampe **Saldi**, **Condizioni Contrattuali** e **Buoni Sconto** la stampa parte anche con ++f2++.
 - La **Stampa Scheda Clienti** è la stessa che trovi in Contabilità.

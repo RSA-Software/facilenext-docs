@@ -40,7 +40,7 @@ Tre schermate con la stessa forma, una per voce di menu: i filtri e i comandi **
 | **Stampa Indirizzo** | Solo clienti. |
 | **Da Cliente** / **A Cliente**, **Da Fornitore** / **A Fornitore** | Intervallo di codici. |
 | **Zona**, **Cat. Economica**, **Gruppo Aziende** | Filtri anagrafici; il gruppo aziende vale solo per i clienti. |
-| **Sezioni** | Una o più sezioni. |
+| **Sezioni** | Una o più sezioni. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 | **Mastro**, **Conto**, **Sottoconto** | Solo per i conti: zero significa tutti. |
 
 ## Pulsanti e comandi

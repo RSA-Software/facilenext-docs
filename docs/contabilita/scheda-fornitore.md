@@ -35,7 +35,7 @@ Titolo e comandi in alto, poi i filtri, i movimenti e i totali **Dare**, **Avere
 | Elemento | Descrizione |
 |---|---|
 | **Data Iniziale**, **Data Finale** | Periodo; la data finale è obbligatoria. |
-| **Sezione** | Restringe a una sezione. |
+| **Sezione** | Restringe a una sezione. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 | **Calcola Saldo Iniziale** | Porta nei totali quanto maturato prima del periodo. |
 | **Aggiornamento Automatico** | Rilegge a ogni cambio di filtro. |
 | **Mastro**, **Conto**, **Fornitore** | Il mastro fornitori è fisso; il conto si imposta in base al fornitore. |

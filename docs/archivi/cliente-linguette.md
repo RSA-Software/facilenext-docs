@@ -76,6 +76,8 @@ Per le persone trovi in più i **Dati di Nascita**: luogo, CAP, provincia, data 
 | **Contabilità** | I movimenti contabili, con il saldo riga per riga. |
 | **Acconti** | I movimenti degli acconti versati. |
 
+Se il tuo utente è legato a una sezione, **Totali**, **Scadenze** e **Contabilità** riportano solo quella.
+
 **Max. Fido** lo cambia il solo amministratore: per gli altri utenti è spento.
 
 ### Documenti

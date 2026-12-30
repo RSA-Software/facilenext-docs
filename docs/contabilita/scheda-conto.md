@@ -37,7 +37,7 @@ Come le schede cliente e fornitore: comandi, filtri, movimenti e totali. Le righ
 | **Mastro**, **Conto** | Si scelgono in cascata. |
 | **Sottoconto** / **Cliente** / **Fornitore** | Il terzo codice cambia nome secondo il mastro scelto. |
 | **Data Iniziale**, **Data Finale** | Periodo; la data finale è obbligatoria. |
-| **Sezione** | Restringe a una sezione. |
+| **Sezione** | Restringe a una sezione. Se il tuo utente è legato a una sezione, è già compilata e bloccata. |
 | **Calcola Saldo Iniziale**, **Aggiornamento Automatico** | Come nella [Scheda cliente](scheda-cliente.md). |
 
 Un codice che non esiste torna a zero.

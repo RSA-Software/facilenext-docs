@@ -58,7 +58,7 @@ Su schermi stretti alcune colonne non compaiono.
 | **Codice Iniziale**, **Codice Finale** | Intervallo dei numeri di registrazione. |
 | **Data Iniziale**, **Data Finale** | Periodo; in partenza gli ultimi 7 giorni. |
 | **Riferimento** | **DATA REGISTRAZIONE** o **DATA DOCUMENTO**: a quale data si applica il periodo. |
-| **Registro**, **Sezione**, **Causale** | Restringono l'elenco. |
+| **Registro**, **Sezione**, **Causale** | Restringono l'elenco. Se il tuo utente è legato a una sezione, **Sezione** è già compilata e bloccata. |
 
 I filtri si applicano appena cambi un valore.
 
