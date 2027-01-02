@@ -45,6 +45,8 @@ DIMEGLIO, ERGON, NEW FDM, SIDA, GDA Retail e Diamante mandano gli articoli cambi
 
 Farmadati, CRAI Calabria, Meridi s.r.l., CRAI Sicilia - Evision, Brendolan, Apulia Distribuzione, CDS, Demma, Consorzio Europa e Metel mandano l'elenco completo degli articoli. Reparti, categorie e unità di misura mancanti in genere vengono creati da soli: leggi la nota in basso prima di importare.
 
+**Apulia Distribuzione** porta anche le promozioni. Accendi **Importa solo le promozioni presenti nel volantino** per creare soltanto quelle; con la casella spenta vengono create tutte. Articoli, prezzi e codici a barre entrano in ogni caso. Le impostazioni della bilancia si scrivono solo sugli articoli nuovi: quelli già in archivio tengono le loro.
+
 ### Listini
 
 | Importazione | Che cosa carica |
