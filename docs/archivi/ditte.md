@@ -115,7 +115,7 @@ La data dell'ultima stampa definitiva di ciascun registro.
 
 ### Bolli - Spese
 
-Le spese di fatturazione, le percentuali (per esempio **% Interessi Mora**), la **Banca Ditta** con il **Codice SIA** per le ricevute bancarie, l'**Autorizzazione Bollo Virtuale** e i massimali **Enasarco**, il contributo previdenziale degli agenti.
+Le spese di fatturazione, le percentuali (per esempio **% Interessi Mora**), la **Banca Ditta** con il **Codice SIA** per le ricevute bancarie, l'**Autorizzazione Bollo Virtuale** e i massimali **Enasarco**, il contributo previdenziale degli agenti. La fattura che arriva al massimale trattiene solo quanto manca.
 
 ### Modulistica
 
