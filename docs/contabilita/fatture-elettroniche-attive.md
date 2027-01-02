@@ -55,7 +55,7 @@ Se lo spazio non basta, parte dei comandi sta nel menu **⋮**.
 |---|---|
 | **Carica** | Importa file XML o P7M dal computer. |
 | **Contabilizza** | Prepara la registrazione di prima nota del documento scelto. |
-| **Filtra** | Cambia il periodo; si possono mostrare anche i documenti archiviati. |
+| **Filtra** | Cambia il periodo; si possono mostrare anche i documenti archiviati. All'apertura l'elenco mostra gli ultimi 15 giorni più le fatture arrivate negli ultimi 7; se scegli un periodo mostra solo quello. **Togli Filtro** lo riporta com'era all'apertura. |
 | **Aggiorna** | Rilegge l'elenco. |
 | **Vedi PDF** | Mostra il PDF; se non c'è, la fattura impaginata dal file XML. |
 | **Visualizza** | Mostra la fattura impaginata dal file XML, con **Scarica** e **Stampa**. |
