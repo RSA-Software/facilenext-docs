@@ -97,6 +97,8 @@ Se lo spazio non basta, parte dei comandi sta nel menu **⋮**.
 | *Il file del documento non e' leggibile: impossibile contabilizzarlo.* | File danneggiato. | Registra a mano dalla prima nota. |
 | *Il documento risulta gia' contabilizzato. Vuoi continuare?* | Possibile doppia registrazione. | Controlla la prima nota prima di confermare. |
 | *Nessun fornitore in archivio con questa partita IVA o codice fiscale.* | Fornitore nuovo. | **Crea dai dati della fattura** o sceglilo a mano. |
+| *La fattura ha una ritenuta d'acconto di € 200,00, ma la causale contabile 5 non ha righe con imputazione 19 - Ritenuta d'acconto: la ritenuta non verrà registrata.* | La causale scelta non prevede la ritenuta. L'importo e il numero della causale sono quelli della fattura che stai registrando. | Annulla e aggiungi le due righe alla [causale](../archivi/causali-contabili.md), oppure prosegui e registra la ritenuta a mano: in questo caso correggi anche la scadenza, che resta al lordo. |
+| *La fattura ha anche trattenute previdenziali per € 85,00 (per esempio ENASARCO): vanno registrate a mano e tolte dalla scadenza del fornitore.* | Oltre alla ritenuta d'acconto il fornitore ha indicato dei contributi trattenuti. | Aggiungili a mano alla registrazione e correggi l'importo della scadenza. |
 | *Nessuna causale contabile d'acquisto impostata.* | Manca una causale proposta. | Scegli la causale. |
 | *Il registro della causale contabile non e' valido: serve una causale del registro acquisti.* | Causale di un altro registro. | Scegline una d'acquisto. |
 | *La causale contabile non e' in relazione con i fornitori.* / *La causale deve essere una causale iva!* | Causale non adatta. | Scegline un'altra o correggila. |

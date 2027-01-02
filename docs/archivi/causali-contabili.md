@@ -56,7 +56,7 @@ Ogni **riga contabile** (fino a 20) dice quale conto muovere:
 | Elemento | Descrizione |
 |---|---|
 | **Mastro**, **Conto**, **Sottoconto** | Il conto. Doppio clic o barra spaziatrice aprono la ricerca. Sui mastri clienti e fornitori conto e sottoconto sono bloccati: arrivano dall'anagrafica. |
-| **Imputazione** | Quale importo mettere: MANUALE, il totale imponibile, il totale IVA, il totale della registrazione e altri. |
+| **Imputazione** | Quale importo mettere: MANUALE, il totale imponibile, il totale IVA, il totale della registrazione, la ritenuta d'acconto e altri. Per la ritenuta servono due righe con *19 - RITENUTA D'ACCONTO*: il mastro fornitori in **D** e il conto Erario c/ritenute in **A**; l'importo arriva dalla fattura elettronica passiva. |
 | **D/A** | Dare o avere. |
 
 ## Pulsanti e comandi

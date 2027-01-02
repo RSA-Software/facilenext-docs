@@ -8,7 +8,7 @@ description: Elenco alfabetico dei messaggi del programma, con la schermata che 
 Tutti i messaggi documentati nelle schede, in un elenco solo. Cerca il
 testo comparso a video con il campo di ricerca in alto.
 
-Aggiornato al 2026-12-28 — **1312 messaggi**.
+Aggiornato al 2027-01-02 — **1314 messaggi**.
 
 !!! note "Come leggere la colonna «Dove»"
 
@@ -732,6 +732,8 @@ Aggiornato al 2026-12-28 — **1312 messaggi**.
 | *La dimensione del file supera il limite consentito (10Mb). Suddividere il periodo per procedere alla conservazione* | RENTRI: [Conservazione Registro Cronologico](../rentri/conservazione-registro.md) | Troppi movimenti | Accorcia il periodo |
 | *La distinta di &lt;articolo&gt; viene copiata su &lt;articolo&gt;, al posto di quella che ha adesso. Confermi ?* | Magazzino: [Distinte di Produzione](../magazzino/distinte.md) | L'articolo di arrivo ha già una distinta. | Conferma solo se la vecchia non serve. |
 | *La ditta usa gli operatori: indicare l'operatore* | Vendite: [Emissione fatture](../vendite/emissione-fatture.md) | Manca l'**Operatore**. | Sceglilo. |
+| *La fattura ha anche trattenute previdenziali per € 85,00 (per esempio ENASARCO): vanno registrate a mano e tolte dalla scadenza del fornitore.* | Contabilità: [Fatture Elettroniche Passive](../contabilita/fatture-elettroniche-passive.md) | Oltre alla ritenuta d'acconto il fornitore ha indicato dei contributi trattenuti. | Aggiungili a mano alla registrazione e correggi l'importo della scadenza. |
+| *La fattura ha una ritenuta d'acconto di € 200,00, ma la causale contabile 5 non ha righe con imputazione 19 - Ritenuta d'acconto: la ritenuta non verrà registrata.* | Contabilità: [Fatture Elettroniche Passive](../contabilita/fatture-elettroniche-passive.md) | La causale scelta non prevede la ritenuta. L'importo e il numero della causale sono quelli della fattura che stai registrando. | Annulla e aggiungi le due righe alla [causale](../archivi/causali-contabili.md), oppure prosegui e registra la ritenuta a mano: in questo caso correggi anche la scadenza, che resta al lordo. |
 | *La fattura risulta già consegnata: un nuovo invio sarà scartato come duplicato. Per correggerla emetti una nota di credito.* | Vendite: [Invio massivo fatture elettroniche](../vendite/invio-massivo-fatture.md) | Fattura già arrivata al cliente. | **Salta**. |
 | *La fattura risulta già consegnata: un nuovo invio sarà scartato come duplicato. Per correggerla emetti una nota di credito.* | Vendite: [Scheda del documento](../vendite/documento.md) | Fattura già arrivata al cliente. | Premi **Annulla**. |
 | *La fattura scelta non ha nessun file XML in archivio.* | Vendite: [Cruscotto fatture elettroniche](../vendite/cruscotto-fatture.md) | Il file non è stato generato o salvato. | Scegli un'altra fattura. |
